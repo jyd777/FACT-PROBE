@@ -1,0 +1,3402 @@
+[
+  {
+    "question": "2025年12月3日2时的向家坝换流站AS2000-2服务器集群AS2000的CPU使用率为45.2096%，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "as2000_69483"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "as2000",
+      "data_id": "as2000_69483",
+      "timestamp": "2025-12-03 02:00:00",
+      "indicator_name": "CPU使用率",
+      "unit": "%",
+      "value": 45.209590921130996
+    },
+    "indicator": [
+      "cpu_usage"
+    ],
+    "processed_data": {
+      "processed_value": 45.2096,
+      "processed_unit": "%",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000001",
+    "timestamp": {
+      "start": "2025-12-03 02:00:00",
+      "end": "2025-12-03 02:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站AS2000-2服务器集群AS2000"
+    ]
+  },
+  {
+    "question": "2025年11月25日17时的锦屏换流站极1系统接入层2号设备备用设备CE12800的内存利用率为44.8381%，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "ce12800_104394"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ce12800",
+      "data_id": "ce12800_104394",
+      "timestamp": "2025-11-25 17:00:00",
+      "indicator_name": "内存利用率",
+      "unit": "%",
+      "value": 44.83805110122429
+    },
+    "indicator": [
+      "memory_utilization"
+    ],
+    "processed_data": {
+      "processed_value": 44.8381,
+      "processed_unit": "%",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000002",
+    "timestamp": {
+      "start": "2025-11-25 17:00:00",
+      "end": "2025-11-25 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统接入层2号设备备用设备CE12800"
+    ]
+  },
+  {
+    "question": "昌吉换流站极2系统±1100kV换流变A相2号机组备用设备在2025年12月2日6时的绕组温度为69.9061℃，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "converter_transformer_1100kv_69463"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_1100kv",
+      "data_id": "converter_transformer_1100kv_69463",
+      "timestamp": "2025-12-02 06:00:00",
+      "indicator_name": "绕组温度",
+      "unit": "℃",
+      "value": 69.90611805075679
+    },
+    "indicator": [
+      "winding_temp"
+    ],
+    "processed_data": {
+      "processed_value": 69.9061,
+      "processed_unit": "℃",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000003",
+    "timestamp": {
+      "start": "2025-12-02 06:00:00",
+      "end": "2025-12-02 06:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "昌吉换流站极2系统±1100kV换流变A相2号机组备用设备"
+    ]
+  },
+  {
+    "question": "溪洛渡换流站极2系统±800kV高端换流变A相2号机组备用设备在2025年12月14日9时的本体及附件压力/密度-储油柜压力为0.6476KPa，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "converter_transformer_800kv_high_end_175018"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_800kv_high_end",
+      "data_id": "converter_transformer_800kv_high_end_175018",
+      "timestamp": "2025-12-14 09:00:00",
+      "indicator_name": "本体及附件压力/密度-储油柜压力",
+      "unit": "KPa",
+      "value": 0.647633926128465
+    },
+    "indicator": [
+      "conservator_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.6476,
+      "processed_unit": "KPa",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000004",
+    "timestamp": {
+      "start": "2025-12-14 09:00:00",
+      "end": "2025-12-14 09:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站极2系统±800kV高端换流变A相2号机组备用设备"
+    ]
+  },
+  {
+    "question": "2025年11月9日3时的溪洛渡换流站保护小室3号备用设备的输出电流为102.0803A，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "dc_48v_200a_68908"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "dc_48v_200a",
+      "data_id": "dc_48v_200a_68908",
+      "timestamp": "2025-11-09 03:00:00",
+      "indicator_name": "输出电流",
+      "unit": "A",
+      "value": 102.08029063138576
+    },
+    "indicator": [
+      "i_out"
+    ],
+    "processed_data": {
+      "processed_value": 102.0803,
+      "processed_unit": "A",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000005",
+    "timestamp": {
+      "start": "2025-11-09 03:00:00",
+      "end": "2025-11-09 03:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站保护小室3号备用设备"
+    ]
+  },
+  {
+    "question": "电缆沟电缆系统防火包A级5倍-40℃~150℃无机材料在2025年12月11日14时的环境温度是否为20.675℃？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "intumescent_fireproof_bag_17055"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "intumescent_fireproof_bag",
+      "data_id": "intumescent_fireproof_bag_17055",
+      "timestamp": "2025-12-11 14:00:00",
+      "indicator_name": "环境温度",
+      "unit": "℃",
+      "value": 20.67504590802106
+    },
+    "indicator": [
+      "ambient_temperature"
+    ],
+    "processed_data": {
+      "processed_value": 20.675,
+      "processed_unit": "℃",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000006",
+    "timestamp": {
+      "start": "2025-12-11 14:00:00",
+      "end": "2025-12-11 14:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "电缆沟电缆系统防火包A级5倍-40℃~150℃无机材料"
+    ]
+  },
+  {
+    "question": "2025年11月5日20时的变电站A主变进线侧3号间隔进线柜KYN61-40.5的永磁机构线圈电流/电压-线圈电流为5.6851A，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "kyn61_40_5_51285"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "kyn61_40_5",
+      "data_id": "kyn61_40_5_51285",
+      "timestamp": "2025-11-05 20:00:00",
+      "indicator_name": "永磁机构线圈电流/电压-线圈电流",
+      "unit": "A",
+      "value": 5.685083870831089
+    },
+    "indicator": [
+      "permanent_magnet_coil_current"
+    ],
+    "processed_data": {
+      "processed_value": 5.6851,
+      "processed_unit": "A",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000007",
+    "timestamp": {
+      "start": "2025-11-05 20:00:00",
+      "end": "2025-11-05 20:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站A主变进线侧3号间隔进线柜KYN61-40.5"
+    ]
+  },
+  {
+    "question": "复奉直流工程极1系统1号设备主用设备NE40E-X3在2025年12月10日21时的高速接口（40GE/100GE）流量与误码-40GE接口出向误码率为0.0，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "ne40e_139846"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ne40e",
+      "data_id": "ne40e_139846",
+      "timestamp": "2025-12-10 21:00:00",
+      "indicator_name": "高速接口（40GE/100GE）流量与误码-40GE接口出向误码率",
+      "unit": "",
+      "value": 5.835890561355354e-09
+    },
+    "indicator": [
+      "high_speed_if_40ge_out_error_rate"
+    ],
+    "processed_data": {
+      "processed_value": 0.0,
+      "processed_unit": "",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000008",
+    "timestamp": {
+      "start": "2025-12-10 21:00:00",
+      "end": "2025-12-10 21:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程极1系统1号设备主用设备NE40E-X3"
+    ]
+  },
+  {
+    "question": "淮南-南京-上海工程变电站2ODFPS-1000000_1000A相备用设备在2025年12月18日2时的顶层油温为59.7393℃，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "odfps_1000000_1000_69843"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_1000000_1000",
+      "data_id": "odfps_1000000_1000_69843",
+      "timestamp": "2025-12-18 02:00:00",
+      "indicator_name": "顶层油温",
+      "unit": "℃",
+      "value": 59.73927224388083
+    },
+    "indicator": [
+      "top_oil_temp"
+    ],
+    "processed_data": {
+      "processed_value": 59.7393,
+      "processed_unit": "℃",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000009",
+    "timestamp": {
+      "start": "2025-12-18 02:00:00",
+      "end": "2025-12-18 02:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "淮南-南京-上海工程变电站2ODFPS-1000000_1000A相备用设备"
+    ]
+  },
+  {
+    "question": "2025年11月26日18时的变电站2启备变ODFPS-334000_500B相2号的铁芯接地电流为7.7142mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "odfps_334000_500_86875"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_334000_500",
+      "data_id": "odfps_334000_500_86875",
+      "timestamp": "2025-11-26 18:00:00",
+      "indicator_name": "铁芯接地电流",
+      "unit": "mA",
+      "value": 7.714150731452308
+    },
+    "indicator": [
+      "core_ground_current"
+    ],
+    "processed_data": {
+      "processed_value": 7.7142,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000010",
+    "timestamp": {
+      "start": "2025-11-26 18:00:00",
+      "end": "2025-11-26 18:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站2启备变ODFPS-334000_500B相2号"
+    ]
+  },
+  {
+    "question": "锦屏换流站极2系统保护小室BP33PMC-987T1-G在2025年12月1日18时的装置运行时间为22003.0286小时，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "pmc_987t1_g_51907"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "pmc_987t1_g",
+      "data_id": "pmc_987t1_g_51907",
+      "timestamp": "2025-12-01 18:00:00",
+      "indicator_name": "装置运行时间",
+      "unit": "小时",
+      "value": 22003.02858194984
+    },
+    "indicator": [
+      "device_uptime"
+    ],
+    "processed_data": {
+      "processed_value": 22003.0286,
+      "processed_unit": "小时",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000011",
+    "timestamp": {
+      "start": "2025-12-01 18:00:00",
+      "end": "2025-12-01 18:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极2系统保护小室BP33PMC-987T1-G"
+    ]
+  },
+  {
+    "question": "2025年12月14日13时的向家坝换流站保护室SW001S5720-28P主用设备的端口错包率为0.002%，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "s5720_28p_52214"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "s5720_28p",
+      "data_id": "s5720_28p_52214",
+      "timestamp": "2025-12-14 13:00:00",
+      "indicator_name": "端口错包率",
+      "unit": "%",
+      "value": 0.0019654032257929925
+    },
+    "indicator": [
+      "port_error_rate"
+    ],
+    "processed_data": {
+      "processed_value": 0.002,
+      "processed_unit": "%",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000012",
+    "timestamp": {
+      "start": "2025-12-14 13:00:00",
+      "end": "2025-12-14 13:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站保护室SW001S5720-28P主用设备"
+    ]
+  },
+  {
+    "question": "2号主变SSZ11-50000_110C相在2025年12月23日1时的顶层油温为54.2905℃，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "ssz11_50000_110_105050"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ssz11_50000_110",
+      "data_id": "ssz11_50000_110_105050",
+      "timestamp": "2025-12-23 01:00:00",
+      "indicator_name": "顶层油温",
+      "unit": "℃",
+      "value": 54.29048415727017
+    },
+    "indicator": [
+      "top_oil_temp"
+    ],
+    "processed_data": {
+      "processed_value": 54.2905,
+      "processed_unit": "℃",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000013",
+    "timestamp": {
+      "start": "2025-12-23 01:00:00",
+      "end": "2025-12-23 01:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "2号主变SSZ11-50000_110C相"
+    ]
+  },
+  {
+    "question": "2025年12月29日19时的复奉直流工程极2系统300Mvar双水内冷调相机2号机组的励磁电压为244.0355V，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "synchronous_condenser_300mvar_double_water_cooling_280652"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "synchronous_condenser_300mvar_double_water_cooling",
+      "data_id": "synchronous_condenser_300mvar_double_water_cooling_280652",
+      "timestamp": "2025-12-29 19:00:00",
+      "indicator_name": "励磁电压",
+      "unit": "V",
+      "value": 244.03550420058394
+    },
+    "indicator": [
+      "v_exc_max"
+    ],
+    "processed_data": {
+      "processed_value": 244.0355,
+      "processed_unit": "V",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000014",
+    "timestamp": {
+      "start": "2025-12-29 19:00:00",
+      "end": "2025-12-29 19:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程极2系统300Mvar双水内冷调相机2号机组"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统阀厅A1层备用设备单阀风冷光电触发空气绝缘在2025年12月17日8时的风机转速为1422.9308rpm，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "thyristor_converter_valve_800kv_192633"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "thyristor_converter_valve_800kv",
+      "data_id": "thyristor_converter_valve_800kv_192633",
+      "timestamp": "2025-12-17 08:00:00",
+      "indicator_name": "风机转速",
+      "unit": "rpm",
+      "value": 1422.9308395990242
+    },
+    "indicator": [
+      "fan_speed"
+    ],
+    "processed_data": {
+      "processed_value": 1422.9308,
+      "processed_unit": "rpm",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000015",
+    "timestamp": {
+      "start": "2025-12-17 08:00:00",
+      "end": "2025-12-17 08:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统阀厅A1层备用设备单阀风冷光电触发空气绝缘"
+    ]
+  },
+  {
+    "question": "交流保护系统继电器室UPS2备用设备在2025年11月13日18时的逆变器温度为41.2245°C，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "ups_power_supply_20kva_69019"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ups_power_supply_20kva",
+      "data_id": "ups_power_supply_20kva_69019",
+      "timestamp": "2025-11-13 18:00:00",
+      "indicator_name": "逆变器温度",
+      "unit": "°C",
+      "value": 41.224542831534485
+    },
+    "indicator": [
+      "inverter_temp"
+    ],
+    "processed_data": {
+      "processed_value": 41.2245,
+      "processed_unit": "°C",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000016",
+    "timestamp": {
+      "start": "2025-11-13 18:00:00",
+      "end": "2025-11-13 18:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "交流保护系统继电器室UPS2备用设备"
+    ]
+  },
+  {
+    "question": "2025年11月15日17时的溪洛渡换流站继电器室VRV1号设备主用设备的低压压力为0.6088MPa，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "vrv_86610"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vrv",
+      "data_id": "vrv_86610",
+      "timestamp": "2025-11-15 17:00:00",
+      "indicator_name": "低压压力",
+      "unit": "MPa",
+      "value": 0.6088166236910615
+    },
+    "indicator": [
+      "low_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.6088,
+      "processed_unit": "MPa",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000017",
+    "timestamp": {
+      "start": "2025-11-15 17:00:00",
+      "end": "2025-11-15 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站继电器室VRV1号设备主用设备"
+    ]
+  },
+  {
+    "question": "2025年12月8日0时的昌吉换流站极1系统1号阀塔主用设备±1100kV柔直换流阀的子模块电容电压均衡度为1.9282%，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "vsc_converter_valve_1100kv_16969"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vsc_converter_valve_1100kv",
+      "data_id": "vsc_converter_valve_1100kv_16969",
+      "timestamp": "2025-12-08 00:00:00",
+      "indicator_name": "子模块电容电压均衡度",
+      "unit": "%",
+      "value": 1.9282466432207055
+    },
+    "indicator": [
+      "unbalance_degree"
+    ],
+    "processed_data": {
+      "processed_value": 1.9282,
+      "processed_unit": "%",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000018",
+    "timestamp": {
+      "start": "2025-12-08 00:00:00",
+      "end": "2025-12-08 00:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "昌吉换流站极1系统1号阀塔主用设备±1100kV柔直换流阀"
+    ]
+  },
+  {
+    "question": "锦屏换流站阀厅2号桥架XQJ在2025年10月30日0时的桥架载荷率为43.4262%，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "xqj_33577"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "xqj",
+      "data_id": "xqj_33577",
+      "timestamp": "2025-10-30 00:00:00",
+      "indicator_name": "桥架载荷率",
+      "unit": "%",
+      "value": 43.4262104175489
+    },
+    "indicator": [
+      "load_ratio"
+    ],
+    "processed_data": {
+      "processed_value": 43.4262,
+      "processed_unit": "%",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000019",
+    "timestamp": {
+      "start": "2025-10-30 00:00:00",
+      "end": "2025-10-30 00:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站阀厅2号桥架XQJ"
+    ]
+  },
+  {
+    "question": "2025年11月29日19时的南京变电站至鼓楼变电站4号回路YJLW03-64_110-1×800的电缆沟/隧道环境湿度为50.7202%RH，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "yjlw03_64_110_1x800_69404"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "yjlw03_64_110_1x800",
+      "data_id": "yjlw03_64_110_1x800_69404",
+      "timestamp": "2025-11-29 19:00:00",
+      "indicator_name": "电缆沟/隧道环境湿度",
+      "unit": "%RH",
+      "value": 50.72020296758791
+    },
+    "indicator": [
+      "h_env_tunnel"
+    ],
+    "processed_data": {
+      "processed_value": 50.7202,
+      "processed_unit": "%RH",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000020",
+    "timestamp": {
+      "start": "2025-11-29 19:00:00",
+      "end": "2025-11-29 19:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "南京变电站至鼓楼变电站4号回路YJLW03-64_110-1×800"
+    ]
+  },
+  {
+    "question": "南京变电站至鼓楼变电站4号回路YJLW03-64_110-1×800在2025年10月18日13时的导体温度是否为37.0°C？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "yjlw03_64_110_1x800_68390"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "yjlw03_64_110_1x800",
+      "data_id": "yjlw03_64_110_1x800_68390",
+      "timestamp": "2025-10-18 13:00:00",
+      "indicator_name": "导体温度",
+      "unit": "°C",
+      "value": 37.0
+    },
+    "indicator": [
+      "conductor_temp"
+    ],
+    "processed_data": {
+      "processed_value": 37.0,
+      "processed_unit": "°C",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000021",
+    "timestamp": {
+      "start": "2025-10-18 13:00:00",
+      "end": "2025-10-18 13:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "南京变电站至鼓楼变电站4号回路YJLW03-64_110-1×800"
+    ]
+  },
+  {
+    "question": "2025年10月28日22时的南京变电站至鼓楼变电站2号回路YJLW03-64_110-1×800的绝缘电阻为6648.2934MΩ，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "yjlw03_64_110_1x800_33551"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "yjlw03_64_110_1x800",
+      "data_id": "yjlw03_64_110_1x800_33551",
+      "timestamp": "2025-10-28 22:00:00",
+      "indicator_name": "绝缘电阻",
+      "unit": "MΩ",
+      "value": 6648.293353270732
+    },
+    "indicator": [
+      "r_insulation"
+    ],
+    "processed_data": {
+      "processed_value": 6648.2934,
+      "processed_unit": "MΩ",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000022",
+    "timestamp": {
+      "start": "2025-10-28 22:00:00",
+      "end": "2025-10-28 22:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "南京变电站至鼓楼变电站2号回路YJLW03-64_110-1×800"
+    ]
+  },
+  {
+    "question": "南京变电站至鼓楼变电站1号回路YJLW03-64_110-1×800在2025年10月11日2时的电缆沟/隧道环境温度-电缆沟敷设为23.3643°C，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "yjlw03_64_110_1x800_15579"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "yjlw03_64_110_1x800",
+      "data_id": "yjlw03_64_110_1x800_15579",
+      "timestamp": "2025-10-11 02:00:00",
+      "indicator_name": "电缆沟/隧道环境温度-电缆沟敷设",
+      "unit": "°C",
+      "value": 23.364275776860534
+    },
+    "indicator": [
+      "cable_trench_temp"
+    ],
+    "processed_data": {
+      "processed_value": 23.3643,
+      "processed_unit": "°C",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000023",
+    "timestamp": {
+      "start": "2025-10-11 02:00:00",
+      "end": "2025-10-11 02:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "南京变电站至鼓楼变电站1号回路YJLW03-64_110-1×800"
+    ]
+  },
+  {
+    "question": "南京变电站至鼓楼变电站4号回路YJLW03-64_110-1×800在2025年9月23日16时的电缆沟/隧道环境湿度为47.0891%RH，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "yjlw03_64_110_1x800_67793"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "yjlw03_64_110_1x800",
+      "data_id": "yjlw03_64_110_1x800_67793",
+      "timestamp": "2025-09-23 16:00:00",
+      "indicator_name": "电缆沟/隧道环境湿度",
+      "unit": "%RH",
+      "value": 47.089094831010584
+    },
+    "indicator": [
+      "h_env_tunnel"
+    ],
+    "processed_data": {
+      "processed_value": 47.0891,
+      "processed_unit": "%RH",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000024",
+    "timestamp": {
+      "start": "2025-09-23 16:00:00",
+      "end": "2025-09-23 16:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "南京变电站至鼓楼变电站4号回路YJLW03-64_110-1×800"
+    ]
+  },
+  {
+    "question": "溪洛渡换流站AS2000-2服务器集群AS2000在2025年11月5日15时的磁盘使用率为56.3357%，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      "as2000_103912"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "as2000",
+      "data_id": "as2000_103912",
+      "timestamp": "2025-11-05 15:00:00",
+      "indicator_name": "磁盘使用率",
+      "unit": "%",
+      "value": 56.33565765592562
+    },
+    "indicator": [
+      "disk_usage"
+    ],
+    "processed_data": {
+      "processed_value": 56.3357,
+      "processed_unit": "%",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000025",
+    "timestamp": {
+      "start": "2025-11-05 15:00:00",
+      "end": "2025-11-05 15:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站AS2000-2服务器集群AS2000"
+    ]
+  },
+  {
+    "question": "2025年10月31日23时的锦屏换流站AS2000-2继电器室AS2000的磁盘使用率为33.5448%，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "as2000_33624"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "as2000",
+      "data_id": "as2000_33624",
+      "timestamp": "2025-10-31 23:00:00",
+      "indicator_name": "磁盘使用率",
+      "unit": "%",
+      "value": 56.74715499072436
+    },
+    "indicator": [
+      "disk_usage"
+    ],
+    "processed_data": {
+      "processed_value": 33.5448,
+      "processed_unit": "%",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000026",
+    "timestamp": {
+      "start": "2025-10-31 23:00:00",
+      "end": "2025-10-31 23:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站AS2000-2继电器室AS2000"
+    ]
+  },
+  {
+    "question": "2025年11月4日17时的锦屏换流站AS2000-1主控楼AS2000的磁盘使用率为42.6588%，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "as2000_16170"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "as2000",
+      "data_id": "as2000_16170",
+      "timestamp": "2025-11-04 17:00:00",
+      "indicator_name": "磁盘使用率",
+      "unit": "%",
+      "value": 56.45400949861078
+    },
+    "indicator": [
+      "disk_usage"
+    ],
+    "processed_data": {
+      "processed_value": 42.6588,
+      "processed_unit": "%",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000027",
+    "timestamp": {
+      "start": "2025-11-04 17:00:00",
+      "end": "2025-11-04 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站AS2000-1主控楼AS2000"
+    ]
+  },
+  {
+    "question": "2025年10月12日10时的溪洛渡换流站AS2000-2服务器集群AS2000的内存使用率为27.4375%，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "as2000_103331"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "as2000",
+      "data_id": "as2000_103331",
+      "timestamp": "2025-10-12 10:00:00",
+      "indicator_name": "内存使用率",
+      "unit": "%",
+      "value": 47.330500348534244
+    },
+    "indicator": [
+      "memory_usage"
+    ],
+    "processed_data": {
+      "processed_value": 27.4375,
+      "processed_unit": "%",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000028",
+    "timestamp": {
+      "start": "2025-10-12 10:00:00",
+      "end": "2025-10-12 10:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站AS2000-2服务器集群AS2000"
+    ]
+  },
+  {
+    "question": "2025年11月9日3时的锦屏换流站极1系统核心层1号设备主用设备CE12800的端口输入/输出错误率-输入错误率为0.0201%，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "ce12800_16276"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ce12800",
+      "data_id": "ce12800_16276",
+      "timestamp": "2025-11-09 03:00:00",
+      "indicator_name": "端口输入/输出错误率-输入错误率",
+      "unit": "%",
+      "value": 0.015226775179501016
+    },
+    "indicator": [
+      "port_input_error_rate"
+    ],
+    "processed_data": {
+      "processed_value": 0.0201,
+      "processed_unit": "%",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000029",
+    "timestamp": {
+      "start": "2025-11-09 03:00:00",
+      "end": "2025-11-09 03:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统核心层1号设备主用设备CE12800"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统汇聚层1号设备主用设备CE12800在2025年10月27日14时的CPU利用率为21.013%，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "ce12800_51063"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ce12800",
+      "data_id": "ce12800_51063",
+      "timestamp": "2025-10-27 14:00:00",
+      "indicator_name": "CPU利用率",
+      "unit": "%",
+      "value": 41.96362912459563
+    },
+    "indicator": [
+      "cpu_utilization"
+    ],
+    "processed_data": {
+      "processed_value": 21.013,
+      "processed_unit": "%",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000030",
+    "timestamp": {
+      "start": "2025-10-27 14:00:00",
+      "end": "2025-10-27 14:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统汇聚层1号设备主用设备CE12800"
+    ]
+  },
+  {
+    "question": "2025年11月4日1时的锦屏换流站极1系统核心层1号设备主用设备CE12800的内存利用率为31.0508%，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "ce12800_16154"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ce12800",
+      "data_id": "ce12800_16154",
+      "timestamp": "2025-11-04 01:00:00",
+      "indicator_name": "内存利用率",
+      "unit": "%",
+      "value": 57.93486236456666
+    },
+    "indicator": [
+      "memory_utilization"
+    ],
+    "processed_data": {
+      "processed_value": 31.0508,
+      "processed_unit": "%",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000031",
+    "timestamp": {
+      "start": "2025-11-04 01:00:00",
+      "end": "2025-11-04 01:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统核心层1号设备主用设备CE12800"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统汇聚层2号设备备用设备CE12800在2025年10月15日3时的内存利用率为74.347%，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "ce12800_68308"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ce12800",
+      "data_id": "ce12800_68308",
+      "timestamp": "2025-10-15 03:00:00",
+      "indicator_name": "内存利用率",
+      "unit": "%",
+      "value": 57.999795311729045
+    },
+    "indicator": [
+      "memory_utilization"
+    ],
+    "processed_data": {
+      "processed_value": 74.347,
+      "processed_unit": "%",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000032",
+    "timestamp": {
+      "start": "2025-10-15 03:00:00",
+      "end": "2025-10-15 03:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统汇聚层2号设备备用设备CE12800"
+    ]
+  },
+  {
+    "question": "昌吉换流站极2系统±1100kV换流变B相2号机组备用设备在2025年11月3日7时的油位是否为-17.4594mm？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_1100kv_86312"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_1100kv",
+      "data_id": "converter_transformer_1100kv_86312",
+      "timestamp": "2025-11-03 07:00:00",
+      "indicator_name": "油位",
+      "unit": "mm",
+      "value": -12.09545773562932
+    },
+    "indicator": [
+      "l_oil_min"
+    ],
+    "processed_data": {
+      "processed_value": -17.4594,
+      "processed_unit": "mm",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000033",
+    "timestamp": {
+      "start": "2025-11-03 07:00:00",
+      "end": "2025-11-03 07:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "昌吉换流站极2系统±1100kV换流变B相2号机组备用设备"
+    ]
+  },
+  {
+    "question": "古泉换流站极1系统±1100kV换流变C相1号机组主用设备在2025年11月14日1时的有载分接开关驱动电机电流为4.5775A，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_1100kv_156746"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_1100kv",
+      "data_id": "converter_transformer_1100kv_156746",
+      "timestamp": "2025-11-14 01:00:00",
+      "indicator_name": "有载分接开关驱动电机电流",
+      "unit": "A",
+      "value": 5.324106176199051
+    },
+    "indicator": [
+      "max_during_action"
+    ],
+    "processed_data": {
+      "processed_value": 4.5775,
+      "processed_unit": "A",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000034",
+    "timestamp": {
+      "start": "2025-11-14 01:00:00",
+      "end": "2025-11-14 01:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "古泉换流站极1系统±1100kV换流变C相1号机组主用设备"
+    ]
+  },
+  {
+    "question": "古泉换流站极1系统±1100kV换流变B相1号机组主用设备在2025年11月23日14时的油中溶解气体含量是否为0.6716μL/L？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_1100kv_139431"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_1100kv",
+      "data_id": "converter_transformer_1100kv_139431",
+      "timestamp": "2025-11-23 14:00:00",
+      "indicator_name": "油中溶解气体含量",
+      "unit": "μL/L",
+      "value": 0.9306066547743395
+    },
+    "indicator": [
+      "oil_dissolved_gas_content"
+    ],
+    "processed_data": {
+      "processed_value": 0.6716,
+      "processed_unit": "μL/L",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000035",
+    "timestamp": {
+      "start": "2025-11-23 14:00:00",
+      "end": "2025-11-23 14:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "古泉换流站极1系统±1100kV换流变B相1号机组主用设备"
+    ]
+  },
+  {
+    "question": "2025年11月26日7时的古泉换流站极1系统±1100kV换流变C相1号机组主用设备的绕组温度为98.5737℃，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_1100kv_157040"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_1100kv",
+      "data_id": "converter_transformer_1100kv_157040",
+      "timestamp": "2025-11-26 07:00:00",
+      "indicator_name": "绕组温度",
+      "unit": "℃",
+      "value": 70.80743050763152
+    },
+    "indicator": [
+      "winding_temp"
+    ],
+    "processed_data": {
+      "processed_value": 98.5737,
+      "processed_unit": "℃",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000036",
+    "timestamp": {
+      "start": "2025-11-26 07:00:00",
+      "end": "2025-11-26 07:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "古泉换流站极1系统±1100kV换流变C相1号机组主用设备"
+    ]
+  },
+  {
+    "question": "锦屏换流站极2系统±800kV高端换流变B相2号机组备用设备在2025年11月8日13时的油色谱分析-总烃为44.6658μL/L，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_800kv_high_end_86438"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_800kv_high_end",
+      "data_id": "converter_transformer_800kv_high_end_86438",
+      "timestamp": "2025-11-08 13:00:00",
+      "indicator_name": "油色谱分析-总烃",
+      "unit": "μL/L",
+      "value": 40.506183831498575
+    },
+    "indicator": [
+      "oil_dga_total_hydrocarbon"
+    ],
+    "processed_data": {
+      "processed_value": 44.6658,
+      "processed_unit": "μL/L",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000037",
+    "timestamp": {
+      "start": "2025-11-08 13:00:00",
+      "end": "2025-11-08 13:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极2系统±800kV高端换流变B相2号机组备用设备"
+    ]
+  },
+  {
+    "question": "向家坝换流站极1系统±800kV高端换流变B相1号机组主用设备在2025年11月7日1时的油色谱分析-甲烷(CH4)为30.0466μL/L，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_800kv_high_end_139034"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_800kv_high_end",
+      "data_id": "converter_transformer_800kv_high_end_139034",
+      "timestamp": "2025-11-07 01:00:00",
+      "indicator_name": "油色谱分析-甲烷(CH4)",
+      "unit": "μL/L",
+      "value": 22.715904529573372
+    },
+    "indicator": [
+      "oil_dga_ch4"
+    ],
+    "processed_data": {
+      "processed_value": 30.0466,
+      "processed_unit": "μL/L",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000038",
+    "timestamp": {
+      "start": "2025-11-07 01:00:00",
+      "end": "2025-11-07 01:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站极1系统±800kV高端换流变B相1号机组主用设备"
+    ]
+  },
+  {
+    "question": "2025年11月18日1时的向家坝换流站极1系统±800kV高端换流变C相1号机组主用设备的油色谱分析-二氧化碳(CO2)为1470.9984μL/L，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_800kv_high_end_156842"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_800kv_high_end",
+      "data_id": "converter_transformer_800kv_high_end_156842",
+      "timestamp": "2025-11-18 01:00:00",
+      "indicator_name": "油色谱分析-二氧化碳(CO2)",
+      "unit": "μL/L",
+      "value": 1285.5800820137908
+    },
+    "indicator": [
+      "oil_dga_co2"
+    ],
+    "processed_data": {
+      "processed_value": 1470.9984,
+      "processed_unit": "μL/L",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000039",
+    "timestamp": {
+      "start": "2025-11-18 01:00:00",
+      "end": "2025-11-18 01:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站极1系统±800kV高端换流变C相1号机组主用设备"
+    ]
+  },
+  {
+    "question": "2025年11月15日21时的溪洛渡换流站极2系统±800kV高端换流变C相2号机组备用设备的SF6气体压力/密度为0.7776MPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "converter_transformer_800kv_high_end_209422"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "converter_transformer_800kv_high_end",
+      "data_id": "converter_transformer_800kv_high_end_209422",
+      "timestamp": "2025-11-15 21:00:00",
+      "indicator_name": "SF6气体压力/密度",
+      "unit": "MPa",
+      "value": 0.6510168433817712
+    },
+    "indicator": [
+      "sf6_gas_pressure_density"
+    ],
+    "processed_data": {
+      "processed_value": 0.7776,
+      "processed_unit": "MPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000040",
+    "timestamp": {
+      "start": "2025-11-15 21:00:00",
+      "end": "2025-11-15 21:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站极2系统±800kV高端换流变C相2号机组备用设备"
+    ]
+  },
+  {
+    "question": "2025年7月22日14时的复奉直流工程通信机房2号主用设备的输出电流为72.6827A，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "dc_48v_200a_83823"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "dc_48v_200a",
+      "data_id": "dc_48v_200a_83823",
+      "timestamp": "2025-07-22 14:00:00",
+      "indicator_name": "输出电流",
+      "unit": "A",
+      "value": 80.88248233348536
+    },
+    "indicator": [
+      "i_out"
+    ],
+    "processed_data": {
+      "processed_value": 72.6827,
+      "processed_unit": "A",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000041",
+    "timestamp": {
+      "start": "2025-07-22 14:00:00",
+      "end": "2025-07-22 14:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程通信机房2号主用设备"
+    ]
+  },
+  {
+    "question": "锦屏换流站主控室2号备用设备在2025年8月11日19时的输入电压为28.8153V，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "dc_48v_200a_31676"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "dc_48v_200a",
+      "data_id": "dc_48v_200a_31676",
+      "timestamp": "2025-08-11 19:00:00",
+      "indicator_name": "输入电压",
+      "unit": "V",
+      "value": 50.49352964657335
+    },
+    "indicator": [
+      "v_in"
+    ],
+    "processed_data": {
+      "processed_value": 28.8153,
+      "processed_unit": "V",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000042",
+    "timestamp": {
+      "start": "2025-08-11 19:00:00",
+      "end": "2025-08-11 19:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站主控室2号备用设备"
+    ]
+  },
+  {
+    "question": "复奉直流工程通信机房2号主用设备在2025年7月31日17时的输出电流是否为103.5946A？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "dc_48v_200a_84042"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "dc_48v_200a",
+      "data_id": "dc_48v_200a_84042",
+      "timestamp": "2025-07-31 17:00:00",
+      "indicator_name": "输出电流",
+      "unit": "A",
+      "value": 82.56002039550438
+    },
+    "indicator": [
+      "i_out"
+    ],
+    "processed_data": {
+      "processed_value": 103.5946,
+      "processed_unit": "A",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000043",
+    "timestamp": {
+      "start": "2025-07-31 17:00:00",
+      "end": "2025-07-31 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程通信机房2号主用设备"
+    ]
+  },
+  {
+    "question": "复奉直流工程通信机房2号主用设备在2025年10月7日23时的输出电压为-26.7867V，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "dc_48v_200a_85680"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "dc_48v_200a",
+      "data_id": "dc_48v_200a_85680",
+      "timestamp": "2025-10-07 23:00:00",
+      "indicator_name": "输出电压",
+      "unit": "V",
+      "value": -47.951502738742626
+    },
+    "indicator": [
+      "v_out"
+    ],
+    "processed_data": {
+      "processed_value": -26.7867,
+      "processed_unit": "V",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000044",
+    "timestamp": {
+      "start": "2025-10-07 23:00:00",
+      "end": "2025-10-07 23:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程通信机房2号主用设备"
+    ]
+  },
+  {
+    "question": "2025年10月6日9时的电缆竖井电缆系统防火包B级10倍-30℃~180℃有机材料的环境湿度为32.1507%RH，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "intumescent_fireproof_bag_33010"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "intumescent_fireproof_bag",
+      "data_id": "intumescent_fireproof_bag_33010",
+      "timestamp": "2025-10-06 09:00:00",
+      "indicator_name": "环境湿度",
+      "unit": "%RH",
+      "value": 55.001365959923234
+    },
+    "indicator": [
+      "ambient_humidity"
+    ],
+    "processed_data": {
+      "processed_value": 32.1507,
+      "processed_unit": "%RH",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000045",
+    "timestamp": {
+      "start": "2025-10-06 09:00:00",
+      "end": "2025-10-06 09:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "电缆竖井电缆系统防火包B级10倍-30℃~180℃有机材料"
+    ]
+  },
+  {
+    "question": "2025年9月17日5时的穿墙孔洞GIS系统防火包A级10倍-30℃~180℃无机材料的环境温度为37.0837℃，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "intumescent_fireproof_bag_67638"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "intumescent_fireproof_bag",
+      "data_id": "intumescent_fireproof_bag_67638",
+      "timestamp": "2025-09-17 05:00:00",
+      "indicator_name": "环境温度",
+      "unit": "℃",
+      "value": 24.951516889234455
+    },
+    "indicator": [
+      "ambient_temperature"
+    ],
+    "processed_data": {
+      "processed_value": 37.0837,
+      "processed_unit": "℃",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000046",
+    "timestamp": {
+      "start": "2025-09-17 05:00:00",
+      "end": "2025-09-17 05:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "穿墙孔洞GIS系统防火包A级10倍-30℃~180℃无机材料"
+    ]
+  },
+  {
+    "question": "穿墙孔洞控制保护系统防火包C级15倍-20℃~200℃复合材料在2025年8月25日20时的环境湿度为40.6772%RH，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "intumescent_fireproof_bag_102189"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "intumescent_fireproof_bag",
+      "data_id": "intumescent_fireproof_bag_102189",
+      "timestamp": "2025-08-25 20:00:00",
+      "indicator_name": "环境湿度",
+      "unit": "%RH",
+      "value": 57.950789950066834
+    },
+    "indicator": [
+      "ambient_humidity"
+    ],
+    "processed_data": {
+      "processed_value": 40.6772,
+      "processed_unit": "%RH",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000047",
+    "timestamp": {
+      "start": "2025-08-25 20:00:00",
+      "end": "2025-08-25 20:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "穿墙孔洞控制保护系统防火包C级15倍-20℃~200℃复合材料"
+    ]
+  },
+  {
+    "question": "穿墙孔洞主变系统防火包B级5倍-40℃~150℃有机材料在2025年9月30日20时的环境温度是否为13.4393℃？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "intumescent_fireproof_bag_85509"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "intumescent_fireproof_bag",
+      "data_id": "intumescent_fireproof_bag_85509",
+      "timestamp": "2025-09-30 20:00:00",
+      "indicator_name": "环境温度",
+      "unit": "℃",
+      "value": 20.698544078881135
+    },
+    "indicator": [
+      "ambient_temperature"
+    ],
+    "processed_data": {
+      "processed_value": 13.4393,
+      "processed_unit": "℃",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000048",
+    "timestamp": {
+      "start": "2025-09-30 20:00:00",
+      "end": "2025-09-30 20:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "穿墙孔洞主变系统防火包B级5倍-40℃~150℃有机材料"
+    ]
+  },
+  {
+    "question": "变电站A35kV配电室1号间隔母联柜KYN61-40.5在2025年9月7日15时的柜内湿度是否为65.6347%RH？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "kyn61_40_5_14776"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "kyn61_40_5",
+      "data_id": "kyn61_40_5_14776",
+      "timestamp": "2025-09-07 15:00:00",
+      "indicator_name": "柜内湿度",
+      "unit": "%RH",
+      "value": 50.92700532966752
+    },
+    "indicator": [
+      "cabinet_humidity"
+    ],
+    "processed_data": {
+      "processed_value": 65.6347,
+      "processed_unit": "%RH",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000049",
+    "timestamp": {
+      "start": "2025-09-07 15:00:00",
+      "end": "2025-09-07 15:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站A35kV配电室1号间隔母联柜KYN61-40.5"
+    ]
+  },
+  {
+    "question": "2025年7月9日21时的变电站A出线侧4号间隔出线柜KYN61-40.5的柜内湿度为71.2174%RH，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      "kyn61_40_5_65974"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "kyn61_40_5",
+      "data_id": "kyn61_40_5_65974",
+      "timestamp": "2025-07-09 21:00:00",
+      "indicator_name": "柜内湿度",
+      "unit": "%RH",
+      "value": 51.67883914004466
+    },
+    "indicator": [
+      "cabinet_humidity"
+    ],
+    "processed_data": {
+      "processed_value": 71.2174,
+      "processed_unit": "%RH",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000050",
+    "timestamp": {
+      "start": "2025-07-09 21:00:00",
+      "end": "2025-07-09 21:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站A出线侧4号间隔出线柜KYN61-40.5"
+    ]
+  },
+  {
+    "question": "2025年7月1日16时的变电站A出线侧4号间隔出线柜KYN61-40.5的主回路温度为309.4428K，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "kyn61_40_5_65777"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "kyn61_40_5",
+      "data_id": "kyn61_40_5_65777",
+      "timestamp": "2025-07-01 16:00:00",
+      "indicator_name": "主回路温度",
+      "unit": "°C",
+      "value": 36.29277290091953
+    },
+    "indicator": [
+      "main_circuit_temp"
+    ],
+    "processed_data": {
+      "processed_value": 309.4428,
+      "processed_unit": "K",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000051",
+    "timestamp": {
+      "start": "2025-07-01 16:00:00",
+      "end": "2025-07-01 16:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站A出线侧4号间隔出线柜KYN61-40.5"
+    ]
+  },
+  {
+    "question": "变电站A出线侧4号间隔出线柜KYN61-40.5在2025年7月2日6时的主回路电流为482897.2829mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "kyn61_40_5_65791"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "kyn61_40_5",
+      "data_id": "kyn61_40_5_65791",
+      "timestamp": "2025-07-02 06:00:00",
+      "indicator_name": "主回路电流",
+      "unit": "A",
+      "value": 482.8972829162942
+    },
+    "indicator": [
+      "i_actual"
+    ],
+    "processed_data": {
+      "processed_value": 482897.2829,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000052",
+    "timestamp": {
+      "start": "2025-07-02 06:00:00",
+      "end": "2025-07-02 06:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站A出线侧4号间隔出线柜KYN61-40.5"
+    ]
+  },
+  {
+    "question": "2025年10月25日15时的锦屏换流站极1系统2号设备备用设备NE40E-X3的接口输入/输出流量为2647.6954Mbps，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "ne40e_33472"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ne40e",
+      "data_id": "ne40e_33472",
+      "timestamp": "2025-10-25 15:00:00",
+      "indicator_name": "接口输入/输出流量",
+      "unit": "bps",
+      "value": 2647695422.417854
+    },
+    "indicator": [
+      "interface_in_out_traffic"
+    ],
+    "processed_data": {
+      "processed_value": 2647.6954,
+      "processed_unit": "Mbps",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000053",
+    "timestamp": {
+      "start": "2025-10-25 15:00:00",
+      "end": "2025-10-25 15:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统2号设备备用设备NE40E-X3"
+    ]
+  },
+  {
+    "question": "2025年10月14日19时的锦屏换流站极1系统2号设备备用设备NE40E-X3的设备温度为311.7641K，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "ne40e_33212"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ne40e",
+      "data_id": "ne40e_33212",
+      "timestamp": "2025-10-14 19:00:00",
+      "indicator_name": "设备温度",
+      "unit": "℃",
+      "value": 38.61406966189234
+    },
+    "indicator": [
+      "device_temperature"
+    ],
+    "processed_data": {
+      "processed_value": 311.7641,
+      "processed_unit": "K",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000054",
+    "timestamp": {
+      "start": "2025-10-14 19:00:00",
+      "end": "2025-10-14 19:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统2号设备备用设备NE40E-X3"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统2号设备备用设备NE40E-X3在2025年9月28日17时的设备温度为100.4874°F，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "ne40e_32826"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ne40e",
+      "data_id": "ne40e_32826",
+      "timestamp": "2025-09-28 17:00:00",
+      "indicator_name": "设备温度",
+      "unit": "℃",
+      "value": 38.048581337770834
+    },
+    "indicator": [
+      "device_temperature"
+    ],
+    "processed_data": {
+      "processed_value": 100.4874,
+      "processed_unit": "°F",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000055",
+    "timestamp": {
+      "start": "2025-09-28 17:00:00",
+      "end": "2025-09-28 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统2号设备备用设备NE40E-X3"
+    ]
+  },
+  {
+    "question": "向家坝换流站极1系统2号设备备用设备NE40E-X16在2025年10月18日12时的接口输入/输出流量是否为3291.9696Mbps？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "ne40e_103477"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ne40e",
+      "data_id": "ne40e_103477",
+      "timestamp": "2025-10-18 12:00:00",
+      "indicator_name": "接口输入/输出流量",
+      "unit": "bps",
+      "value": 3291969567.1407437
+    },
+    "indicator": [
+      "interface_in_out_traffic"
+    ],
+    "processed_data": {
+      "processed_value": 3291.9696,
+      "processed_unit": "Mbps",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000056",
+    "timestamp": {
+      "start": "2025-10-18 12:00:00",
+      "end": "2025-10-18 12:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站极1系统2号设备备用设备NE40E-X16"
+    ]
+  },
+  {
+    "question": "锡盟-山东工程变电站1ODFPS-1000000_1000A相主用设备在2025年11月16日14时的铁芯接地电流是否为0.001A？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_1000000_1000_121719"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_1000000_1000",
+      "data_id": "odfps_1000000_1000_121719",
+      "timestamp": "2025-11-16 14:00:00",
+      "indicator_name": "铁芯接地电流",
+      "unit": "mA",
+      "value": 1.012201318426419
+    },
+    "indicator": [
+      "core_ground_current"
+    ],
+    "processed_data": {
+      "processed_value": 0.001,
+      "processed_unit": "A",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000057",
+    "timestamp": {
+      "start": "2025-11-16 14:00:00",
+      "end": "2025-11-16 14:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锡盟-山东工程变电站1ODFPS-1000000_1000A相主用设备"
+    ]
+  },
+  {
+    "question": "锡盟-山东工程变电站1ODFPS-1000000_1000B相主用设备在2025年10月27日1时的中性点接地电流是否为4655.3505mA？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_1000000_1000_138770"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_1000000_1000",
+      "data_id": "odfps_1000000_1000_138770",
+      "timestamp": "2025-10-27 01:00:00",
+      "indicator_name": "中性点接地电流",
+      "unit": "A",
+      "value": 4.65535051994437
+    },
+    "indicator": [
+      "neutral_current"
+    ],
+    "processed_data": {
+      "processed_value": 4655.3505,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000058",
+    "timestamp": {
+      "start": "2025-10-27 01:00:00",
+      "end": "2025-10-27 01:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锡盟-山东工程变电站1ODFPS-1000000_1000B相主用设备"
+    ]
+  },
+  {
+    "question": "蒙西-天津南工程变电站2ODFPS-1000000_1000A相备用设备在2025年11月6日21时的中性点位移电压为0.0012kV，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_1000000_1000_174118"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_1000000_1000",
+      "data_id": "odfps_1000000_1000_174118",
+      "timestamp": "2025-11-06 21:00:00",
+      "indicator_name": "中性点位移电压",
+      "unit": "V",
+      "value": 1.1562455692505105
+    },
+    "indicator": [
+      "neutral_displacement_voltage"
+    ],
+    "processed_data": {
+      "processed_value": 0.0012,
+      "processed_unit": "kV",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000059",
+    "timestamp": {
+      "start": "2025-11-06 21:00:00",
+      "end": "2025-11-06 21:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "蒙西-天津南工程变电站2ODFPS-1000000_1000A相备用设备"
+    ]
+  },
+  {
+    "question": "淮南-南京-上海工程变电站1ODFPS-1000000_1000A相主用设备在2025年11月25日22时的中性点接地电流是否为4504.5075mA？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_1000000_1000_16679"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_1000000_1000",
+      "data_id": "odfps_1000000_1000_16679",
+      "timestamp": "2025-11-25 22:00:00",
+      "indicator_name": "中性点接地电流",
+      "unit": "A",
+      "value": 4.5045074968770225
+    },
+    "indicator": [
+      "neutral_current"
+    ],
+    "processed_data": {
+      "processed_value": 4504.5075,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000060",
+    "timestamp": {
+      "start": "2025-11-25 22:00:00",
+      "end": "2025-11-25 22:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "淮南-南京-上海工程变电站1ODFPS-1000000_1000A相主用设备"
+    ]
+  },
+  {
+    "question": "变电站2启备变ODFPS-334000_500A相1号在2025年9月28日8时的冷却水压力/流量-压力是否为437.2726kPa？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_334000_500_67905"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_334000_500",
+      "data_id": "odfps_334000_500_67905",
+      "timestamp": "2025-09-28 08:00:00",
+      "indicator_name": "冷却水压力/流量-压力",
+      "unit": "MPa",
+      "value": 0.43727255227687933
+    },
+    "indicator": [
+      "cooling_water_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 437.2726,
+      "processed_unit": "kPa",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000061",
+    "timestamp": {
+      "start": "2025-09-28 08:00:00",
+      "end": "2025-09-28 08:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站2启备变ODFPS-334000_500A相1号"
+    ]
+  },
+  {
+    "question": "2025年8月12日8时的变电站1主变ODFPS-334000_500A相1号的公共绕组电流为513434.5562mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_334000_500_14145"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_334000_500",
+      "data_id": "odfps_334000_500_14145",
+      "timestamp": "2025-08-12 08:00:00",
+      "indicator_name": "公共绕组电流",
+      "unit": "A",
+      "value": 513.4345561529818
+    },
+    "indicator": [
+      "common_winding_current"
+    ],
+    "processed_data": {
+      "processed_value": 513434.5562,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000062",
+    "timestamp": {
+      "start": "2025-08-12 08:00:00",
+      "end": "2025-08-12 08:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站1主变ODFPS-334000_500A相1号"
+    ]
+  },
+  {
+    "question": "2025年10月5日7时的变电站1联络变ODFPS-334000_500C相1号的第三绕组电流/温度为271005.0984mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_334000_500_50528"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_334000_500",
+      "data_id": "odfps_334000_500_50528",
+      "timestamp": "2025-10-05 07:00:00",
+      "indicator_name": "第三绕组电流/温度",
+      "unit": "A",
+      "value": 271.00509841417806
+    },
+    "indicator": [
+      "third_winding_current_temp"
+    ],
+    "processed_data": {
+      "processed_value": 271005.0984,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000063",
+    "timestamp": {
+      "start": "2025-10-05 07:00:00",
+      "end": "2025-10-05 07:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站1联络变ODFPS-334000_500C相1号"
+    ]
+  },
+  {
+    "question": "变电站1主变ODFPS-334000_500B相2号在2025年9月10日8时的冷却水压力/流量-流量为1455.849L/min，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "odfps_334000_500_32385"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "odfps_334000_500",
+      "data_id": "odfps_334000_500_32385",
+      "timestamp": "2025-09-10 08:00:00",
+      "indicator_name": "冷却水压力/流量-流量",
+      "unit": "m³/h",
+      "value": 87.35093855890402
+    },
+    "indicator": [
+      "cooling_water_flow"
+    ],
+    "processed_data": {
+      "processed_value": 1455.849,
+      "processed_unit": "L/min",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000064",
+    "timestamp": {
+      "start": "2025-09-10 08:00:00",
+      "end": "2025-09-10 08:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "变电站1主变ODFPS-334000_500B相2号"
+    ]
+  },
+  {
+    "question": "溪洛渡换流站极1系统保护小室BP33PMC-987T1-G在2025年9月17日15时的制动电流是否为49024.5814mA？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "pmc_987t1_g_102736"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "pmc_987t1_g",
+      "data_id": "pmc_987t1_g_102736",
+      "timestamp": "2025-09-17 15:00:00",
+      "indicator_name": "制动电流",
+      "unit": "A",
+      "value": 49.02458139421451
+    },
+    "indicator": [
+      "i_brk_ref"
+    ],
+    "processed_data": {
+      "processed_value": 49024.5814,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000065",
+    "timestamp": {
+      "start": "2025-09-17 15:00:00",
+      "end": "2025-09-17 15:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站极1系统保护小室BP33PMC-987T1-G"
+    ]
+  },
+  {
+    "question": "2025年9月16日12时的向家坝换流站极2系统保护小室AP22PMC-987T1-G的制动电流为50000.0mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "pmc_987t1_g_85165"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "pmc_987t1_g",
+      "data_id": "pmc_987t1_g_85165",
+      "timestamp": "2025-09-16 12:00:00",
+      "indicator_name": "制动电流",
+      "unit": "A",
+      "value": 50.0
+    },
+    "indicator": [
+      "i_brk_ref"
+    ],
+    "processed_data": {
+      "processed_value": 50000.0,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000066",
+    "timestamp": {
+      "start": "2025-09-16 12:00:00",
+      "end": "2025-09-16 12:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站极2系统保护小室AP22PMC-987T1-G"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统保护小室AP11PMC-987T1-G在2025年10月23日21时的制动电流为49272.8908mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "pmc_987t1_g_15886"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "pmc_987t1_g",
+      "data_id": "pmc_987t1_g_15886",
+      "timestamp": "2025-10-23 21:00:00",
+      "indicator_name": "制动电流",
+      "unit": "A",
+      "value": 49.2728908291238
+    },
+    "indicator": [
+      "i_brk_ref"
+    ],
+    "processed_data": {
+      "processed_value": 49272.8908,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000067",
+    "timestamp": {
+      "start": "2025-10-23 21:00:00",
+      "end": "2025-10-23 21:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统保护小室AP11PMC-987T1-G"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统保护小室AP11PMC-987T1-G在2025年9月19日23时的制动电流为49704.9691mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "pmc_987t1_g_15072"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "pmc_987t1_g",
+      "data_id": "pmc_987t1_g_15072",
+      "timestamp": "2025-09-19 23:00:00",
+      "indicator_name": "制动电流",
+      "unit": "A",
+      "value": 49.70496911679417
+    },
+    "indicator": [
+      "i_brk_ref"
+    ],
+    "processed_data": {
+      "processed_value": 49704.9691,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000068",
+    "timestamp": {
+      "start": "2025-09-19 23:00:00",
+      "end": "2025-09-19 23:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统保护小室AP11PMC-987T1-G"
+    ]
+  },
+  {
+    "question": "2025年10月17日19时的溪洛渡换流站通信室SW002S5720-28P备用设备的PoE端口功率为0.0067kW，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "s5720_28p_103460"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "s5720_28p",
+      "data_id": "s5720_28p_103460",
+      "timestamp": "2025-10-17 19:00:00",
+      "indicator_name": "PoE端口功率",
+      "unit": "W",
+      "value": 6.658408328947624
+    },
+    "indicator": [
+      "poe_power"
+    ],
+    "processed_data": {
+      "processed_value": 0.0067,
+      "processed_unit": "kW",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000069",
+    "timestamp": {
+      "start": "2025-10-17 19:00:00",
+      "end": "2025-10-17 19:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站通信室SW002S5720-28P备用设备"
+    ]
+  },
+  {
+    "question": "溪洛渡换流站通信室SW002S5720-28P备用设备在2025年9月29日21时的端口入向流量为119805119.5904bps，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "s5720_28p_103030"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "s5720_28p",
+      "data_id": "s5720_28p_103030",
+      "timestamp": "2025-09-29 21:00:00",
+      "indicator_name": "端口入向流量",
+      "unit": "Mbps",
+      "value": 119.8051195903577
+    },
+    "indicator": [
+      "port_in_traffic"
+    ],
+    "processed_data": {
+      "processed_value": 119805119.5904,
+      "processed_unit": "bps",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000070",
+    "timestamp": {
+      "start": "2025-09-29 21:00:00",
+      "end": "2025-09-29 21:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站通信室SW002S5720-28P备用设备"
+    ]
+  },
+  {
+    "question": "复奉直流工程控制室SW002S5720-28P备用设备在2025年9月25日4时的端口入向流量是否为174889571.4433bps？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "s5720_28p_138005"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "s5720_28p",
+      "data_id": "s5720_28p_138005",
+      "timestamp": "2025-09-25 04:00:00",
+      "indicator_name": "端口入向流量",
+      "unit": "Mbps",
+      "value": 174.8895714432718
+    },
+    "indicator": [
+      "port_in_traffic"
+    ],
+    "processed_data": {
+      "processed_value": 174889571.4433,
+      "processed_unit": "bps",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000071",
+    "timestamp": {
+      "start": "2025-09-25 04:00:00",
+      "end": "2025-09-25 04:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程控制室SW002S5720-28P备用设备"
+    ]
+  },
+  {
+    "question": "溪洛渡换流站通信室SW002S5720-28P备用设备在2025年10月12日18时的PoE端口功率为0.0069kW，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "s5720_28p_103339"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "s5720_28p",
+      "data_id": "s5720_28p_103339",
+      "timestamp": "2025-10-12 18:00:00",
+      "indicator_name": "PoE端口功率",
+      "unit": "W",
+      "value": 6.877671454447665
+    },
+    "indicator": [
+      "poe_power"
+    ],
+    "processed_data": {
+      "processed_value": 0.0069,
+      "processed_unit": "kW",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000072",
+    "timestamp": {
+      "start": "2025-10-12 18:00:00",
+      "end": "2025-10-12 18:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站通信室SW002S5720-28P备用设备"
+    ]
+  },
+  {
+    "question": "2号主变SSZ11-50000_110B相在2025年10月17日1时的绕组热点温度是否为344.6921K？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "ssz11_50000_110_85898"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ssz11_50000_110",
+      "data_id": "ssz11_50000_110_85898",
+      "timestamp": "2025-10-17 01:00:00",
+      "indicator_name": "绕组热点温度",
+      "unit": "℃",
+      "value": 71.5420547755527
+    },
+    "indicator": [
+      "winding_hotspot_temp"
+    ],
+    "processed_data": {
+      "processed_value": 344.6921,
+      "processed_unit": "K",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000073",
+    "timestamp": {
+      "start": "2025-10-17 01:00:00",
+      "end": "2025-10-17 01:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "2号主变SSZ11-50000_110B相"
+    ]
+  },
+  {
+    "question": "3号主变SSZ11-50000_110A相在2025年11月11日17时的有载分接开关驱动电机电流是否为3452.8556mA？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "ssz11_50000_110_121602"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ssz11_50000_110",
+      "data_id": "ssz11_50000_110_121602",
+      "timestamp": "2025-11-11 17:00:00",
+      "indicator_name": "有载分接开关驱动电机电流",
+      "unit": "A",
+      "value": 3.4528555787285296
+    },
+    "indicator": [
+      "tap_motor_current"
+    ],
+    "processed_data": {
+      "processed_value": 3452.8556,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000074",
+    "timestamp": {
+      "start": "2025-11-11 17:00:00",
+      "end": "2025-11-11 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "3号主变SSZ11-50000_110A相"
+    ]
+  },
+  {
+    "question": "2025年10月14日13时的1号主变SSZ11-50000_110B相的有载分接开关驱动电机电流为3742.4046mA，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      "ssz11_50000_110_33206"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ssz11_50000_110",
+      "data_id": "ssz11_50000_110_33206",
+      "timestamp": "2025-10-14 13:00:00",
+      "indicator_name": "有载分接开关驱动电机电流",
+      "unit": "A",
+      "value": 3.7424046421089754
+    },
+    "indicator": [
+      "tap_motor_current"
+    ],
+    "processed_data": {
+      "processed_value": 3742.4046,
+      "processed_unit": "mA",
+      "value_modified": false
+    },
+    "qa_id": "qa_1_000075",
+    "timestamp": {
+      "start": "2025-10-14 13:00:00",
+      "end": "2025-10-14 13:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "1号主变SSZ11-50000_110B相"
+    ]
+  },
+  {
+    "question": "2号主变SSZ11-50000_110A相在2025年10月31日17时的绕组热点温度是否为48.6187K？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "ssz11_50000_110_68706"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ssz11_50000_110",
+      "data_id": "ssz11_50000_110_68706",
+      "timestamp": "2025-10-31 17:00:00",
+      "indicator_name": "绕组热点温度",
+      "unit": "℃",
+      "value": 66.7651540624333
+    },
+    "indicator": [
+      "winding_hotspot_temp"
+    ],
+    "processed_data": {
+      "processed_value": 48.6187,
+      "processed_unit": "K",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000076",
+    "timestamp": {
+      "start": "2025-10-31 17:00:00",
+      "end": "2025-10-31 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "2号主变SSZ11-50000_110A相"
+    ]
+  },
+  {
+    "question": "2025年11月10日19时的向家坝换流站极1系统300Mvar双水内冷调相机1号机组的冷却水压力为0.3683Pa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "synchronous_condenser_300mvar_double_water_cooling_86492"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "synchronous_condenser_300mvar_double_water_cooling",
+      "data_id": "synchronous_condenser_300mvar_double_water_cooling_86492",
+      "timestamp": "2025-11-10 19:00:00",
+      "indicator_name": "冷却水压力",
+      "unit": "MPa",
+      "value": 0.5103929138333048
+    },
+    "indicator": [
+      "cooling_water_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.3683,
+      "processed_unit": "Pa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000077",
+    "timestamp": {
+      "start": "2025-11-10 19:00:00",
+      "end": "2025-11-10 19:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站极1系统300Mvar双水内冷调相机1号机组"
+    ]
+  },
+  {
+    "question": "复奉直流工程极1系统300Mvar双水内冷调相机2号机组在2025年11月15日18时的定子电压是否为10.7044V？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "synchronous_condenser_300mvar_double_water_cooling_244507"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "synchronous_condenser_300mvar_double_water_cooling",
+      "data_id": "synchronous_condenser_300mvar_double_water_cooling_244507",
+      "timestamp": "2025-11-15 18:00:00",
+      "indicator_name": "定子电压",
+      "unit": "kV",
+      "value": 20.217333894000944
+    },
+    "indicator": [
+      "v_stator_max"
+    ],
+    "processed_data": {
+      "processed_value": 10.7044,
+      "processed_unit": "V",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000078",
+    "timestamp": {
+      "start": "2025-11-15 18:00:00",
+      "end": "2025-11-15 18:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程极1系统300Mvar双水内冷调相机2号机组"
+    ]
+  },
+  {
+    "question": "溪洛渡换流站极2系统300Mvar双水内冷调相机1号机组在2025年11月19日14时的冷却水压力为0.5592kPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "synchronous_condenser_300mvar_double_water_cooling_191967"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "synchronous_condenser_300mvar_double_water_cooling",
+      "data_id": "synchronous_condenser_300mvar_double_water_cooling_191967",
+      "timestamp": "2025-11-19 14:00:00",
+      "indicator_name": "冷却水压力",
+      "unit": "MPa",
+      "value": 0.4040062893199294
+    },
+    "indicator": [
+      "cooling_water_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.5592,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000079",
+    "timestamp": {
+      "start": "2025-11-19 14:00:00",
+      "end": "2025-11-19 14:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站极2系统300Mvar双水内冷调相机1号机组"
+    ]
+  },
+  {
+    "question": "锦屏换流站极2系统300Mvar双水内冷调相机1号机组在2025年11月28日0时的冷却水压力是否为0.6811kPa？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "synchronous_condenser_300mvar_double_water_cooling_51817"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "synchronous_condenser_300mvar_double_water_cooling",
+      "data_id": "synchronous_condenser_300mvar_double_water_cooling_51817",
+      "timestamp": "2025-11-28 00:00:00",
+      "indicator_name": "冷却水压力",
+      "unit": "MPa",
+      "value": 0.5126948547230192
+    },
+    "indicator": [
+      "cooling_water_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.6811,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000080",
+    "timestamp": {
+      "start": "2025-11-28 00:00:00",
+      "end": "2025-11-28 00:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极2系统300Mvar双水内冷调相机1号机组"
+    ]
+  },
+  {
+    "question": "2025年11月18日13时的锦屏换流站极1系统阀厅A1层备用设备双重阀风冷光电触发SF6气体绝缘的阀温度为28.1375°F，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "thyristor_converter_valve_800kv_279662"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "thyristor_converter_valve_800kv",
+      "data_id": "thyristor_converter_valve_800kv_279662",
+      "timestamp": "2025-11-18 13:00:00",
+      "indicator_name": "阀温度",
+      "unit": "°C",
+      "value": 31.8777318426951
+    },
+    "indicator": [
+      "valve_temperature"
+    ],
+    "processed_data": {
+      "processed_value": 28.1375,
+      "processed_unit": "°F",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000081",
+    "timestamp": {
+      "start": "2025-11-18 13:00:00",
+      "end": "2025-11-18 13:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统阀厅A1层备用设备双重阀风冷光电触发SF6气体绝缘"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统阀厅A1层主用设备双重阀水冷光电触发SF6气体绝缘在2025年11月27日9时的冷却水流量为196.4293m³/h，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "thyristor_converter_valve_800kv_104434"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "thyristor_converter_valve_800kv",
+      "data_id": "thyristor_converter_valve_800kv_104434",
+      "timestamp": "2025-11-27 09:00:00",
+      "indicator_name": "冷却水流量",
+      "unit": "L/min",
+      "value": 140.7305389221557
+    },
+    "indicator": [
+      "flow_water"
+    ],
+    "processed_data": {
+      "processed_value": 196.4293,
+      "processed_unit": "m³/h",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000082",
+    "timestamp": {
+      "start": "2025-11-27 09:00:00",
+      "end": "2025-11-27 09:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统阀厅A1层主用设备双重阀水冷光电触发SF6气体绝缘"
+    ]
+  },
+  {
+    "question": "锦屏换流站极1系统阀厅A1层备用设备双重阀风冷光电触发空气绝缘在2025年11月12日20时的阀温度为35.0825K，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "thyristor_converter_valve_800kv_261981"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "thyristor_converter_valve_800kv",
+      "data_id": "thyristor_converter_valve_800kv_261981",
+      "timestamp": "2025-11-12 20:00:00",
+      "indicator_name": "阀温度",
+      "unit": "°C",
+      "value": 31.012066384445937
+    },
+    "indicator": [
+      "valve_temperature"
+    ],
+    "processed_data": {
+      "processed_value": 35.0825,
+      "processed_unit": "K",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000083",
+    "timestamp": {
+      "start": "2025-11-12 20:00:00",
+      "end": "2025-11-12 20:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统阀厅A1层备用设备双重阀风冷光电触发空气绝缘"
+    ]
+  },
+  {
+    "question": "2025年12月2日19时的锦屏换流站极1系统阀厅A1层主用设备单阀风冷光电触发SF6气体绝缘的SF6气体压力为0.6124kPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "thyristor_converter_valve_800kv_69476"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "thyristor_converter_valve_800kv",
+      "data_id": "thyristor_converter_valve_800kv_69476",
+      "timestamp": "2025-12-02 19:00:00",
+      "indicator_name": "SF6气体压力",
+      "unit": "MPa",
+      "value": 0.5472447895290604
+    },
+    "indicator": [
+      "sf6_gas_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.6124,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000084",
+    "timestamp": {
+      "start": "2025-12-02 19:00:00",
+      "end": "2025-12-02 19:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站极1系统阀厅A1层主用设备单阀风冷光电触发SF6气体绝缘"
+    ]
+  },
+  {
+    "question": "直流保护系统阀厅UPS2备用设备在2025年9月4日10时的旁路电压为512.3099kV，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "ups_power_supply_20kva_32243"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ups_power_supply_20kva",
+      "data_id": "ups_power_supply_20kva_32243",
+      "timestamp": "2025-09-04 10:00:00",
+      "indicator_name": "旁路电压",
+      "unit": "V",
+      "value": 379.89747974568667
+    },
+    "indicator": [
+      "v_bypass"
+    ],
+    "processed_data": {
+      "processed_value": 512.3099,
+      "processed_unit": "kV",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000085",
+    "timestamp": {
+      "start": "2025-09-04 10:00:00",
+      "end": "2025-09-04 10:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "直流保护系统阀厅UPS2备用设备"
+    ]
+  },
+  {
+    "question": "直流保护系统阀厅UPS1主用设备在2025年9月16日11时的旁路电压为212.1299kV，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "ups_power_supply_20kva_14988"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ups_power_supply_20kva",
+      "data_id": "ups_power_supply_20kva_14988",
+      "timestamp": "2025-09-16 11:00:00",
+      "indicator_name": "旁路电压",
+      "unit": "V",
+      "value": 379.3138594184029
+    },
+    "indicator": [
+      "v_bypass"
+    ],
+    "processed_data": {
+      "processed_value": 212.1299,
+      "processed_unit": "kV",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000086",
+    "timestamp": {
+      "start": "2025-09-16 11:00:00",
+      "end": "2025-09-16 11:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "直流保护系统阀厅UPS1主用设备"
+    ]
+  },
+  {
+    "question": "2025年10月22日22时的站用电系统主控楼UPS1主用设备的电池温度为15.5198K，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "ups_power_supply_20kva_86039"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ups_power_supply_20kva",
+      "data_id": "ups_power_supply_20kva_86039",
+      "timestamp": "2025-10-22 22:00:00",
+      "indicator_name": "电池温度",
+      "unit": "°C",
+      "value": 20.464717015535506
+    },
+    "indicator": [
+      "battery_temp"
+    ],
+    "processed_data": {
+      "processed_value": 15.5198,
+      "processed_unit": "K",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000087",
+    "timestamp": {
+      "start": "2025-10-22 22:00:00",
+      "end": "2025-10-22 22:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "站用电系统主控楼UPS1主用设备"
+    ]
+  },
+  {
+    "question": "直流保护系统阀厅UPS1主用设备在2025年10月22日5时的旁路电压为563.2731kV，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "ups_power_supply_20kva_15846"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "ups_power_supply_20kva",
+      "data_id": "ups_power_supply_20kva_15846",
+      "timestamp": "2025-10-22 05:00:00",
+      "indicator_name": "旁路电压",
+      "unit": "V",
+      "value": 383.7888652382041
+    },
+    "indicator": [
+      "v_bypass"
+    ],
+    "processed_data": {
+      "processed_value": 563.2731,
+      "processed_unit": "kV",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000088",
+    "timestamp": {
+      "start": "2025-10-22 05:00:00",
+      "end": "2025-10-22 05:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "直流保护系统阀厅UPS1主用设备"
+    ]
+  },
+  {
+    "question": "2025年10月21日22时的锦屏换流站主控楼VRV1号设备主用设备的系统总功率为15.2064W，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vrv_15839"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vrv",
+      "data_id": "vrv_15839",
+      "timestamp": "2025-10-21 22:00:00",
+      "indicator_name": "系统总功率",
+      "unit": "kW",
+      "value": 10.63357035062946
+    },
+    "indicator": [
+      "total_power"
+    ],
+    "processed_data": {
+      "processed_value": 15.2064,
+      "processed_unit": "W",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000089",
+    "timestamp": {
+      "start": "2025-10-21 22:00:00",
+      "end": "2025-10-21 22:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "锦屏换流站主控楼VRV1号设备主用设备"
+    ]
+  },
+  {
+    "question": "复奉直流工程主控楼VRV1号设备主用设备在2025年9月17日10时的低压压力为0.384kPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vrv_120275"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vrv",
+      "data_id": "vrv_120275",
+      "timestamp": "2025-09-17 10:00:00",
+      "indicator_name": "低压压力",
+      "unit": "MPa",
+      "value": 0.5946733665607096
+    },
+    "indicator": [
+      "low_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.384,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000090",
+    "timestamp": {
+      "start": "2025-09-17 10:00:00",
+      "end": "2025-09-17 10:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程主控楼VRV1号设备主用设备"
+    ]
+  },
+  {
+    "question": "复奉直流工程主控楼VRV1号设备主用设备在2025年10月22日22时的低压压力为0.3965kPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vrv_121127"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vrv",
+      "data_id": "vrv_121127",
+      "timestamp": "2025-10-22 22:00:00",
+      "indicator_name": "低压压力",
+      "unit": "MPa",
+      "value": 0.6264874515378775
+    },
+    "indicator": [
+      "low_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.3965,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000091",
+    "timestamp": {
+      "start": "2025-10-22 22:00:00",
+      "end": "2025-10-22 22:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程主控楼VRV1号设备主用设备"
+    ]
+  },
+  {
+    "question": "向家坝换流站阀厅VRV2号设备备用设备在2025年10月14日13时的低压压力为0.779kPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vrv_68294"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vrv",
+      "data_id": "vrv_68294",
+      "timestamp": "2025-10-14 13:00:00",
+      "indicator_name": "低压压力",
+      "unit": "MPa",
+      "value": 0.6112263479554285
+    },
+    "indicator": [
+      "low_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.779,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000092",
+    "timestamp": {
+      "start": "2025-10-14 13:00:00",
+      "end": "2025-10-14 13:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站阀厅VRV2号设备备用设备"
+    ]
+  },
+  {
+    "question": "2025年10月5日21时的古泉换流站极2系统4号阀塔备用设备±1100kV柔直换流阀的SF6气体压力为0.7743kPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vsc_converter_valve_1100kv_68086"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vsc_converter_valve_1100kv",
+      "data_id": "vsc_converter_valve_1100kv_68086",
+      "timestamp": "2025-10-05 21:00:00",
+      "indicator_name": "SF6气体压力",
+      "unit": "MPa",
+      "value": 0.5470618578844232
+    },
+    "indicator": [
+      "sf6_gas_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.7743,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000093",
+    "timestamp": {
+      "start": "2025-10-05 21:00:00",
+      "end": "2025-10-05 21:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "古泉换流站极2系统4号阀塔备用设备±1100kV柔直换流阀"
+    ]
+  },
+  {
+    "question": "昌吉换流站极1系统2号阀塔备用设备±1100kV柔直换流阀在2025年9月24日16时的SF6气体压力是否为0.6567kPa？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vsc_converter_valve_1100kv_32729"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vsc_converter_valve_1100kv",
+      "data_id": "vsc_converter_valve_1100kv_32729",
+      "timestamp": "2025-09-24 16:00:00",
+      "indicator_name": "SF6气体压力",
+      "unit": "MPa",
+      "value": 0.5530264650123989
+    },
+    "indicator": [
+      "sf6_gas_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.6567,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000094",
+    "timestamp": {
+      "start": "2025-09-24 16:00:00",
+      "end": "2025-09-24 16:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "昌吉换流站极1系统2号阀塔备用设备±1100kV柔直换流阀"
+    ]
+  },
+  {
+    "question": "昌吉换流站极1系统2号阀塔备用设备±1100kV柔直换流阀在2025年9月1日3时的SF6气体压力是否为0.7406kPa？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vsc_converter_valve_1100kv_32164"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vsc_converter_valve_1100kv",
+      "data_id": "vsc_converter_valve_1100kv_32164",
+      "timestamp": "2025-09-01 03:00:00",
+      "indicator_name": "SF6气体压力",
+      "unit": "MPa",
+      "value": 0.5489524215461499
+    },
+    "indicator": [
+      "sf6_gas_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.7406,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000095",
+    "timestamp": {
+      "start": "2025-09-01 03:00:00",
+      "end": "2025-09-01 03:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "昌吉换流站极1系统2号阀塔备用设备±1100kV柔直换流阀"
+    ]
+  },
+  {
+    "question": "昆柳龙直流工程极2系统2号阀塔备用设备±1100kV柔直换流阀在2025年9月17日15时的SF6气体压力为0.6379kPa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "vsc_converter_valve_1100kv_102736"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "vsc_converter_valve_1100kv",
+      "data_id": "vsc_converter_valve_1100kv_102736",
+      "timestamp": "2025-09-17 15:00:00",
+      "indicator_name": "SF6气体压力",
+      "unit": "MPa",
+      "value": 0.5495145949544549
+    },
+    "indicator": [
+      "sf6_gas_pressure"
+    ],
+    "processed_data": {
+      "processed_value": 0.6379,
+      "processed_unit": "kPa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000096",
+    "timestamp": {
+      "start": "2025-09-17 15:00:00",
+      "end": "2025-09-17 15:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "昆柳龙直流工程极2系统2号阀塔备用设备±1100kV柔直换流阀"
+    ]
+  },
+  {
+    "question": "2025年9月19日23时的复奉直流工程电缆层2号桥架XQJ的桥架空间占用率为32.0463m³/h，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "xqj_85248"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "xqj",
+      "data_id": "xqj_85248",
+      "timestamp": "2025-09-19 23:00:00",
+      "indicator_name": "桥架空间占用率",
+      "unit": "%",
+      "value": 27.359767772426956
+    },
+    "indicator": [
+      "space_occupancy_ratio"
+    ],
+    "processed_data": {
+      "processed_value": 32.0463,
+      "processed_unit": "m³/h",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000097",
+    "timestamp": {
+      "start": "2025-09-19 23:00:00",
+      "end": "2025-09-19 23:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程电缆层2号桥架XQJ"
+    ]
+  },
+  {
+    "question": "溪洛渡换流站电缆层1号桥架XQJ在2025年9月21日4时的桥架载荷率为51.569Pa，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "xqj_67733"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "xqj",
+      "data_id": "xqj_67733",
+      "timestamp": "2025-09-21 04:00:00",
+      "indicator_name": "桥架载荷率",
+      "unit": "%",
+      "value": 46.650845858514
+    },
+    "indicator": [
+      "load_ratio"
+    ],
+    "processed_data": {
+      "processed_value": 51.569,
+      "processed_unit": "Pa",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000098",
+    "timestamp": {
+      "start": "2025-09-21 04:00:00",
+      "end": "2025-09-21 04:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "溪洛渡换流站电缆层1号桥架XQJ"
+    ]
+  },
+  {
+    "question": "向家坝换流站控制楼1号桥架XQJ在2025年9月30日10时的桥架空间占用率为29.5526kW，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "xqj_50411"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "xqj",
+      "data_id": "xqj_50411",
+      "timestamp": "2025-09-30 10:00:00",
+      "indicator_name": "桥架空间占用率",
+      "unit": "%",
+      "value": 22.56253781519989
+    },
+    "indicator": [
+      "space_occupancy_ratio"
+    ],
+    "processed_data": {
+      "processed_value": 29.5526,
+      "processed_unit": "kW",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000099",
+    "timestamp": {
+      "start": "2025-09-30 10:00:00",
+      "end": "2025-09-30 10:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "向家坝换流站控制楼1号桥架XQJ"
+    ]
+  },
+  {
+    "question": "2025年8月17日17时的复奉直流工程电缆层2号桥架XQJ的桥架空间占用率为27.3958%RH，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "单位修改+数值修改",
+    "data_ids": [
+      "xqj_84450"
+    ],
+    "mysql_data": {
+      "schema": "power_models",
+      "table": "xqj",
+      "data_id": "xqj_84450",
+      "timestamp": "2025-08-17 17:00:00",
+      "indicator_name": "桥架空间占用率",
+      "unit": "%",
+      "value": 21.847759643498524
+    },
+    "indicator": [
+      "space_occupancy_ratio"
+    ],
+    "processed_data": {
+      "processed_value": 27.3958,
+      "processed_unit": "%RH",
+      "value_modified": true
+    },
+    "qa_id": "qa_1_000100",
+    "timestamp": {
+      "start": "2025-08-17 17:00:00",
+      "end": "2025-08-17 17:00:00"
+    },
+    "qa_type": "comparison",
+    "device_names": [
+      "复奉直流工程电缆层2号桥架XQJ"
+    ]
+  }
+]

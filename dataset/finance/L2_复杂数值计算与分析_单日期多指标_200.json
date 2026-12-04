@@ -1,0 +1,6658 @@
+[
+  {
+    "qa_id": "qa_2_000779",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月23日的单位成交量推动的价格变化是否大于0.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算单位成交量推动的价格变化",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_volume)",
+        "calculated_result": 5.995655330123964e-08,
+        "expected_result": 5.995655330123964e-08,
+        "tolerance": 0.0001,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 13.8,
+          "daily_preclose": 13.14,
+          "daily_volume": 11007971.0,
+          "date": "2025-10-23"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月23日 的daily_close = 13.8",
+          "步骤2: 提取 2025年10月23日 的daily_preclose = 13.14",
+          "步骤3: 提取 2025年10月23日 的daily_volume = 11007971.0",
+          "计算步骤: (daily_close - daily_preclose) / daily_volume",
+          "计算结果: 0.000000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断单位成交量推动的价格变化是否大于0.0",
+        "formula": "compare_greater_than(0.000000, 0.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 5.995655330123964e-08,
+          "threshold": 0.0
+        }
+      }
+    ],
+    "qa_type": "price_change_per_volume",
+    "date": "2025-10-23",
+    "formula": "单位成交量推动的价格变化",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441155
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose",
+      "daily_volume"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000742",
+    "question": "深圳市物业发展(集团)股份有限公司的现金流覆盖率在2025年10月21日是否大于0.18？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额 = 每股经营现金流 × 总股本",
+        "formula": "multiply(-0.179900, 528373849.000000)",
+        "calculated_result": -95054455.4351,
+        "expected_result": -95054455.4351,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.1799,
+            "cleaned_value": -0.1799,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 528373849.0,
+            "cleaned_value": 528373849.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算现金流覆盖率",
+        "formula": "divide(-95054455.435100, 13399036580.490000)",
+        "calculated_result": -0.007094126123478639,
+        "expected_result": -0.007094126123478639,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -95054455.4351,
+          "tot_liab": {
+            "value": 13399036580.49,
+            "cleaned_value": 13399036580.49,
+            "name": "负债合计"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断现金流覆盖率是否大于阈值",
+        "formula": "compare_greater_than(-0.007094, 0.18)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -0.007094126123478639,
+          "threshold": 0.18
+        }
+      }
+    ],
+    "qa_type": "cash_flow_coverage",
+    "date": "2025-10-21",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000011.SZ",
+    "table_id": "000011.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430842
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "tot_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000721",
+    "question": "深圳国华网安科技股份有限公司的现金流覆盖率在2025年10月28日是否大于0.18？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额 = 每股经营现金流 × 总股本",
+        "formula": "multiply(-0.222200, 132380282.000000)",
+        "calculated_result": -29414898.6604,
+        "expected_result": -29414898.6604,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.2222,
+            "cleaned_value": -0.2222,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 132380282.0,
+            "cleaned_value": 132380282.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算现金流覆盖率",
+        "formula": "divide(-29414898.660400, 249050683.960000)",
+        "calculated_result": -0.11810808222925548,
+        "expected_result": -0.11810808222925548,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -29414898.6604,
+          "tot_liab": {
+            "value": 249050683.96,
+            "cleaned_value": 249050683.96,
+            "name": "负债合计"
+          },
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断现金流覆盖率是否大于阈值",
+        "formula": "compare_greater_than(-0.118108, 0.18)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -0.11810808222925548,
+          "threshold": 0.18
+        }
+      }
+    ],
+    "qa_type": "cash_flow_coverage",
+    "date": "2025-10-28",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456637
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "tot_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000709",
+    "question": "深圳市振业(集团)股份有限公司的盈利现金含量在2025年10月24日是否大于0.9？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额",
+        "formula": "multiply(0.538700, 1349995046.000000)",
+        "calculated_result": 727242331.2801999,
+        "expected_result": 727242331.2801999,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": 0.5387,
+            "cleaned_value": 0.5387,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 1349995046.0,
+            "cleaned_value": 1349995046.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算盈利现金含量",
+        "formula": "divide(727242331.280200, -70976610.990000)",
+        "calculated_result": -10.2462250752246,
+        "expected_result": -10.2462250752246,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": 727242331.2801999,
+          "net_profit_excl_min_int_inc": {
+            "value": -70976610.99,
+            "cleaned_value": -70976610.99,
+            "name": "净利润(元)"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断盈利现金含量是否大于0.9",
+        "formula": "compare_greater_than(-10.246225, 0.9)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "qoe": -10.2462250752246,
+          "threshold": 0.9
+        }
+      }
+    ],
+    "qa_type": "quality_of_earnings",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446316
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "net_profit_excl_min_int_inc"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000791",
+    "question": "平安银行股份有限公司的自由流通换手额在2025年10月31日是否大于2.3亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算隐含股价 = 总市值 / 总股本",
+        "formula": "divide(21967499.400100, 19405918198.000000)",
+        "calculated_result": 0.001131999999998145,
+        "expected_result": 0.001131999999998145,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_val_mv": {
+            "value": 21967499.4001,
+            "cleaned_value": 21967499.4001,
+            "name": "当日总市值"
+          },
+          "total_ashares": {
+            "value": 19405918198.0,
+            "cleaned_value": 19405918198.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "multiplication",
+        "description": "计算自由流通换手额",
+        "formula": "multiply(multiply(0.011889, 8160481215.000000), 0.001132)",
+        "calculated_result": 109825.83967581982,
+        "expected_result": 109825.83967581982,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "turn_freeshares": {
+            "value": 0.0118889181218463,
+            "cleaned_value": 0.0118889181218463,
+            "name": "自由流通股本换手率"
+          },
+          "free_float_shares": {
+            "value": 8160481215.0,
+            "cleaned_value": 8160481215.0,
+            "name": "自由流通股本"
+          },
+          "implied_price": 0.001131999999998145,
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断自由流通换手额是否大于阈值",
+        "formula": "compare_greater_than(109825.839676, 2300000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "turnover_value": 109825.83967581982,
+          "threshold": 2300000000.0
+        }
+      }
+    ],
+    "qa_type": "free_float_turnover_value",
+    "date": "2025-10-31",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000001.SZ",
+    "table_id": "000001.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472127
+    ],
+    "indicator": [
+      "turn_freeshares",
+      "free_float_shares",
+      "s_val_mv",
+      "total_ashares"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000747",
+    "question": "平安银行股份有限公司的现金流覆盖率在2025年10月29日是否大于0.45？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额 = 每股经营现金流 × 总股本",
+        "formula": "multiply(3.699000, 19405918198.000000)",
+        "calculated_result": 71782491414.402,
+        "expected_result": 71782491414.402,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": 3.699,
+            "cleaned_value": 3.699,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 19405918198.0,
+            "cleaned_value": 19405918198.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-29"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算现金流覆盖率",
+        "formula": "divide(71782491414.401993, 5248834000000.000000)",
+        "calculated_result": 0.013675892858185644,
+        "expected_result": 0.013675892858185644,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": 71782491414.402,
+          "tot_liab": {
+            "value": 5248834000000.0,
+            "cleaned_value": 5248834000000.0,
+            "name": "负债合计"
+          },
+          "date": "2025-10-29"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断现金流覆盖率是否大于阈值",
+        "formula": "compare_greater_than(0.013676, 0.45)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 0.013675892858185644,
+          "threshold": 0.45
+        }
+      }
+    ],
+    "qa_type": "cash_flow_coverage",
+    "date": "2025-10-29",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000001.SZ",
+    "table_id": "000001.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3461799
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "tot_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000769",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月20日的隔夜收益率是否大于-0.25%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算隔夜收益率/开盘缺口",
+        "formula": "divide(subtract(daily_open, daily_preclose), daily_preclose) * 100",
+        "calculated_result": 0.6009615384615257,
+        "expected_result": 0.6009615384615257,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_open": 8.37,
+          "daily_preclose": 8.32,
+          "date": "2025-10-20"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月20日 的daily_open = 8.37",
+          "步骤2: 提取 2025年10月20日 的daily_preclose = 8.32",
+          "计算步骤: (daily_open - daily_preclose) / daily_preclose × 100%",
+          "计算结果: 0.60%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断隔夜收益率/开盘缺口是否大于-0.25%",
+        "formula": "compare_greater_than(0.60, -0.25)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.6009615384615257,
+          "threshold": -0.25
+        }
+      }
+    ],
+    "qa_type": "overnight_return",
+    "date": "2025-10-20",
+    "formula": "隔夜收益率/开盘缺口",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425859
+    ],
+    "indicator": [
+      "daily_open",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000781",
+    "question": "深圳市全新好股份有限公司的在2025年10月24日的单位成交量推动的价格变化是否大于-0.0？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算单位成交量推动的价格变化",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_volume)",
+        "calculated_result": -1.9007070630274056e-09,
+        "expected_result": -1.9007070630274056e-09,
+        "tolerance": 0.0001,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.38,
+          "daily_preclose": 7.39,
+          "daily_volume": 5261200.0,
+          "date": "2025-10-24"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月24日 的daily_close = 7.38",
+          "步骤2: 提取 2025年10月24日 的daily_preclose = 7.39",
+          "步骤3: 提取 2025年10月24日 的daily_volume = 5261200.0",
+          "计算步骤: (daily_close - daily_preclose) / daily_volume",
+          "计算结果: -0.000000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断单位成交量推动的价格变化是否大于-0.0",
+        "formula": "compare_greater_than(-0.000000, -0.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -1.9007070630274056e-09,
+          "threshold": -0.0
+        }
+      }
+    ],
+    "qa_type": "price_change_per_volume",
+    "date": "2025-10-24",
+    "formula": "单位成交量推动的价格变化",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446317
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose",
+      "daily_volume"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000749",
+    "question": "深圳国华网安科技股份有限公司的市值加权ROE在2025年10月24日是否大于17.2亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算市值加权ROE = ROE × 总市值",
+        "formula": "multiply(-135.832400, 177919.099000)",
+        "calculated_result": -24167178.2230076,
+        "expected_result": -24167178.2230076,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_profit_roe": {
+            "value": -135.8324,
+            "cleaned_value": -135.8324,
+            "name": "单季ROE"
+          },
+          "s_val_mv": {
+            "value": 177919.099,
+            "cleaned_value": 177919.099,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市值加权ROE是否大于阈值",
+        "formula": "compare_greater_than(-24167178.223008, 17200000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "weighted_roe": -24167178.2230076,
+          "threshold": 17200000000.0
+        }
+      }
+    ],
+    "qa_type": "market_cap_weighted_roe",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446315
+    ],
+    "indicator": [
+      "fin_profit_roe",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000770",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月23日的全天收益率是否大于-1.84%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算全天收益率",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_preclose) * 100",
+        "calculated_result": 5.022831050228311,
+        "expected_result": 5.022831050228311,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 13.8,
+          "daily_preclose": 13.14,
+          "date": "2025-10-23"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月23日 的daily_close = 13.8",
+          "步骤2: 提取 2025年10月23日 的daily_preclose = 13.14",
+          "计算步骤: (daily_close - daily_preclose) / daily_preclose × 100%",
+          "计算结果: 5.02%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断全天收益率是否大于-1.84%",
+        "formula": "compare_greater_than(5.02, -1.84)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 5.022831050228311,
+          "threshold": -1.84
+        }
+      }
+    ],
+    "qa_type": "full_day_return",
+    "date": "2025-10-23",
+    "formula": "全天收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441155
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000667",
+    "question": "深圳市振业(集团)股份有限公司的经营性净负债在2025年10月30日是否大于2940072721.0？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(11090000819.690001, 15421340855.049999)",
+        "calculated_result": -4331340035.359999,
+        "expected_result": -4331340035.359999,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 11090000819.69,
+            "cleaned_value": 11090000819.69,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 15421340855.05,
+            "cleaned_value": 15421340855.05,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断经营性净负债是否大于2940072721.0",
+        "formula": "compare_greater_than(-4331340035.359999, 2940072721.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "nol": -4331340035.359999,
+          "threshold": 2940072721.0
+        }
+      }
+    ],
+    "qa_type": "net_operating_liabilities",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3466966
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000754",
+    "question": "中国宝安集团股份有限公司的核心利润率在2025年10月24日是否大于8.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算核心利润率 = 扣非净利润 / 营业收入",
+        "formula": "divide(126746768.550000, 10839305325.030001)",
+        "calculated_result": 0.011693255679154807,
+        "expected_result": 0.011693255679154807,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_deductedprofit": {
+            "value": 126746768.55,
+            "cleaned_value": 126746768.55,
+            "name": "扣除非经常性损益后的净利润"
+          },
+          "oper_rev": {
+            "value": 10839305325.03,
+            "cleaned_value": 10839305325.03,
+            "name": "营业收入(元)"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断核心利润率是否大于0.08",
+        "formula": "compare_greater_than(0.011693, 0.08)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "margin": 0.011693255679154807,
+          "threshold": 0.08
+        }
+      }
+    ],
+    "qa_type": "core_profit_margin",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000009.SZ",
+    "table_id": "000009.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446319
+    ],
+    "indicator": [
+      "s_fa_deductedprofit",
+      "oper_rev"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000795",
+    "question": "万科企业股份有限公司的营收市值比在2025年10月23日是否大于0.32？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营收市值比 = 营业收入 / 总市值",
+        "formula": "divide(105323304409.139999, 7611792.642500)",
+        "calculated_result": 13836.859378048934,
+        "expected_result": 13836.859378048934,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_rev": {
+            "value": 105323304409.14,
+            "cleaned_value": 105323304409.14,
+            "name": "营业收入(元)"
+          },
+          "s_val_mv": {
+            "value": 7611792.6425,
+            "cleaned_value": 7611792.6425,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-23"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市销率倒数（营收市值比）是否大于0.32",
+        "formula": "compare_greater_than(13836.859378, 0.32)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 13836.859378048934,
+          "threshold": 0.32
+        }
+      }
+    ],
+    "qa_type": "revenue_to_mv",
+    "date": "2025-10-23",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000002.SZ",
+    "table_id": "000002.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441154
+    ],
+    "indicator": [
+      "oper_rev",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000790",
+    "question": "深圳市振业(集团)股份有限公司的净负债/市值在2025年10月20日是否大于0.66？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(10479169922.889999, 14235764613.660000)",
+        "calculated_result": -3756594690.7700005,
+        "expected_result": -3756594690.7700005,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 10479169922.89,
+            "cleaned_value": 10479169922.89,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 14235764613.66,
+            "cleaned_value": 14235764613.66,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算净负债/市值",
+        "formula": "divide(-3756594690.770000, 1622694.045300)",
+        "calculated_result": -2315.0357281772667,
+        "expected_result": -2315.0357281772667,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "nol": -3756594690.7700005,
+          "s_val_mv": {
+            "value": 1622694.0453,
+            "cleaned_value": 1622694.0453,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断净负债/市值是否大于0.66",
+        "formula": "compare_greater_than(-2315.035728, 0.66)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -2315.0357281772667,
+          "threshold": 0.66
+        }
+      }
+    ],
+    "qa_type": "net_debt_to_mv",
+    "date": "2025-10-20",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425678
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000738",
+    "question": "深圳市全新好股份有限公司的在2025年10月24日的日内收益率是否大于-2.08%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算日内收益率",
+        "formula": "divide(subtract(daily_close, daily_open), daily_open) * 100",
+        "calculated_result": -0.1353179972936372,
+        "expected_result": -0.1353179972936372,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.38,
+          "daily_open": 7.39,
+          "date": "2025-10-24"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月24日 的daily_close = 7.38",
+          "步骤2: 提取 2025年10月24日 的daily_open = 7.39",
+          "计算步骤: (daily_close - daily_open) / daily_open × 100%",
+          "计算结果: -0.14%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断日内收益率是否大于-2.08%",
+        "formula": "compare_greater_than(-0.14, -2.08)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -0.1353179972936372,
+          "threshold": -2.08
+        }
+      }
+    ],
+    "qa_type": "intraday_return",
+    "date": "2025-10-24",
+    "formula": "日内收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446317
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000764",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月27日的日内收益率是否大于-0.2%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算日内收益率",
+        "formula": "divide(subtract(daily_close, daily_open), daily_open) * 100",
+        "calculated_result": -0.914285714285715,
+        "expected_result": -0.914285714285715,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 8.67,
+          "daily_open": 8.75,
+          "date": "2025-10-27"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月27日 的daily_close = 8.67",
+          "步骤2: 提取 2025年10月27日 的daily_open = 8.75",
+          "计算步骤: (daily_close - daily_open) / daily_open × 100%",
+          "计算结果: -0.91%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断日内收益率是否大于-0.2%",
+        "formula": "compare_greater_than(-0.91, -0.2)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -0.914285714285715,
+          "threshold": -0.2
+        }
+      }
+    ],
+    "qa_type": "intraday_return",
+    "date": "2025-10-27",
+    "formula": "日内收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451658
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000760",
+    "question": "广东风华高新科技股份有限公司的ROIC代理在2025年10月24日是否大于29.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(8683785855.010000, 3752653579.150000)",
+        "calculated_result": 4931132275.860001,
+        "expected_result": 4931132275.860001,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 8683785855.01,
+            "cleaned_value": 8683785855.01,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 3752653579.15,
+            "cleaned_value": 3752653579.15,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产 = 有形资产 + 净营运资本",
+        "formula": "add(11886206923.660000, 4931132275.860001)",
+        "calculated_result": 16817339199.52,
+        "expected_result": 16817339199.52,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 11886206923.66,
+            "cleaned_value": 11886206923.66,
+            "name": "有形资产"
+          },
+          "nwc": 4931132275.860001,
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "division",
+        "description": "计算ROIC代理 = 净利润 / 经营性资产",
+        "formula": "divide(166828996.740000, 16817339199.520000)",
+        "calculated_result": 0.009920058979648911,
+        "expected_result": 0.009920058979648911,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "net_profit_excl_min_int_inc": {
+            "value": 166828996.74,
+            "cleaned_value": 166828996.74,
+            "name": "净利润(元)"
+          },
+          "operating_assets": 16817339199.52,
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_4",
+        "task_type": "comparison",
+        "description": "判断ROIC代理是否大于0.29",
+        "formula": "compare_greater_than(0.009920, 0.29)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "roic": 0.009920058979648911,
+          "threshold": 0.29
+        }
+      }
+    ],
+    "qa_type": "roic_proxy",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000636.SZ",
+    "table_id": "000636.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446498
+    ],
+    "indicator": [
+      "net_profit_excl_min_int_inc",
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000661",
+    "question": "宁夏英力特化工股份有限公司的经营性净负债在2025年10月27日是否大于204006709.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(1449832900.310000, 796896637.760000)",
+        "calculated_result": 652936262.55,
+        "expected_result": 652936262.55,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 1449832900.31,
+            "cleaned_value": 1449832900.31,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 796896637.76,
+            "cleaned_value": 796896637.76,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断经营性净负债是否大于204006709.0",
+        "formula": "compare_greater_than(652936262.550000, 204006709.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "nol": 652936262.55,
+          "threshold": 204006709.0
+        }
+      }
+    ],
+    "qa_type": "net_operating_liabilities",
+    "date": "2025-10-27",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451658
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000725",
+    "question": "神州高铁技术股份有限公司的现金流覆盖率在2025年10月27日是否大于0.27？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额 = 每股经营现金流 × 总股本",
+        "formula": "multiply(-0.014800, 2716377683.000000)",
+        "calculated_result": -40202389.7084,
+        "expected_result": -40202389.7084,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.0148,
+            "cleaned_value": -0.0148,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 2716377683.0,
+            "cleaned_value": 2716377683.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算现金流覆盖率",
+        "formula": "divide(-40202389.708400, 6090827881.120000)",
+        "calculated_result": -0.0066004803440624345,
+        "expected_result": -0.0066004803440624345,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -40202389.7084,
+          "tot_liab": {
+            "value": 6090827881.12,
+            "cleaned_value": 6090827881.12,
+            "name": "负债合计"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断现金流覆盖率是否大于阈值",
+        "formula": "compare_greater_than(-0.006600, 0.27)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -0.0066004803440624345,
+          "threshold": 0.27
+        }
+      }
+    ],
+    "qa_type": "cash_flow_coverage",
+    "date": "2025-10-27",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000008.SZ",
+    "table_id": "000008.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451479
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "tot_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000744",
+    "question": "海南京粮控股股份有限公司的营业杠杆在2025年10月21日是否大于1.69？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营业杠杆 = 营业利润增长率 / 营收增长率",
+        "formula": "divide(0.923810, 0.542857)",
+        "calculated_result": 1.7017543859649127,
+        "expected_result": 1.7017543859649127,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_growth_q_operprofitgrowrate": {
+            "value": 0.923809523809524,
+            "cleaned_value": 0.923809523809524,
+            "name": "单季度营业利润同比增长率"
+          },
+          "fin_growth_q_torgrowrate": {
+            "value": 0.5428571428571428,
+            "cleaned_value": 0.5428571428571428,
+            "name": "单季度营业收入同比增长率"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断营业杠杆是否大于1.69",
+        "formula": "compare_greater_than(1.701754, 1.69)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "leverage": 1.7017543859649127,
+          "threshold": 1.69
+        }
+      }
+    ],
+    "qa_type": "operating_leverage",
+    "date": "2025-10-21",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000505.SZ",
+    "table_id": "000505.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430926
+    ],
+    "indicator": [
+      "fin_growth_q_operprofitgrowrate",
+      "fin_growth_q_torgrowrate"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000705",
+    "question": "平安银行股份有限公司的自由流通换手额在2025年10月22日是否大于5.6亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算隐含股价 = 总市值 / 总股本",
+        "formula": "divide(22355617.764100, 19405918198.000000)",
+        "calculated_result": 0.0011520000000002062,
+        "expected_result": 0.0011520000000002062,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_val_mv": {
+            "value": 22355617.7641,
+            "cleaned_value": 22355617.7641,
+            "name": "当日总市值"
+          },
+          "total_ashares": {
+            "value": 19405918198.0,
+            "cleaned_value": 19405918198.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-22"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "multiplication",
+        "description": "计算自由流通换手额",
+        "formula": "multiply(multiply(0.010216, 8160481215.000000), 0.001152)",
+        "calculated_result": 96042.6074880163,
+        "expected_result": 96042.6074880163,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "turn_freeshares": {
+            "value": 0.0102163483749897,
+            "cleaned_value": 0.0102163483749897,
+            "name": "自由流通股本换手率"
+          },
+          "free_float_shares": {
+            "value": 8160481215.0,
+            "cleaned_value": 8160481215.0,
+            "name": "自由流通股本"
+          },
+          "implied_price": 0.0011520000000002062,
+          "date": "2025-10-22"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断自由流通换手额是否大于阈值",
+        "formula": "compare_greater_than(96042.607488, 5600000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "turnover_value": 96042.6074880163,
+          "threshold": 5600000000.0
+        }
+      }
+    ],
+    "qa_type": "free_float_turnover_value",
+    "date": "2025-10-22",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000001.SZ",
+    "table_id": "000001.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3435993
+    ],
+    "indicator": [
+      "turn_freeshares",
+      "free_float_shares",
+      "s_val_mv",
+      "total_ashares"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000650",
+    "question": "万科企业股份有限公司的ROIC代理在2025年10月30日是否大于11.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(838928589125.050049, 641072773099.339966)",
+        "calculated_result": 197855816025.71008,
+        "expected_result": 197855816025.71008,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 838928589125.05,
+            "cleaned_value": 838928589125.05,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 641072773099.34,
+            "cleaned_value": 641072773099.34,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产 = 有形资产 + 净营运资本",
+        "formula": "add(126186092586.210007, 197855816025.710083)",
+        "calculated_result": 324041908611.9201,
+        "expected_result": 324041908611.9201,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 126186092586.21,
+            "cleaned_value": 126186092586.21,
+            "name": "有形资产"
+          },
+          "nwc": 197855816025.71008,
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "division",
+        "description": "计算ROIC代理 = 净利润 / 经营性资产",
+        "formula": "divide(-11946573688.120001, 324041908611.920105)",
+        "calculated_result": -0.03686737230778222,
+        "expected_result": -0.03686737230778222,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "net_profit_excl_min_int_inc": {
+            "value": -11946573688.12,
+            "cleaned_value": -11946573688.12,
+            "name": "净利润(元)"
+          },
+          "operating_assets": 324041908611.9201,
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_4",
+        "task_type": "comparison",
+        "description": "判断ROIC代理是否大于0.11",
+        "formula": "compare_greater_than(-0.036867, 0.11)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "roic": -0.03686737230778222,
+          "threshold": 0.11
+        }
+      }
+    ],
+    "qa_type": "roic_proxy",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000002.SZ",
+    "table_id": "000002.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3466964
+    ],
+    "indicator": [
+      "net_profit_excl_min_int_inc",
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000799",
+    "question": "深圳市振业(集团)股份有限公司的市值加权ROE在2025年10月23日是否大于15.1亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算市值加权ROE = ROE × 总市值",
+        "formula": "multiply(-0.844600, 1910242.990100)",
+        "calculated_result": -1613391.22943846,
+        "expected_result": -1613391.22943846,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_profit_roe": {
+            "value": -0.8446,
+            "cleaned_value": -0.8446,
+            "name": "单季ROE"
+          },
+          "s_val_mv": {
+            "value": 1910242.9901,
+            "cleaned_value": 1910242.9901,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-23"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市值加权ROE是否大于阈值",
+        "formula": "compare_greater_than(-1613391.229438, 15100000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "weighted_roe": -1613391.22943846,
+          "threshold": 15100000000.0
+        }
+      }
+    ],
+    "qa_type": "market_cap_weighted_roe",
+    "date": "2025-10-23",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441156
+    ],
+    "indicator": [
+      "fin_profit_roe",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000719",
+    "question": "平安银行股份有限公司的盈利现金含量在2025年10月30日是否大于1.39？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额",
+        "formula": "multiply(3.699000, 19405918198.000000)",
+        "calculated_result": 71782491414.402,
+        "expected_result": 71782491414.402,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": 3.699,
+            "cleaned_value": 3.699,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 19405918198.0,
+            "cleaned_value": 19405918198.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算盈利现金含量",
+        "formula": "divide(71782491414.401993, 38339000000.000000)",
+        "calculated_result": 1.8723099562952084,
+        "expected_result": 1.8723099562952084,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": 71782491414.402,
+          "net_profit_excl_min_int_inc": {
+            "value": 38339000000.0,
+            "cleaned_value": 38339000000.0,
+            "name": "净利润(元)"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断盈利现金含量是否大于1.39",
+        "formula": "compare_greater_than(1.872310, 1.39)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "qoe": 1.8723099562952084,
+          "threshold": 1.39
+        }
+      }
+    ],
+    "qa_type": "quality_of_earnings",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000001.SZ",
+    "table_id": "000001.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3466963
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "net_profit_excl_min_int_inc"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000797",
+    "question": "深圳国华网安科技股份有限公司的市值加权ROE在2025年10月23日是否大于15.5亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算市值加权ROE = ROE × 总市值",
+        "formula": "multiply(-135.832400, 182684.789200)",
+        "calculated_result": -24814513.360530082,
+        "expected_result": -24814513.360530082,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_profit_roe": {
+            "value": -135.8324,
+            "cleaned_value": -135.8324,
+            "name": "单季ROE"
+          },
+          "s_val_mv": {
+            "value": 182684.7892,
+            "cleaned_value": 182684.7892,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-23"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市值加权ROE是否大于阈值",
+        "formula": "compare_greater_than(-24814513.360530, 15500000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "weighted_roe": -24814513.360530082,
+          "threshold": 15500000000.0
+        }
+      }
+    ],
+    "qa_type": "market_cap_weighted_roe",
+    "date": "2025-10-23",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441155
+    ],
+    "indicator": [
+      "fin_profit_roe",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000726",
+    "question": "中国宝安集团股份有限公司的经营性资产代理在2025年10月27日是否大于967253924.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(31249179938.000000, 19019582517.400002)",
+        "calculated_result": 12229597420.599998,
+        "expected_result": 12229597420.599998,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 31249179938.0,
+            "cleaned_value": 31249179938.0,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 19019582517.4,
+            "cleaned_value": 19019582517.4,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产代理 = 有形资产 + 净营运资本",
+        "formula": "add(6948912869.040000, 12229597420.599998)",
+        "calculated_result": 19178510289.64,
+        "expected_result": 19178510289.64,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 6948912869.04,
+            "cleaned_value": 6948912869.04,
+            "name": "有形资产"
+          },
+          "nwc": 12229597420.599998,
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断经营性资产代理是否大于967253924.0",
+        "formula": "compare_greater_than(19178510289.639999, 967253924.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "operating_assets": 19178510289.64,
+          "threshold": 967253924.0
+        }
+      }
+    ],
+    "qa_type": "operating_assets_proxy",
+    "date": "2025-10-27",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000009.SZ",
+    "table_id": "000009.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451480
+    ],
+    "indicator": [
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000717",
+    "question": "宁夏英力特化工股份有限公司的营业杠杆在2025年10月31日是否大于1.31？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营业杠杆 = 营业利润增长率 / 营收增长率",
+        "formula": "divide(0.757653, 0.153061)",
+        "calculated_result": 4.950000000000001,
+        "expected_result": 4.950000000000001,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_growth_q_operprofitgrowrate": {
+            "value": 0.7576530612244898,
+            "cleaned_value": 0.7576530612244898,
+            "name": "单季度营业利润同比增长率"
+          },
+          "fin_growth_q_torgrowrate": {
+            "value": 0.1530612244897959,
+            "cleaned_value": 0.1530612244897959,
+            "name": "单季度营业收入同比增长率"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断营业杠杆是否大于1.31",
+        "formula": "compare_greater_than(4.950000, 1.31)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "leverage": 4.950000000000001,
+          "threshold": 1.31
+        }
+      }
+    ],
+    "qa_type": "operating_leverage",
+    "date": "2025-10-31",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472311
+    ],
+    "indicator": [
+      "fin_growth_q_operprofitgrowrate",
+      "fin_growth_q_torgrowrate"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000772",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月28日的全天收益率是否大于-3.11%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算全天收益率",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_preclose) * 100",
+        "calculated_result": -4.416167664670658,
+        "expected_result": -4.416167664670658,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 12.77,
+          "daily_preclose": 13.36,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_close = 12.77",
+          "步骤2: 提取 2025年10月28日 的daily_preclose = 13.36",
+          "计算步骤: (daily_close - daily_preclose) / daily_preclose × 100%",
+          "计算结果: -4.42%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断全天收益率是否大于-3.11%",
+        "formula": "compare_greater_than(-4.42, -3.11)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -4.416167664670658,
+          "threshold": -3.11
+        }
+      }
+    ],
+    "qa_type": "full_day_return",
+    "date": "2025-10-28",
+    "formula": "全天收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456637
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000783",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月28日的收盘相对位置是否大于0.619？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算收盘相对位置",
+        "formula": "divide(subtract(daily_close, daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.11666666666666686,
+        "expected_result": 0.11666666666666686,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 12.77,
+          "daily_high": 13.3,
+          "daily_low": 12.7,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_close = 12.77",
+          "步骤2: 提取 2025年10月28日 的daily_high = 13.3",
+          "步骤3: 提取 2025年10月28日 的daily_low = 12.7",
+          "计算步骤: (daily_close - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.1167"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断收盘相对位置是否大于0.619",
+        "formula": "compare_greater_than(0.1167, 0.619)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.11666666666666686,
+          "threshold": 0.619
+        }
+      }
+    ],
+    "qa_type": "close_relative_position",
+    "date": "2025-10-28",
+    "formula": "收盘相对位置",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456637
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000768",
+    "question": "深圳市全新好股份有限公司的在2025年10月21日的隔夜收益率是否大于1.67%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算隔夜收益率/开盘缺口",
+        "formula": "divide(subtract(daily_open, daily_preclose), daily_preclose) * 100",
+        "calculated_result": 0.5563282336578587,
+        "expected_result": 0.5563282336578587,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_open": 7.23,
+          "daily_preclose": 7.19,
+          "date": "2025-10-21"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月21日 的daily_open = 7.23",
+          "步骤2: 提取 2025年10月21日 的daily_preclose = 7.19",
+          "计算步骤: (daily_open - daily_preclose) / daily_preclose × 100%",
+          "计算结果: 0.56%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断隔夜收益率/开盘缺口是否大于1.67%",
+        "formula": "compare_greater_than(0.56, 1.67)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.5563282336578587,
+          "threshold": 1.67
+        }
+      }
+    ],
+    "qa_type": "overnight_return",
+    "date": "2025-10-21",
+    "formula": "隔夜收益率/开盘缺口",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430838
+    ],
+    "indicator": [
+      "daily_open",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000736",
+    "question": "000005.SZ的现金流覆盖率在2024年4月17日是否大于0.36？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额 = 每股经营现金流 × 总股本",
+        "formula": "multiply(-0.033000, 1058536842.000000)",
+        "calculated_result": -34931715.786,
+        "expected_result": -34931715.786,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.033,
+            "cleaned_value": -0.033,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 1058536842.0,
+            "cleaned_value": 1058536842.0,
+            "name": "A股总股本"
+          },
+          "date": "2024-04-17"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算现金流覆盖率",
+        "formula": "divide(-34931715.786000, 1243749514.490000)",
+        "calculated_result": -0.028085812600557085,
+        "expected_result": -0.028085812600557085,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -34931715.786,
+          "tot_liab": {
+            "value": 1243749514.49,
+            "cleaned_value": 1243749514.49,
+            "name": "负债合计"
+          },
+          "date": "2024-04-17"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断现金流覆盖率是否大于阈值",
+        "formula": "compare_greater_than(-0.028086, 0.36)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -0.028085812600557085,
+          "threshold": 0.36
+        }
+      }
+    ],
+    "qa_type": "cash_flow_coverage",
+    "date": "2024-04-17",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000005.SZ",
+    "table_id": "000005.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      1559163
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "tot_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000789",
+    "question": "南华生物医药股份有限公司的净负债/市值在2025年10月22日是否大于0.53？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(327387100.200000, 488178403.340000)",
+        "calculated_result": -160791303.14,
+        "expected_result": -160791303.14,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 327387100.2,
+            "cleaned_value": 327387100.2,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 488178403.34,
+            "cleaned_value": 488178403.34,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-22"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算净负债/市值",
+        "formula": "divide(-160791303.140000, 305931.411800)",
+        "calculated_result": -525.5795807104499,
+        "expected_result": -525.5795807104499,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "nol": -160791303.14,
+          "s_val_mv": {
+            "value": 305931.4118,
+            "cleaned_value": 305931.4118,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-22"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断净负债/市值是否大于0.53",
+        "formula": "compare_greater_than(-525.579581, 0.53)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -525.5795807104499,
+          "threshold": 0.53
+        }
+      }
+    ],
+    "qa_type": "net_debt_to_mv",
+    "date": "2025-10-22",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000504.SZ",
+    "table_id": "000504.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3436084
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000782",
+    "question": "深圳市全新好股份有限公司的在2025年10月21日的收盘相对位置是否大于0.443？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算收盘相对位置",
+        "formula": "divide(subtract(daily_close, daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.8518518518518515,
+        "expected_result": 0.8518518518518515,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.38,
+          "daily_high": 7.42,
+          "daily_low": 7.15,
+          "date": "2025-10-21"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月21日 的daily_close = 7.38",
+          "步骤2: 提取 2025年10月21日 的daily_high = 7.42",
+          "步骤3: 提取 2025年10月21日 的daily_low = 7.15",
+          "计算步骤: (daily_close - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.8519"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断收盘相对位置是否大于0.443",
+        "formula": "compare_greater_than(0.8519, 0.443)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.8518518518518515,
+          "threshold": 0.443
+        }
+      }
+    ],
+    "qa_type": "close_relative_position",
+    "date": "2025-10-21",
+    "formula": "收盘相对位置",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430838
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000755",
+    "question": "深圳美丽生态股份有限公司的核心利润率在2025年10月30日是否大于37.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算核心利润率 = 扣非净利润 / 营业收入",
+        "formula": "divide(-37412079.690000, 424681371.630000)",
+        "calculated_result": -0.08809446843972933,
+        "expected_result": -0.08809446843972933,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_deductedprofit": {
+            "value": -37412079.69,
+            "cleaned_value": -37412079.69,
+            "name": "扣除非经常性损益后的净利润"
+          },
+          "oper_rev": {
+            "value": 424681371.63,
+            "cleaned_value": 424681371.63,
+            "name": "营业收入(元)"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断核心利润率是否大于0.37",
+        "formula": "compare_greater_than(-0.088094, 0.37)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "margin": -0.08809446843972933,
+          "threshold": 0.37
+        }
+      }
+    ],
+    "qa_type": "core_profit_margin",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000010.SZ",
+    "table_id": "000010.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3466970
+    ],
+    "indicator": [
+      "s_fa_deductedprofit",
+      "oper_rev"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000669",
+    "question": "神州高铁技术股份有限公司的经营性净负债在2025年10月21日是否大于982416239.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(6216217980.010000, 3800188643.290000)",
+        "calculated_result": 2416029336.7200003,
+        "expected_result": 2416029336.7200003,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 6216217980.01,
+            "cleaned_value": 6216217980.01,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 3800188643.29,
+            "cleaned_value": 3800188643.29,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断经营性净负债是否大于982416239.0",
+        "formula": "compare_greater_than(2416029336.720000, 982416239.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "nol": 2416029336.7200003,
+          "threshold": 982416239.0
+        }
+      }
+    ],
+    "qa_type": "net_operating_liabilities",
+    "date": "2025-10-21",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000008.SZ",
+    "table_id": "000008.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430839
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000751",
+    "question": "深圳市振业(集团)股份有限公司的营业杠杆在2025年10月20日是否大于0.86？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营业杠杆 = 营业利润增长率 / 营收增长率",
+        "formula": "divide(0.340000, 0.030000)",
+        "calculated_result": 11.333333333333334,
+        "expected_result": 11.333333333333334,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_growth_q_operprofitgrowrate": {
+            "value": 0.34,
+            "cleaned_value": 0.34,
+            "name": "单季度营业利润同比增长率"
+          },
+          "fin_growth_q_torgrowrate": {
+            "value": 0.03,
+            "cleaned_value": 0.03,
+            "name": "单季度营业收入同比增长率"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断营业杠杆是否大于0.86",
+        "formula": "compare_greater_than(11.333333, 0.86)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "leverage": 11.333333333333334,
+          "threshold": 0.86
+        }
+      }
+    ],
+    "qa_type": "operating_leverage",
+    "date": "2025-10-20",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425678
+    ],
+    "indicator": [
+      "fin_growth_q_operprofitgrowrate",
+      "fin_growth_q_torgrowrate"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000786",
+    "question": "深圳市全新好股份有限公司的在2025年10月21日的平均每笔成交金额是否大于7711元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算平均每笔成交金额",
+        "formula": "divide(daily_amount, daily_tnum)",
+        "calculated_result": 5875.169496530341,
+        "expected_result": 5875.169496530341,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_amount": 39792523.0,
+          "daily_tnum": 6773.0,
+          "date": "2025-10-21"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月21日 的daily_amount = 39792523.0",
+          "步骤2: 提取 2025年10月21日 的daily_tnum = 6773.0",
+          "计算步骤: daily_amount / daily_tnum",
+          "计算结果: 5875.17元"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断平均每笔成交金额是否大于7711元",
+        "formula": "compare_greater_than(5875.17, 7711.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 5875.169496530341,
+          "threshold": 7711.0
+        }
+      }
+    ],
+    "qa_type": "avg_trade_amount",
+    "date": "2025-10-21",
+    "formula": "平均每笔成交金额",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430838
+    ],
+    "indicator": [
+      "daily_amount",
+      "daily_tnum"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000748",
+    "question": "万科企业股份有限公司的核心利润率在2025年10月23日是否大于42.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算核心利润率 = 扣非净利润 / 营业收入",
+        "formula": "divide(-11591023199.530001, 105323304409.139999)",
+        "calculated_result": -0.11005183766836057,
+        "expected_result": -0.11005183766836057,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_deductedprofit": {
+            "value": -11591023199.53,
+            "cleaned_value": -11591023199.53,
+            "name": "扣除非经常性损益后的净利润"
+          },
+          "oper_rev": {
+            "value": 105323304409.14,
+            "cleaned_value": 105323304409.14,
+            "name": "营业收入(元)"
+          },
+          "date": "2025-10-23"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断核心利润率是否大于0.42",
+        "formula": "compare_greater_than(-0.110052, 0.42)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "margin": -0.11005183766836057,
+          "threshold": 0.42
+        }
+      }
+    ],
+    "qa_type": "core_profit_margin",
+    "date": "2025-10-23",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000002.SZ",
+    "table_id": "000002.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441154
+    ],
+    "indicator": [
+      "s_fa_deductedprofit",
+      "oper_rev"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000757",
+    "question": "南华生物医药股份有限公司的盈利现金含量在2025年10月21日是否大于1.7？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额",
+        "formula": "multiply(-0.009000, 330023098.000000)",
+        "calculated_result": -2970207.8819999998,
+        "expected_result": -2970207.8819999998,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.009,
+            "cleaned_value": -0.009,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 330023098.0,
+            "cleaned_value": 330023098.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算盈利现金含量",
+        "formula": "divide(-2970207.882000, -3484412.870000)",
+        "calculated_result": 0.8524270781952425,
+        "expected_result": 0.8524270781952425,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -2970207.8819999998,
+          "net_profit_excl_min_int_inc": {
+            "value": -3484412.87,
+            "cleaned_value": -3484412.87,
+            "name": "净利润(元)"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断盈利现金含量是否大于1.7",
+        "formula": "compare_greater_than(0.852427, 1.7)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "qoe": 0.8524270781952425,
+          "threshold": 1.7
+        }
+      }
+    ],
+    "qa_type": "quality_of_earnings",
+    "date": "2025-10-21",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000504.SZ",
+    "table_id": "000504.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430925
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "net_profit_excl_min_int_inc"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000630",
+    "question": "深圳市物业发展(集团)股份有限公司的经营性资产代理在2025年10月23日是否大于200142195.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(14646843317.930000, 7626599263.300000)",
+        "calculated_result": 7020244054.63,
+        "expected_result": 7020244054.63,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 14646843317.93,
+            "cleaned_value": 14646843317.93,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 7626599263.3,
+            "cleaned_value": 7626599263.3,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-23"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产代理 = 有形资产 + 净营运资本",
+        "formula": "add(2101818998.690000, 7020244054.630000)",
+        "calculated_result": 9122063053.32,
+        "expected_result": 9122063053.32,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 2101818998.69,
+            "cleaned_value": 2101818998.69,
+            "name": "有形资产"
+          },
+          "nwc": 7020244054.63,
+          "date": "2025-10-23"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断经营性资产代理是否大于200142195.0",
+        "formula": "compare_greater_than(9122063053.320000, 200142195.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "operating_assets": 9122063053.32,
+          "threshold": 200142195.0
+        }
+      }
+    ],
+    "qa_type": "operating_assets_proxy",
+    "date": "2025-10-23",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000011.SZ",
+    "table_id": "000011.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441161
+    ],
+    "indicator": [
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000759",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月28日的收盘相对位置是否大于0.537？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算收盘相对位置",
+        "formula": "divide(subtract(daily_close, daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.06249999999999861,
+        "expected_result": 0.06249999999999861,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 8.65,
+          "daily_high": 8.8,
+          "daily_low": 8.64,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_close = 8.65",
+          "步骤2: 提取 2025年10月28日 的daily_high = 8.8",
+          "步骤3: 提取 2025年10月28日 的daily_low = 8.64",
+          "计算步骤: (daily_close - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.0625"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断收盘相对位置是否大于0.537",
+        "formula": "compare_greater_than(0.0625, 0.537)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.06249999999999861,
+          "threshold": 0.537
+        }
+      }
+    ],
+    "qa_type": "close_relative_position",
+    "date": "2025-10-28",
+    "formula": "收盘相对位置",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456819
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000629",
+    "question": "深圳美丽生态股份有限公司的市值加权ROE在2025年10月31日是否大于14.1亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算市值加权ROE = ROE × 总市值",
+        "formula": "multiply(-14.011600, 440316.827800)",
+        "calculated_result": -6169543.26440248,
+        "expected_result": -6169543.26440248,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_profit_roe": {
+            "value": -14.0116,
+            "cleaned_value": -14.0116,
+            "name": "单季ROE"
+          },
+          "s_val_mv": {
+            "value": 440316.8278,
+            "cleaned_value": 440316.8278,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市值加权ROE是否大于阈值",
+        "formula": "compare_greater_than(-6169543.264402, 14100000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "weighted_roe": -6169543.26440248,
+          "threshold": 14100000000.0
+        }
+      }
+    ],
+    "qa_type": "market_cap_weighted_roe",
+    "date": "2025-10-31",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000010.SZ",
+    "table_id": "000010.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472134
+    ],
+    "indicator": [
+      "fin_profit_roe",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000727",
+    "question": "深圳美丽生态股份有限公司的经营性资产代理在2025年10月27日是否大于32211164.0？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(2173816727.360000, 2424216166.770000)",
+        "calculated_result": -250399439.40999985,
+        "expected_result": -250399439.40999985,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 2173816727.36,
+            "cleaned_value": 2173816727.36,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 2424216166.77,
+            "cleaned_value": 2424216166.77,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产代理 = 有形资产 + 净营运资本",
+        "formula": "add(167472546.900000, -250399439.410000)",
+        "calculated_result": -82926892.50999984,
+        "expected_result": -82926892.50999984,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 167472546.9,
+            "cleaned_value": 167472546.9,
+            "name": "有形资产"
+          },
+          "nwc": -250399439.40999985,
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断经营性资产代理是否大于32211164.0",
+        "formula": "compare_greater_than(-82926892.510000, 32211164.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "operating_assets": -82926892.50999984,
+          "threshold": 32211164.0
+        }
+      }
+    ],
+    "qa_type": "operating_assets_proxy",
+    "date": "2025-10-27",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000010.SZ",
+    "table_id": "000010.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451481
+    ],
+    "indicator": [
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000761",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月28日的上影线比例是否大于0.313？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算上影线比例",
+        "formula": "divide(subtract(daily_high, max(daily_open, daily_close)), subtract(daily_high, daily_low))",
+        "calculated_result": 0.0,
+        "expected_result": 0.0,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 13.3,
+          "daily_open": 13.3,
+          "daily_close": 12.77,
+          "daily_low": 12.7,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_high = 13.3",
+          "步骤2: 提取 2025年10月28日 的daily_open = 13.3",
+          "步骤3: 提取 2025年10月28日 的daily_close = 12.77",
+          "步骤4: 提取 2025年10月28日 的daily_low = 12.7",
+          "计算步骤: (daily_high - max(daily_open, daily_close)) / (daily_high - daily_low)",
+          "计算结果: 0.0000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断上影线比例是否大于0.313",
+        "formula": "compare_greater_than(0.0000, 0.313)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.0,
+          "threshold": 0.313
+        }
+      }
+    ],
+    "qa_type": "upper_shadow_ratio",
+    "date": "2025-10-28",
+    "formula": "上影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456637
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000659",
+    "question": "南华生物医药股份有限公司的经营性净负债在2025年10月28日是否大于135556455.0？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(479299987.900000, 517436883.800000)",
+        "calculated_result": -38136895.900000036,
+        "expected_result": -38136895.900000036,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 479299987.9,
+            "cleaned_value": 479299987.9,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 517436883.8,
+            "cleaned_value": 517436883.8,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断经营性净负债是否大于135556455.0",
+        "formula": "compare_greater_than(-38136895.900000, 135556455.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "nol": -38136895.900000036,
+          "threshold": 135556455.0
+        }
+      }
+    ],
+    "qa_type": "net_operating_liabilities",
+    "date": "2025-10-28",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000504.SZ",
+    "table_id": "000504.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456726
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000792",
+    "question": "宁夏英力特化工股份有限公司的自由流通换手额在2025年10月24日是否大于1.5亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算隐含股价 = 总市值 / 总股本",
+        "formula": "divide(341713.851100, 394133623.000000)",
+        "calculated_result": 0.0008669999998959744,
+        "expected_result": 0.0008669999998959744,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_val_mv": {
+            "value": 341713.8511,
+            "cleaned_value": 341713.8511,
+            "name": "当日总市值"
+          },
+          "total_ashares": {
+            "value": 394133623.0,
+            "cleaned_value": 394133623.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "multiplication",
+        "description": "计算自由流通换手额",
+        "formula": "multiply(multiply(0.030758, 147764915.000000), 0.000867)",
+        "calculated_result": 3940.4421715272006,
+        "expected_result": 3940.4421715272006,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "turn_freeshares": {
+            "value": 0.0307577478726935,
+            "cleaned_value": 0.0307577478726935,
+            "name": "自由流通股本换手率"
+          },
+          "free_float_shares": {
+            "value": 147764915.0,
+            "cleaned_value": 147764915.0,
+            "name": "自由流通股本"
+          },
+          "implied_price": 0.0008669999998959744,
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断自由流通换手额是否大于阈值",
+        "formula": "compare_greater_than(3940.442172, 1500000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "turnover_value": 3940.4421715272006,
+          "threshold": 1500000000.0
+        }
+      }
+    ],
+    "qa_type": "free_float_turnover_value",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446497
+    ],
+    "indicator": [
+      "turn_freeshares",
+      "free_float_shares",
+      "s_val_mv",
+      "total_ashares"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000639",
+    "question": "深圳市振业(集团)股份有限公司的盈利现金含量在2025年10月20日是否大于1.37？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额",
+        "formula": "multiply(0.538700, 1349995046.000000)",
+        "calculated_result": 727242331.2801999,
+        "expected_result": 727242331.2801999,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": 0.5387,
+            "cleaned_value": 0.5387,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 1349995046.0,
+            "cleaned_value": 1349995046.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算盈利现金含量",
+        "formula": "divide(727242331.280200, -70976610.990000)",
+        "calculated_result": -10.2462250752246,
+        "expected_result": -10.2462250752246,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": 727242331.2801999,
+          "net_profit_excl_min_int_inc": {
+            "value": -70976610.99,
+            "cleaned_value": -70976610.99,
+            "name": "净利润(元)"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断盈利现金含量是否大于1.37",
+        "formula": "compare_greater_than(-10.246225, 1.37)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "qoe": -10.2462250752246,
+          "threshold": 1.37
+        }
+      }
+    ],
+    "qa_type": "quality_of_earnings",
+    "date": "2025-10-20",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425678
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "net_profit_excl_min_int_inc"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000788",
+    "question": "南华生物医药股份有限公司的净负债/市值在2025年10月24日是否大于0.24？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(327387100.200000, 488178403.340000)",
+        "calculated_result": -160791303.14,
+        "expected_result": -160791303.14,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 327387100.2,
+            "cleaned_value": 327387100.2,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 488178403.34,
+            "cleaned_value": 488178403.34,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算净负债/市值",
+        "formula": "divide(-160791303.140000, 311871.827600)",
+        "calculated_result": -515.5685410168802,
+        "expected_result": -515.5685410168802,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "nol": -160791303.14,
+          "s_val_mv": {
+            "value": 311871.8276,
+            "cleaned_value": 311871.8276,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断净负债/市值是否大于0.24",
+        "formula": "compare_greater_than(-515.568541, 0.24)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -515.5685410168802,
+          "threshold": 0.24
+        }
+      }
+    ],
+    "qa_type": "net_debt_to_mv",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000504.SZ",
+    "table_id": "000504.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446404
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000762",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月31日的上影线比例是否大于0.348？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算上影线比例",
+        "formula": "divide(subtract(daily_high, max(daily_open, daily_close)), subtract(daily_high, daily_low))",
+        "calculated_result": 0.33333333333333487,
+        "expected_result": 0.33333333333333487,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 12.41,
+          "daily_open": 12.02,
+          "daily_close": 12.28,
+          "daily_low": 12.02,
+          "date": "2025-10-31"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月31日 的daily_high = 12.41",
+          "步骤2: 提取 2025年10月31日 的daily_open = 12.02",
+          "步骤3: 提取 2025年10月31日 的daily_close = 12.28",
+          "步骤4: 提取 2025年10月31日 的daily_low = 12.02",
+          "计算步骤: (daily_high - max(daily_open, daily_close)) / (daily_high - daily_low)",
+          "计算结果: 0.3333"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断上影线比例是否大于0.348",
+        "formula": "compare_greater_than(0.3333, 0.348)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.33333333333333487,
+          "threshold": 0.348
+        }
+      }
+    ],
+    "qa_type": "upper_shadow_ratio",
+    "date": "2025-10-31",
+    "formula": "上影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472129
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000784",
+    "question": "深圳市全新好股份有限公司的在2025年10月28日的收盘相对位置是否大于0.331？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算收盘相对位置",
+        "formula": "divide(subtract(daily_close, daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.8666666666666698,
+        "expected_result": 0.8666666666666698,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.4,
+          "daily_high": 7.42,
+          "daily_low": 7.27,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_close = 7.4",
+          "步骤2: 提取 2025年10月28日 的daily_high = 7.42",
+          "步骤3: 提取 2025年10月28日 的daily_low = 7.27",
+          "计算步骤: (daily_close - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.8667"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断收盘相对位置是否大于0.331",
+        "formula": "compare_greater_than(0.8667, 0.331)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.8666666666666698,
+          "threshold": 0.331
+        }
+      }
+    ],
+    "qa_type": "close_relative_position",
+    "date": "2025-10-28",
+    "formula": "收盘相对位置",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456639
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000798",
+    "question": "000005.SZ的市值加权ROE在2024年4月23日是否大于18.5亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算市值加权ROE = ROE × 总市值",
+        "formula": "multiply(-0.519400, 87858.557900)",
+        "calculated_result": -45633.73497326,
+        "expected_result": -45633.73497326,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_profit_roe": {
+            "value": -0.5194,
+            "cleaned_value": -0.5194,
+            "name": "单季ROE"
+          },
+          "s_val_mv": {
+            "value": 87858.5579,
+            "cleaned_value": 87858.5579,
+            "name": "当日总市值"
+          },
+          "date": "2024-04-23"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市值加权ROE是否大于阈值",
+        "formula": "compare_greater_than(-45633.734973, 18500000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "weighted_roe": -45633.73497326,
+          "threshold": 18500000000.0
+        }
+      }
+    ],
+    "qa_type": "market_cap_weighted_roe",
+    "date": "2024-04-23",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000005.SZ",
+    "table_id": "000005.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      1579624
+    ],
+    "indicator": [
+      "fin_profit_roe",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000785",
+    "question": "深圳市全新好股份有限公司的在2025年10月24日的平均每笔成交金额是否大于5724元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算平均每笔成交金额",
+        "formula": "divide(daily_amount, daily_tnum)",
+        "calculated_result": 4479.297263109475,
+        "expected_result": 4479.297263109475,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_amount": 38951969.0,
+          "daily_tnum": 8696.0,
+          "date": "2025-10-24"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月24日 的daily_amount = 38951969.0",
+          "步骤2: 提取 2025年10月24日 的daily_tnum = 8696.0",
+          "计算步骤: daily_amount / daily_tnum",
+          "计算结果: 4479.30元"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断平均每笔成交金额是否大于5724元",
+        "formula": "compare_greater_than(4479.30, 5724.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 4479.297263109475,
+          "threshold": 5724.0
+        }
+      }
+    ],
+    "qa_type": "avg_trade_amount",
+    "date": "2025-10-24",
+    "formula": "平均每笔成交金额",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446317
+    ],
+    "indicator": [
+      "daily_amount",
+      "daily_tnum"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000654",
+    "question": "深圳市全新好股份有限公司的在2025年10月27日的价格效率比是否大于-0.112？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算价格效率比/实体强度",
+        "formula": "divide(subtract(daily_close, daily_open), subtract(daily_high, daily_low))",
+        "calculated_result": -0.5,
+        "expected_result": -0.5,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.31,
+          "daily_open": 7.38,
+          "daily_high": 7.41,
+          "daily_low": 7.27,
+          "date": "2025-10-27"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月27日 的daily_close = 7.31",
+          "步骤2: 提取 2025年10月27日 的daily_open = 7.38",
+          "步骤3: 提取 2025年10月27日 的daily_high = 7.41",
+          "步骤4: 提取 2025年10月27日 的daily_low = 7.27",
+          "计算步骤: (daily_close - daily_open) / (daily_high - daily_low)",
+          "计算结果: -0.5000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断价格效率比/实体强度是否大于-0.112",
+        "formula": "compare_greater_than(-0.5000, -0.112)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -0.5,
+          "threshold": -0.112
+        }
+      }
+    ],
+    "qa_type": "price_efficiency_ratio",
+    "date": "2025-10-27",
+    "formula": "价格效率比/实体强度",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451478
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000733",
+    "question": "平安银行股份有限公司的营业杠杆在2025年10月29日是否大于2.52？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营业杠杆 = 营业利润增长率 / 营收增长率",
+        "formula": "divide(0.142857, 0.071429)",
+        "calculated_result": 2.0,
+        "expected_result": 2.0,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_growth_q_operprofitgrowrate": {
+            "value": 0.1428571428571428,
+            "cleaned_value": 0.1428571428571428,
+            "name": "单季度营业利润同比增长率"
+          },
+          "fin_growth_q_torgrowrate": {
+            "value": 0.0714285714285714,
+            "cleaned_value": 0.0714285714285714,
+            "name": "单季度营业收入同比增长率"
+          },
+          "date": "2025-10-29"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断营业杠杆是否大于2.52",
+        "formula": "compare_greater_than(2.000000, 2.52)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "leverage": 2.0,
+          "threshold": 2.52
+        }
+      }
+    ],
+    "qa_type": "operating_leverage",
+    "date": "2025-10-29",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000001.SZ",
+    "table_id": "000001.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3461799
+    ],
+    "indicator": [
+      "fin_growth_q_operprofitgrowrate",
+      "fin_growth_q_torgrowrate"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000731",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月31日的平均每笔成交金额是否大于7411元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算平均每笔成交金额",
+        "formula": "divide(daily_amount, daily_tnum)",
+        "calculated_result": 5269.049986924997,
+        "expected_result": 5269.049986924997,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_amount": 44328517.54,
+          "daily_tnum": 8413.0,
+          "date": "2025-10-31"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月31日 的daily_amount = 44328517.54",
+          "步骤2: 提取 2025年10月31日 的daily_tnum = 8413.0",
+          "计算步骤: daily_amount / daily_tnum",
+          "计算结果: 5269.05元"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断平均每笔成交金额是否大于7411元",
+        "formula": "compare_greater_than(5269.05, 7411.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 5269.049986924997,
+          "threshold": 7411.0
+        }
+      }
+    ],
+    "qa_type": "avg_trade_amount",
+    "date": "2025-10-31",
+    "formula": "平均每笔成交金额",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472311
+    ],
+    "indicator": [
+      "daily_amount",
+      "daily_tnum"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000765",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月30日的日内收益率是否大于1.58%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算日内收益率",
+        "formula": "divide(subtract(daily_close, daily_open), daily_open) * 100",
+        "calculated_result": 1.2805587892898653,
+        "expected_result": 1.2805587892898653,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 8.7,
+          "daily_open": 8.59,
+          "date": "2025-10-30"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月30日 的daily_close = 8.7",
+          "步骤2: 提取 2025年10月30日 的daily_open = 8.59",
+          "计算步骤: (daily_close - daily_open) / daily_open × 100%",
+          "计算结果: 1.28%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断日内收益率是否大于1.58%",
+        "formula": "compare_greater_than(1.28, 1.58)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 1.2805587892898653,
+          "threshold": 1.58
+        }
+      }
+    ],
+    "qa_type": "intraday_return",
+    "date": "2025-10-30",
+    "formula": "日内收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3467147
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000693",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月29日的单位成交量推动的价格变化是否大于-0.0？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算单位成交量推动的价格变化",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_volume)",
+        "calculated_result": -3.2456994482310965e-08,
+        "expected_result": -3.2456994482310965e-08,
+        "tolerance": 0.0001,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 12.61,
+          "daily_preclose": 12.77,
+          "daily_volume": 4929600.0,
+          "date": "2025-10-29"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月29日 的daily_close = 12.61",
+          "步骤2: 提取 2025年10月29日 的daily_preclose = 12.77",
+          "步骤3: 提取 2025年10月29日 的daily_volume = 4929600.0",
+          "计算步骤: (daily_close - daily_preclose) / daily_volume",
+          "计算结果: -0.000000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断单位成交量推动的价格变化是否大于-0.0",
+        "formula": "compare_greater_than(-0.000000, -0.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -3.2456994482310965e-08,
+          "threshold": -0.0
+        }
+      }
+    ],
+    "qa_type": "price_change_per_volume",
+    "date": "2025-10-29",
+    "formula": "单位成交量推动的价格变化",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3461801
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose",
+      "daily_volume"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000780",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月28日的单位成交量推动的价格变化是否大于-0.0？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算单位成交量推动的价格变化",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_volume)",
+        "calculated_result": -6.827802813054613e-09,
+        "expected_result": -6.827802813054613e-09,
+        "tolerance": 0.0001,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 8.65,
+          "daily_preclose": 8.67,
+          "daily_volume": 2929200.0,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_close = 8.65",
+          "步骤2: 提取 2025年10月28日 的daily_preclose = 8.67",
+          "步骤3: 提取 2025年10月28日 的daily_volume = 2929200.0",
+          "计算步骤: (daily_close - daily_preclose) / daily_volume",
+          "计算结果: -0.000000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断单位成交量推动的价格变化是否大于-0.0",
+        "formula": "compare_greater_than(-0.000000, -0.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -6.827802813054613e-09,
+          "threshold": -0.0
+        }
+      }
+    ],
+    "qa_type": "price_change_per_volume",
+    "date": "2025-10-28",
+    "formula": "单位成交量推动的价格变化",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456819
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose",
+      "daily_volume"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000794",
+    "question": "中国宝安集团股份有限公司的营收市值比在2025年10月30日是否大于0.8？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营收市值比 = 营业收入 / 总市值",
+        "formula": "divide(10839305325.030001, 2880981.998900)",
+        "calculated_result": 3762.3648218449825,
+        "expected_result": 3762.3648218449825,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_rev": {
+            "value": 10839305325.03,
+            "cleaned_value": 10839305325.03,
+            "name": "营业收入(元)"
+          },
+          "s_val_mv": {
+            "value": 2880981.9989,
+            "cleaned_value": 2880981.9989,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市销率倒数（营收市值比）是否大于0.8",
+        "formula": "compare_greater_than(3762.364822, 0.8)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 3762.3648218449825,
+          "threshold": 0.8
+        }
+      }
+    ],
+    "qa_type": "revenue_to_mv",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000009.SZ",
+    "table_id": "000009.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3466969
+    ],
+    "indicator": [
+      "oper_rev",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000710",
+    "question": "深圳市全新好股份有限公司的营收市值比在2025年10月31日是否大于1.79？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营收市值比 = 营业收入 / 总市值",
+        "formula": "divide(193380855.420000, 287551.876500)",
+        "calculated_result": 672.5077150383332,
+        "expected_result": 672.5077150383332,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_rev": {
+            "value": 193380855.42,
+            "cleaned_value": 193380855.42,
+            "name": "营业收入(元)"
+          },
+          "s_val_mv": {
+            "value": 287551.8765,
+            "cleaned_value": 287551.8765,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市销率倒数（营收市值比）是否大于1.79",
+        "formula": "compare_greater_than(672.507715, 1.79)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 672.5077150383332,
+          "threshold": 1.79
+        }
+      }
+    ],
+    "qa_type": "revenue_to_mv",
+    "date": "2025-10-31",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472131
+    ],
+    "indicator": [
+      "oper_rev",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000767",
+    "question": "深圳市全新好股份有限公司的在2025年10月24日的隔夜收益率是否大于-1.08%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算隔夜收益率/开盘缺口",
+        "formula": "divide(subtract(daily_open, daily_preclose), daily_preclose) * 100",
+        "calculated_result": 0.0,
+        "expected_result": 0.0,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_open": 7.39,
+          "daily_preclose": 7.39,
+          "date": "2025-10-24"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月24日 的daily_open = 7.39",
+          "步骤2: 提取 2025年10月24日 的daily_preclose = 7.39",
+          "计算步骤: (daily_open - daily_preclose) / daily_preclose × 100%",
+          "计算结果: 0.00%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断隔夜收益率/开盘缺口是否大于-1.08%",
+        "formula": "compare_greater_than(0.00, -1.08)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.0,
+          "threshold": -1.08
+        }
+      }
+    ],
+    "qa_type": "overnight_return",
+    "date": "2025-10-24",
+    "formula": "隔夜收益率/开盘缺口",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446317
+    ],
+    "indicator": [
+      "daily_open",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000778",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月23日的下影线比例是否大于0.137？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算下影线比例",
+        "formula": "divide(subtract(min(daily_open, daily_close), daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.0,
+        "expected_result": 0.0,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 8.82,
+          "daily_open": 8.6,
+          "daily_close": 8.8,
+          "daily_low": 8.6,
+          "date": "2025-10-23"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月23日 的daily_high = 8.82",
+          "步骤2: 提取 2025年10月23日 的daily_open = 8.6",
+          "步骤3: 提取 2025年10月23日 的daily_close = 8.8",
+          "步骤4: 提取 2025年10月23日 的daily_low = 8.6",
+          "计算步骤: (min(daily_open, daily_close) - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.0000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断下影线比例是否大于0.137",
+        "formula": "compare_greater_than(0.0000, 0.137)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.0,
+          "threshold": 0.137
+        }
+      }
+    ],
+    "qa_type": "lower_shadow_ratio",
+    "date": "2025-10-23",
+    "formula": "下影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441337
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000756",
+    "question": "深圳市物业发展(集团)股份有限公司的营收市值比在2025年10月21日是否大于0.59？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营收市值比 = 营业收入 / 总市值",
+        "formula": "divide(1087908935.870000, 597767.029300)",
+        "calculated_result": 1819.9547357838858,
+        "expected_result": 1819.9547357838858,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_rev": {
+            "value": 1087908935.87,
+            "cleaned_value": 1087908935.87,
+            "name": "营业收入(元)"
+          },
+          "s_val_mv": {
+            "value": 597767.0293,
+            "cleaned_value": 597767.0293,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市销率倒数（营收市值比）是否大于0.59",
+        "formula": "compare_greater_than(1819.954736, 0.59)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 1819.9547357838858,
+          "threshold": 0.59
+        }
+      }
+    ],
+    "qa_type": "revenue_to_mv",
+    "date": "2025-10-21",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000011.SZ",
+    "table_id": "000011.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430842
+    ],
+    "indicator": [
+      "oper_rev",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000640",
+    "question": "深圳市全新好股份有限公司的自由流通换手额在2025年10月20日是否大于8.1亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算隐含股价 = 总市值 / 总股本",
+        "formula": "divide(249096.143600, 346448044.000000)",
+        "calculated_result": 0.0007189999998960884,
+        "expected_result": 0.0007189999998960884,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_val_mv": {
+            "value": 249096.1436,
+            "cleaned_value": 249096.1436,
+            "name": "当日总市值"
+          },
+          "total_ashares": {
+            "value": 346448044.0,
+            "cleaned_value": 346448044.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "multiplication",
+        "description": "计算自由流通换手额",
+        "formula": "multiply(multiply(0.023841, 212663460.000000), 0.000719)",
+        "calculated_result": 3645.4486344731395,
+        "expected_result": 3645.4486344731395,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "turn_freeshares": {
+            "value": 0.0238412607412669,
+            "cleaned_value": 0.0238412607412669,
+            "name": "自由流通股本换手率"
+          },
+          "free_float_shares": {
+            "value": 212663460.0,
+            "cleaned_value": 212663460.0,
+            "name": "自由流通股本"
+          },
+          "implied_price": 0.0007189999998960884,
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断自由流通换手额是否大于阈值",
+        "formula": "compare_greater_than(3645.448634, 8100000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "turnover_value": 3645.4486344731395,
+          "threshold": 8100000000.0
+        }
+      }
+    ],
+    "qa_type": "free_float_turnover_value",
+    "date": "2025-10-20",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425679
+    ],
+    "indicator": [
+      "turn_freeshares",
+      "free_float_shares",
+      "s_val_mv",
+      "total_ashares"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000739",
+    "question": "神州高铁技术股份有限公司的核心利润率在2025年10月31日是否大于46.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算核心利润率 = 扣非净利润 / 营业收入",
+        "formula": "divide(-105828810.130000, 1136467839.100000)",
+        "calculated_result": -0.09312081388401518,
+        "expected_result": -0.09312081388401518,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_deductedprofit": {
+            "value": -105828810.13,
+            "cleaned_value": -105828810.13,
+            "name": "扣除非经常性损益后的净利润"
+          },
+          "oper_rev": {
+            "value": 1136467839.1,
+            "cleaned_value": 1136467839.1,
+            "name": "营业收入(元)"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断核心利润率是否大于0.46",
+        "formula": "compare_greater_than(-0.093121, 0.46)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "margin": -0.09312081388401518,
+          "threshold": 0.46
+        }
+      }
+    ],
+    "qa_type": "core_profit_margin",
+    "date": "2025-10-31",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000008.SZ",
+    "table_id": "000008.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472132
+    ],
+    "indicator": [
+      "s_fa_deductedprofit",
+      "oper_rev"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000734",
+    "question": "万科企业股份有限公司的净负债/市值在2025年10月27日是否大于0.78？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(872988331813.489990, 838928589125.050049)",
+        "calculated_result": 34059742688.43994,
+        "expected_result": 34059742688.43994,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 872988331813.49,
+            "cleaned_value": 872988331813.49,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 838928589125.05,
+            "cleaned_value": 838928589125.05,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算净负债/市值",
+        "formula": "divide(34059742688.439941, 7540208.385700)",
+        "calculated_result": 4517.082412872596,
+        "expected_result": 4517.082412872596,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "nol": 34059742688.43994,
+          "s_val_mv": {
+            "value": 7540208.3857,
+            "cleaned_value": 7540208.3857,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断净负债/市值是否大于0.78",
+        "formula": "compare_greater_than(4517.082413, 0.78)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 4517.082412872596,
+          "threshold": 0.78
+        }
+      }
+    ],
+    "qa_type": "net_debt_to_mv",
+    "date": "2025-10-27",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000002.SZ",
+    "table_id": "000002.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451475
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000774",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月27日的价格效率比是否大于0.258？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算价格效率比/实体强度",
+        "formula": "divide(subtract(daily_close, daily_open), subtract(daily_high, daily_low))",
+        "calculated_result": -0.09302325581395532,
+        "expected_result": -0.09302325581395532,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 13.36,
+          "daily_open": 13.4,
+          "daily_high": 13.55,
+          "daily_low": 13.12,
+          "date": "2025-10-27"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月27日 的daily_close = 13.36",
+          "步骤2: 提取 2025年10月27日 的daily_open = 13.4",
+          "步骤3: 提取 2025年10月27日 的daily_high = 13.55",
+          "步骤4: 提取 2025年10月27日 的daily_low = 13.12",
+          "计算步骤: (daily_close - daily_open) / (daily_high - daily_low)",
+          "计算结果: -0.0930"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断价格效率比/实体强度是否大于0.258",
+        "formula": "compare_greater_than(-0.0930, 0.258)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -0.09302325581395532,
+          "threshold": 0.258
+        }
+      }
+    ],
+    "qa_type": "price_efficiency_ratio",
+    "date": "2025-10-27",
+    "formula": "价格效率比/实体强度",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451476
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000776",
+    "question": "深圳市全新好股份有限公司的在2025年10月21日的下影线比例是否大于0.205？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算下影线比例",
+        "formula": "divide(subtract(min(daily_open, daily_close), daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.296296296296297,
+        "expected_result": 0.296296296296297,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 7.42,
+          "daily_open": 7.23,
+          "daily_close": 7.38,
+          "daily_low": 7.15,
+          "date": "2025-10-21"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月21日 的daily_high = 7.42",
+          "步骤2: 提取 2025年10月21日 的daily_open = 7.23",
+          "步骤3: 提取 2025年10月21日 的daily_close = 7.38",
+          "步骤4: 提取 2025年10月21日 的daily_low = 7.15",
+          "计算步骤: (min(daily_open, daily_close) - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.2963"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断下影线比例是否大于0.205",
+        "formula": "compare_greater_than(0.2963, 0.205)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.296296296296297,
+          "threshold": 0.205
+        }
+      }
+    ],
+    "qa_type": "lower_shadow_ratio",
+    "date": "2025-10-21",
+    "formula": "下影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430838
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000616",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月29日的上影线比例是否大于0.105？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算上影线比例",
+        "formula": "divide(subtract(daily_high, max(daily_open, daily_close)), subtract(daily_high, daily_low))",
+        "calculated_result": 0.30000000000000354,
+        "expected_result": 0.30000000000000354,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 8.68,
+          "daily_open": 8.62,
+          "daily_close": 8.58,
+          "daily_low": 8.48,
+          "date": "2025-10-29"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月29日 的daily_high = 8.68",
+          "步骤2: 提取 2025年10月29日 的daily_open = 8.62",
+          "步骤3: 提取 2025年10月29日 的daily_close = 8.58",
+          "步骤4: 提取 2025年10月29日 的daily_low = 8.48",
+          "计算步骤: (daily_high - max(daily_open, daily_close)) / (daily_high - daily_low)",
+          "计算结果: 0.3000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断上影线比例是否大于0.105",
+        "formula": "compare_greater_than(0.3000, 0.105)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.30000000000000354,
+          "threshold": 0.105
+        }
+      }
+    ],
+    "qa_type": "upper_shadow_ratio",
+    "date": "2025-10-29",
+    "formula": "上影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3461983
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000775",
+    "question": "深圳市全新好股份有限公司的在2025年10月22日的价格效率比是否大于0.061？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算价格效率比/实体强度",
+        "formula": "divide(subtract(daily_close, daily_open), subtract(daily_high, daily_low))",
+        "calculated_result": -0.2142857142857152,
+        "expected_result": -0.2142857142857152,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.37,
+          "daily_open": 7.4,
+          "daily_high": 7.44,
+          "daily_low": 7.3,
+          "date": "2025-10-22"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月22日 的daily_close = 7.37",
+          "步骤2: 提取 2025年10月22日 的daily_open = 7.4",
+          "步骤3: 提取 2025年10月22日 的daily_high = 7.44",
+          "步骤4: 提取 2025年10月22日 的daily_low = 7.3",
+          "计算步骤: (daily_close - daily_open) / (daily_high - daily_low)",
+          "计算结果: -0.2143"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断价格效率比/实体强度是否大于0.061",
+        "formula": "compare_greater_than(-0.2143, 0.061)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": -0.2142857142857152,
+          "threshold": 0.061
+        }
+      }
+    ],
+    "qa_type": "price_efficiency_ratio",
+    "date": "2025-10-22",
+    "formula": "价格效率比/实体强度",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3435997
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000722",
+    "question": "000005.SZ的经营性资产代理在2024年4月17日是否大于184652850.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(1424127653.980000, 756494918.840000)",
+        "calculated_result": 667632735.14,
+        "expected_result": 667632735.14,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 1424127653.98,
+            "cleaned_value": 1424127653.98,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 756494918.84,
+            "cleaned_value": 756494918.84,
+            "name": "流动负债合计"
+          },
+          "date": "2024-04-17"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产代理 = 有形资产 + 净营运资本",
+        "formula": "add(1082095796.740000, 667632735.140000)",
+        "calculated_result": 1749728531.88,
+        "expected_result": 1749728531.88,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 1082095796.74,
+            "cleaned_value": 1082095796.74,
+            "name": "有形资产"
+          },
+          "nwc": 667632735.14,
+          "date": "2024-04-17"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断经营性资产代理是否大于184652850.0",
+        "formula": "compare_greater_than(1749728531.880000, 184652850.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "operating_assets": 1749728531.88,
+          "threshold": 184652850.0
+        }
+      }
+    ],
+    "qa_type": "operating_assets_proxy",
+    "date": "2024-04-17",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000005.SZ",
+    "table_id": "000005.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      1559163
+    ],
+    "indicator": [
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000740",
+    "question": "中国宝安集团股份有限公司的经营性资产代理在2025年10月31日是否大于2081883422.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(31206810102.990002, 17789419750.619999)",
+        "calculated_result": 13417390352.370003,
+        "expected_result": 13417390352.370003,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 31206810102.99,
+            "cleaned_value": 31206810102.99,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 17789419750.62,
+            "cleaned_value": 17789419750.62,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产代理 = 有形资产 + 净营运资本",
+        "formula": "add(6967678254.770000, 13417390352.370003)",
+        "calculated_result": 20385068607.140003,
+        "expected_result": 20385068607.140003,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 6967678254.77,
+            "cleaned_value": 6967678254.77,
+            "name": "有形资产"
+          },
+          "nwc": 13417390352.370003,
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断经营性资产代理是否大于2081883422.0",
+        "formula": "compare_greater_than(20385068607.140003, 2081883422.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "operating_assets": 20385068607.140003,
+          "threshold": 2081883422.0
+        }
+      }
+    ],
+    "qa_type": "operating_assets_proxy",
+    "date": "2025-10-31",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000009.SZ",
+    "table_id": "000009.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472133
+    ],
+    "indicator": [
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000771",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月21日的全天收益率是否大于1.23%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算全天收益率",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_preclose) * 100",
+        "calculated_result": 0.1556420233463002,
+        "expected_result": 0.1556420233463002,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 12.87,
+          "daily_preclose": 12.85,
+          "date": "2025-10-21"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月21日 的daily_close = 12.87",
+          "步骤2: 提取 2025年10月21日 的daily_preclose = 12.85",
+          "计算步骤: (daily_close - daily_preclose) / daily_preclose × 100%",
+          "计算结果: 0.16%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断全天收益率是否大于1.23%",
+        "formula": "compare_greater_than(0.16, 1.23)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.1556420233463002,
+          "threshold": 1.23
+        }
+      }
+    ],
+    "qa_type": "full_day_return",
+    "date": "2025-10-21",
+    "formula": "全天收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430836
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000752",
+    "question": "深圳市全新好股份有限公司的ROIC代理在2025年10月29日是否大于15.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(212940850.260000, 107779088.990000)",
+        "calculated_result": 105161761.27,
+        "expected_result": 105161761.27,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 212940850.26,
+            "cleaned_value": 212940850.26,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 107779088.99,
+            "cleaned_value": 107779088.99,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-29"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产 = 有形资产 + 净营运资本",
+        "formula": "add(170860371.640000, 105161761.270000)",
+        "calculated_result": 276022132.90999997,
+        "expected_result": 276022132.90999997,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 170860371.64,
+            "cleaned_value": 170860371.64,
+            "name": "有形资产"
+          },
+          "nwc": 105161761.27,
+          "date": "2025-10-29"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "division",
+        "description": "计算ROIC代理 = 净利润 / 经营性资产",
+        "formula": "divide(3388288.420000, 276022132.910000)",
+        "calculated_result": 0.012275422931771883,
+        "expected_result": 0.012275422931771883,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "net_profit_excl_min_int_inc": {
+            "value": 3388288.42,
+            "cleaned_value": 3388288.42,
+            "name": "净利润(元)"
+          },
+          "operating_assets": 276022132.90999997,
+          "date": "2025-10-29"
+        }
+      },
+      {
+        "task_id": "calc_4",
+        "task_type": "comparison",
+        "description": "判断ROIC代理是否大于0.15",
+        "formula": "compare_greater_than(0.012275, 0.15)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "roic": 0.012275422931771883,
+          "threshold": 0.15
+        }
+      }
+    ],
+    "qa_type": "roic_proxy",
+    "date": "2025-10-29",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3461803
+    ],
+    "indicator": [
+      "net_profit_excl_min_int_inc",
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000758",
+    "question": "海南京粮控股股份有限公司的净负债/市值在2025年10月20日是否大于0.68？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(4003727804.570000, 5643963728.800000)",
+        "calculated_result": -1640235924.23,
+        "expected_result": -1640235924.23,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 4003727804.57,
+            "cleaned_value": 4003727804.57,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 5643963728.8,
+            "cleaned_value": 5643963728.8,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算净负债/市值",
+        "formula": "divide(-1640235924.230000, 492872.270200)",
+        "calculated_result": -3327.9127745702094,
+        "expected_result": -3327.9127745702094,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "nol": -1640235924.23,
+          "s_val_mv": {
+            "value": 492872.2702,
+            "cleaned_value": 492872.2702,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断净负债/市值是否大于0.68",
+        "formula": "compare_greater_than(-3327.912775, 0.68)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -3327.9127745702094,
+          "threshold": 0.68
+        }
+      }
+    ],
+    "qa_type": "net_debt_to_mv",
+    "date": "2025-10-20",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000505.SZ",
+    "table_id": "000505.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425767
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000753",
+    "question": "神州高铁技术股份有限公司的盈利现金含量在2025年10月31日是否大于1.41？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额",
+        "formula": "multiply(-0.014800, 2716377683.000000)",
+        "calculated_result": -40202389.7084,
+        "expected_result": -40202389.7084,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.0148,
+            "cleaned_value": -0.0148,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 2716377683.0,
+            "cleaned_value": 2716377683.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算盈利现金含量",
+        "formula": "divide(-40202389.708400, -87225768.840000)",
+        "calculated_result": 0.46090037660939465,
+        "expected_result": 0.46090037660939465,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -40202389.7084,
+          "net_profit_excl_min_int_inc": {
+            "value": -87225768.84,
+            "cleaned_value": -87225768.84,
+            "name": "净利润(元)"
+          },
+          "date": "2025-10-31"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断盈利现金含量是否大于1.41",
+        "formula": "compare_greater_than(0.460900, 1.41)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "qoe": 0.46090037660939465,
+          "threshold": 1.41
+        }
+      }
+    ],
+    "qa_type": "quality_of_earnings",
+    "date": "2025-10-31",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000008.SZ",
+    "table_id": "000008.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3472132
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "net_profit_excl_min_int_inc"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000796",
+    "question": "深圳市物业发展(集团)股份有限公司的营收市值比在2025年10月23日是否大于1.13？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营收市值比 = 营业收入 / 总市值",
+        "formula": "divide(1087908935.870000, 673456.374000)",
+        "calculated_result": 1615.4111504036339,
+        "expected_result": 1615.4111504036339,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_rev": {
+            "value": 1087908935.87,
+            "cleaned_value": 1087908935.87,
+            "name": "营业收入(元)"
+          },
+          "s_val_mv": {
+            "value": 673456.374,
+            "cleaned_value": 673456.374,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-23"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市销率倒数（营收市值比）是否大于1.13",
+        "formula": "compare_greater_than(1615.411150, 1.13)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 1615.4111504036339,
+          "threshold": 1.13
+        }
+      }
+    ],
+    "qa_type": "revenue_to_mv",
+    "date": "2025-10-23",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000011.SZ",
+    "table_id": "000011.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3441161
+    ],
+    "indicator": [
+      "oper_rev",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000728",
+    "question": "深圳市物业发展(集团)股份有限公司的现金流覆盖率在2025年10月27日是否大于0.14？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额 = 每股经营现金流 × 总股本",
+        "formula": "multiply(-0.179900, 528373849.000000)",
+        "calculated_result": -95054455.4351,
+        "expected_result": -95054455.4351,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.1799,
+            "cleaned_value": -0.1799,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 528373849.0,
+            "cleaned_value": 528373849.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算现金流覆盖率",
+        "formula": "divide(-95054455.435100, 13399036580.490000)",
+        "calculated_result": -0.007094126123478639,
+        "expected_result": -0.007094126123478639,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -95054455.4351,
+          "tot_liab": {
+            "value": 13399036580.49,
+            "cleaned_value": 13399036580.49,
+            "name": "负债合计"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断现金流覆盖率是否大于阈值",
+        "formula": "compare_greater_than(-0.007094, 0.14)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": -0.007094126123478639,
+          "threshold": 0.14
+        }
+      }
+    ],
+    "qa_type": "cash_flow_coverage",
+    "date": "2025-10-27",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000011.SZ",
+    "table_id": "000011.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451482
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "tot_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000735",
+    "question": "深圳国华网安科技股份有限公司的在2025年10月21日的隔夜收益率是否大于1.36%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算隔夜收益率/开盘缺口",
+        "formula": "divide(subtract(daily_open, daily_preclose), daily_preclose) * 100",
+        "calculated_result": 2.957198443579773,
+        "expected_result": 2.957198443579773,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_open": 13.23,
+          "daily_preclose": 12.85,
+          "date": "2025-10-21"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月21日 的daily_open = 13.23",
+          "步骤2: 提取 2025年10月21日 的daily_preclose = 12.85",
+          "计算步骤: (daily_open - daily_preclose) / daily_preclose × 100%",
+          "计算结果: 2.96%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断隔夜收益率/开盘缺口是否大于1.36%",
+        "formula": "compare_greater_than(2.96, 1.36)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 2.957198443579773,
+          "threshold": 1.36
+        }
+      }
+    ],
+    "qa_type": "overnight_return",
+    "date": "2025-10-21",
+    "formula": "隔夜收益率/开盘缺口",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000004.SZ",
+    "table_id": "000004.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430836
+    ],
+    "indicator": [
+      "daily_open",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000699",
+    "question": "深圳美丽生态股份有限公司的净负债/市值在2025年10月27日是否大于0.24？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(2447515613.580000, 2173816727.360000)",
+        "calculated_result": 273698886.2199998,
+        "expected_result": 273698886.2199998,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 2447515613.58,
+            "cleaned_value": 2447515613.58,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 2173816727.36,
+            "cleaned_value": 2173816727.36,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算净负债/市值",
+        "formula": "divide(273698886.220000, 442616.132400)",
+        "calculated_result": 618.366268612761,
+        "expected_result": 618.366268612761,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "nol": 273698886.2199998,
+          "s_val_mv": {
+            "value": 442616.1324,
+            "cleaned_value": 442616.1324,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-27"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断净负债/市值是否大于0.24",
+        "formula": "compare_greater_than(618.366269, 0.24)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 618.366268612761,
+          "threshold": 0.24
+        }
+      }
+    ],
+    "qa_type": "net_debt_to_mv",
+    "date": "2025-10-27",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000010.SZ",
+    "table_id": "000010.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3451481
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000633",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月30日的全天收益率是否大于-0.97%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算全天收益率",
+        "formula": "divide(subtract(daily_close, daily_preclose), daily_preclose) * 100",
+        "calculated_result": 1.3986013986013894,
+        "expected_result": 1.3986013986013894,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 8.7,
+          "daily_preclose": 8.58,
+          "date": "2025-10-30"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月30日 的daily_close = 8.7",
+          "步骤2: 提取 2025年10月30日 的daily_preclose = 8.58",
+          "计算步骤: (daily_close - daily_preclose) / daily_preclose × 100%",
+          "计算结果: 1.40%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断全天收益率是否大于-0.97%",
+        "formula": "compare_greater_than(1.40, -0.97)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 1.3986013986013894,
+          "threshold": -0.97
+        }
+      }
+    ],
+    "qa_type": "full_day_return",
+    "date": "2025-10-30",
+    "formula": "全天收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3467147
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_preclose"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000675",
+    "question": "宁夏英力特化工股份有限公司的经营性净负债在2025年10月30日是否大于602248740.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(1449832900.310000, 796896637.760000)",
+        "calculated_result": 652936262.55,
+        "expected_result": 652936262.55,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 1449832900.31,
+            "cleaned_value": 1449832900.31,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 796896637.76,
+            "cleaned_value": 796896637.76,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断经营性净负债是否大于602248740.0",
+        "formula": "compare_greater_than(652936262.550000, 602248740.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "nol": 652936262.55,
+          "threshold": 602248740.0
+        }
+      }
+    ],
+    "qa_type": "net_operating_liabilities",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3467147
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000787",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月21日的平均每笔成交金额是否大于6354元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算平均每笔成交金额",
+        "formula": "divide(daily_amount, daily_tnum)",
+        "calculated_result": 5165.49196093163,
+        "expected_result": 5165.49196093163,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_amount": 34376349.0,
+          "daily_tnum": 6655.0,
+          "date": "2025-10-21"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月21日 的daily_amount = 34376349.0",
+          "步骤2: 提取 2025年10月21日 的daily_tnum = 6655.0",
+          "计算步骤: daily_amount / daily_tnum",
+          "计算结果: 5165.49元"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断平均每笔成交金额是否大于6354元",
+        "formula": "compare_greater_than(5165.49, 6354.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 5165.49196093163,
+          "threshold": 6354.0
+        }
+      }
+    ],
+    "qa_type": "avg_trade_amount",
+    "date": "2025-10-21",
+    "formula": "平均每笔成交金额",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3431018
+    ],
+    "indicator": [
+      "daily_amount",
+      "daily_tnum"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000763",
+    "question": "深圳市全新好股份有限公司的在2025年10月30日的上影线比例是否大于0.173？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算上影线比例",
+        "formula": "divide(subtract(daily_high, max(daily_open, daily_close)), subtract(daily_high, daily_low))",
+        "calculated_result": 0.577777777777776,
+        "expected_result": 0.577777777777776,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 8.49,
+          "daily_open": 8.23,
+          "daily_close": 8.21,
+          "daily_low": 8.04,
+          "date": "2025-10-30"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月30日 的daily_high = 8.49",
+          "步骤2: 提取 2025年10月30日 的daily_open = 8.23",
+          "步骤3: 提取 2025年10月30日 的daily_close = 8.21",
+          "步骤4: 提取 2025年10月30日 的daily_low = 8.04",
+          "计算步骤: (daily_high - max(daily_open, daily_close)) / (daily_high - daily_low)",
+          "计算结果: 0.5778"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断上影线比例是否大于0.173",
+        "formula": "compare_greater_than(0.5778, 0.173)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.577777777777776,
+          "threshold": 0.173
+        }
+      }
+    ],
+    "qa_type": "upper_shadow_ratio",
+    "date": "2025-10-30",
+    "formula": "上影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3466967
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000777",
+    "question": "宁夏英力特化工股份有限公司的在2025年10月28日的下影线比例是否大于0.233？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算下影线比例",
+        "formula": "divide(subtract(min(daily_open, daily_close), daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.06249999999999861,
+        "expected_result": 0.06249999999999861,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 8.8,
+          "daily_open": 8.65,
+          "daily_close": 8.65,
+          "daily_low": 8.64,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_high = 8.8",
+          "步骤2: 提取 2025年10月28日 的daily_open = 8.65",
+          "步骤3: 提取 2025年10月28日 的daily_close = 8.65",
+          "步骤4: 提取 2025年10月28日 的daily_low = 8.64",
+          "计算步骤: (min(daily_open, daily_close) - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.0625"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断下影线比例是否大于0.233",
+        "formula": "compare_greater_than(0.0625, 0.233)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.06249999999999861,
+          "threshold": 0.233
+        }
+      }
+    ],
+    "qa_type": "lower_shadow_ratio",
+    "date": "2025-10-28",
+    "formula": "下影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456819
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000745",
+    "question": "宁夏英力特化工股份有限公司的市值加权ROE在2025年10月20日是否大于16.9亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算市值加权ROE = ROE × 总市值",
+        "formula": "multiply(-7.693700, 333042.911400)",
+        "calculated_result": -2562332.24743818,
+        "expected_result": -2562332.24743818,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_profit_roe": {
+            "value": -7.6937,
+            "cleaned_value": -7.6937,
+            "name": "单季ROE"
+          },
+          "s_val_mv": {
+            "value": 333042.9114,
+            "cleaned_value": 333042.9114,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市值加权ROE是否大于阈值",
+        "formula": "compare_greater_than(-2562332.247438, 16899999999.999998)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "weighted_roe": -2562332.24743818,
+          "threshold": 16899999999.999998
+        }
+      }
+    ],
+    "qa_type": "market_cap_weighted_roe",
+    "date": "2025-10-20",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000635.SZ",
+    "table_id": "000635.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425859
+    ],
+    "indicator": [
+      "fin_profit_roe",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000712",
+    "question": "中国宝安集团股份有限公司的营业杠杆在2025年10月21日是否大于2.39？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营业杠杆 = 营业利润增长率 / 营收增长率",
+        "formula": "divide(0.667622, 0.699140)",
+        "calculated_result": 0.9549180327868851,
+        "expected_result": 0.9549180327868851,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_growth_q_operprofitgrowrate": {
+            "value": 0.667621776504298,
+            "cleaned_value": 0.667621776504298,
+            "name": "单季度营业利润同比增长率"
+          },
+          "fin_growth_q_torgrowrate": {
+            "value": 0.6991404011461319,
+            "cleaned_value": 0.6991404011461319,
+            "name": "单季度营业收入同比增长率"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断营业杠杆是否大于2.39",
+        "formula": "compare_greater_than(0.954918, 2.39)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "leverage": 0.9549180327868851,
+          "threshold": 2.39
+        }
+      }
+    ],
+    "qa_type": "operating_leverage",
+    "date": "2025-10-21",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000009.SZ",
+    "table_id": "000009.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3430840
+    ],
+    "indicator": [
+      "fin_growth_q_operprofitgrowrate",
+      "fin_growth_q_torgrowrate"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000773",
+    "question": "深圳市全新好股份有限公司的在2025年10月20日的价格效率比是否大于0.056？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算价格效率比/实体强度",
+        "formula": "divide(subtract(daily_close, daily_open), subtract(daily_high, daily_low))",
+        "calculated_result": 0.5500000000000012,
+        "expected_result": 0.5500000000000012,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.19,
+          "daily_open": 7.08,
+          "daily_high": 7.25,
+          "daily_low": 7.05,
+          "date": "2025-10-20"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月20日 的daily_close = 7.19",
+          "步骤2: 提取 2025年10月20日 的daily_open = 7.08",
+          "步骤3: 提取 2025年10月20日 的daily_high = 7.25",
+          "步骤4: 提取 2025年10月20日 的daily_low = 7.05",
+          "计算步骤: (daily_close - daily_open) / (daily_high - daily_low)",
+          "计算结果: 0.5500"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断价格效率比/实体强度是否大于0.056",
+        "formula": "compare_greater_than(0.5500, 0.056)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.5500000000000012,
+          "threshold": 0.056
+        }
+      }
+    ],
+    "qa_type": "price_efficiency_ratio",
+    "date": "2025-10-20",
+    "formula": "价格效率比/实体强度",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425679
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open",
+      "daily_high",
+      "daily_low"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000732",
+    "question": "广东风华高新科技股份有限公司的营业杠杆在2025年10月30日是否大于1.07？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营业杠杆 = 营业利润增长率 / 营收增长率",
+        "formula": "divide(0.303097, 0.431416)",
+        "calculated_result": 0.7025641025641026,
+        "expected_result": 0.7025641025641026,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "fin_growth_q_operprofitgrowrate": {
+            "value": 0.3030973451327434,
+            "cleaned_value": 0.3030973451327434,
+            "name": "单季度营业利润同比增长率"
+          },
+          "fin_growth_q_torgrowrate": {
+            "value": 0.4314159292035398,
+            "cleaned_value": 0.4314159292035398,
+            "name": "单季度营业收入同比增长率"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断营业杠杆是否大于1.07",
+        "formula": "compare_greater_than(0.702564, 1.07)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "leverage": 0.7025641025641026,
+          "threshold": 1.07
+        }
+      }
+    ],
+    "qa_type": "operating_leverage",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000636.SZ",
+    "table_id": "000636.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3467148
+    ],
+    "indicator": [
+      "fin_growth_q_operprofitgrowrate",
+      "fin_growth_q_torgrowrate"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000766",
+    "question": "深圳市全新好股份有限公司的在2025年10月28日的日内收益率是否大于-2.66%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算日内收益率",
+        "formula": "divide(subtract(daily_close, daily_open), daily_open) * 100",
+        "calculated_result": 1.3698630136986376,
+        "expected_result": 1.3698630136986376,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_close": 7.4,
+          "daily_open": 7.3,
+          "date": "2025-10-28"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月28日 的daily_close = 7.4",
+          "步骤2: 提取 2025年10月28日 的daily_open = 7.3",
+          "计算步骤: (daily_close - daily_open) / daily_open × 100%",
+          "计算结果: 1.37%"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断日内收益率是否大于-2.66%",
+        "formula": "compare_greater_than(1.37, -2.66)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 1.3698630136986376,
+          "threshold": -2.66
+        }
+      }
+    ],
+    "qa_type": "intraday_return",
+    "date": "2025-10-28",
+    "formula": "日内收益率",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456639
+    ],
+    "indicator": [
+      "daily_close",
+      "daily_open"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000723",
+    "question": "深圳市振业(集团)股份有限公司的经营性资产代理在2025年10月28日是否大于1271779204.0？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(14235764613.660000, 6791665899.740000)",
+        "calculated_result": 7444098713.92,
+        "expected_result": 7444098713.92,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 14235764613.66,
+            "cleaned_value": 14235764613.66,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 6791665899.74,
+            "cleaned_value": 6791665899.74,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产代理 = 有形资产 + 净营运资本",
+        "formula": "add(4917476922.430000, 7444098713.920000)",
+        "calculated_result": 12361575636.35,
+        "expected_result": 12361575636.35,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 4917476922.43,
+            "cleaned_value": 4917476922.43,
+            "name": "有形资产"
+          },
+          "nwc": 7444098713.92,
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断经营性资产代理是否大于1271779204.0",
+        "formula": "compare_greater_than(12361575636.350000, 1271779204.0)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "operating_assets": 12361575636.35,
+          "threshold": 1271779204.0
+        }
+      }
+    ],
+    "qa_type": "operating_assets_proxy",
+    "date": "2025-10-28",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456638
+    ],
+    "indicator": [
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000800",
+    "question": "神州高铁技术股份有限公司的ROIC代理在2025年10月22日是否大于12.0%？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算净营运资本 = 流动资产 - 流动负债",
+        "formula": "subtract(3800188643.290000, 4281432297.510000)",
+        "calculated_result": -481243654.22000027,
+        "expected_result": -481243654.22000027,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_cur_assets": {
+            "value": 3800188643.29,
+            "cleaned_value": 3800188643.29,
+            "name": "流动资产合计"
+          },
+          "tot_cur_liab": {
+            "value": 4281432297.51,
+            "cleaned_value": 4281432297.51,
+            "name": "流动负债合计"
+          },
+          "date": "2025-10-22"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "addition",
+        "description": "计算经营性资产 = 有形资产 + 净营运资本",
+        "formula": "add(348789508.990000, -481243654.220000)",
+        "calculated_result": -132454145.23000026,
+        "expected_result": -132454145.23000026,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_tangibleasset": {
+            "value": 348789508.99,
+            "cleaned_value": 348789508.99,
+            "name": "有形资产"
+          },
+          "nwc": -481243654.22000027,
+          "date": "2025-10-22"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "division",
+        "description": "计算ROIC代理 = 净利润 / 经营性资产",
+        "formula": "divide(-94968888.810000, -132454145.230000)",
+        "calculated_result": 0.7169944635941071,
+        "expected_result": 0.7169944635941071,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "net_profit_excl_min_int_inc": {
+            "value": -94968888.81,
+            "cleaned_value": -94968888.81,
+            "name": "净利润(元)"
+          },
+          "operating_assets": -132454145.23000026,
+          "date": "2025-10-22"
+        }
+      },
+      {
+        "task_id": "calc_4",
+        "task_type": "comparison",
+        "description": "判断ROIC代理是否大于0.12",
+        "formula": "compare_greater_than(0.716994, 0.12)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "roic": 0.7169944635941071,
+          "threshold": 0.12
+        }
+      }
+    ],
+    "qa_type": "roic_proxy",
+    "date": "2025-10-22",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000008.SZ",
+    "table_id": "000008.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3435998
+    ],
+    "indicator": [
+      "net_profit_excl_min_int_inc",
+      "s_fa_tangibleasset",
+      "tot_cur_assets",
+      "tot_cur_liab"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000743",
+    "question": "南华生物医药股份有限公司的营收市值比在2025年10月28日是否大于0.58？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算营收市值比 = 营业收入 / 总市值",
+        "formula": "divide(83438454.980000, 301641.111600)",
+        "calculated_result": 276.6149963359305,
+        "expected_result": 276.6149963359305,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_rev": {
+            "value": 83438454.98,
+            "cleaned_value": 83438454.98,
+            "name": "营业收入(元)"
+          },
+          "s_val_mv": {
+            "value": 301641.1116,
+            "cleaned_value": 301641.1116,
+            "name": "当日总市值"
+          },
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断市销率倒数（营收市值比）是否大于0.58",
+        "formula": "compare_greater_than(276.614996, 0.58)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "ratio": 276.6149963359305,
+          "threshold": 0.58
+        }
+      }
+    ],
+    "qa_type": "revenue_to_mv",
+    "date": "2025-10-28",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000504.SZ",
+    "table_id": "000504.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456726
+    ],
+    "indicator": [
+      "oper_rev",
+      "s_val_mv"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000706",
+    "question": "万科企业股份有限公司的自由流通换手额在2025年10月30日是否大于8.7亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算隐含股价 = 总市值 / 总股本",
+        "formula": "divide(7480554.838300, 9724196533.000000)",
+        "calculated_result": 0.0007692722800196411,
+        "expected_result": 0.0007692722800196411,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_val_mv": {
+            "value": 7480554.8383,
+            "cleaned_value": 7480554.8383,
+            "name": "当日总市值"
+          },
+          "total_ashares": {
+            "value": 9724196533.0,
+            "cleaned_value": 9724196533.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "multiplication",
+        "description": "计算自由流通换手额",
+        "formula": "multiply(multiply(0.011392, 6473588838.000000), 0.000769)",
+        "calculated_result": 56730.68509709532,
+        "expected_result": 56730.68509709532,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "turn_freeshares": {
+            "value": 0.0113918126166912,
+            "cleaned_value": 0.0113918126166912,
+            "name": "自由流通股本换手率"
+          },
+          "free_float_shares": {
+            "value": 6473588838.0,
+            "cleaned_value": 6473588838.0,
+            "name": "自由流通股本"
+          },
+          "implied_price": 0.0007692722800196411,
+          "date": "2025-10-30"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断自由流通换手额是否大于阈值",
+        "formula": "compare_greater_than(56730.685097, 8700000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "turnover_value": 56730.68509709532,
+          "threshold": 8700000000.0
+        }
+      }
+    ],
+    "qa_type": "free_float_turnover_value",
+    "date": "2025-10-30",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000002.SZ",
+    "table_id": "000002.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3466964
+    ],
+    "indicator": [
+      "turn_freeshares",
+      "free_float_shares",
+      "s_val_mv",
+      "total_ashares"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000746",
+    "question": "广东风华高新科技股份有限公司的核心利润率在2025年10月21日是否大于18.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算核心利润率 = 扣非净利润 / 营业收入",
+        "formula": "divide(170346043.800000, 2771527694.200000)",
+        "calculated_result": 0.061462869072708405,
+        "expected_result": 0.061462869072708405,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_deductedprofit": {
+            "value": 170346043.8,
+            "cleaned_value": 170346043.8,
+            "name": "扣除非经常性损益后的净利润"
+          },
+          "oper_rev": {
+            "value": 2771527694.2,
+            "cleaned_value": 2771527694.2,
+            "name": "营业收入(元)"
+          },
+          "date": "2025-10-21"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断核心利润率是否大于0.18",
+        "formula": "compare_greater_than(0.061463, 0.18)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "margin": 0.061462869072708405,
+          "threshold": 0.18
+        }
+      }
+    ],
+    "qa_type": "core_profit_margin",
+    "date": "2025-10-21",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000636.SZ",
+    "table_id": "000636.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3431019
+    ],
+    "indicator": [
+      "s_fa_deductedprofit",
+      "oper_rev"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000741",
+    "question": "深圳美丽生态股份有限公司的核心利润率在2025年10月20日是否大于16.0%？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算核心利润率 = 扣非净利润 / 营业收入",
+        "formula": "divide(-54669486.010000, 230158736.920000)",
+        "calculated_result": -0.23752948396220283,
+        "expected_result": -0.23752948396220283,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_deductedprofit": {
+            "value": -54669486.01,
+            "cleaned_value": -54669486.01,
+            "name": "扣除非经常性损益后的净利润"
+          },
+          "oper_rev": {
+            "value": 230158736.92,
+            "cleaned_value": 230158736.92,
+            "name": "营业收入(元)"
+          },
+          "date": "2025-10-20"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断核心利润率是否大于0.16",
+        "formula": "compare_greater_than(-0.237529, 0.16)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "margin": -0.23752948396220283,
+          "threshold": 0.16
+        }
+      }
+    ],
+    "qa_type": "core_profit_margin",
+    "date": "2025-10-20",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000010.SZ",
+    "table_id": "000010.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3425682
+    ],
+    "indicator": [
+      "s_fa_deductedprofit",
+      "oper_rev"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000793",
+    "question": "深圳市振业(集团)股份有限公司的自由流通换手额在2025年10月24日是否大于3.3亿元？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "division",
+        "description": "计算隐含股价 = 总市值 / 总股本",
+        "formula": "divide(1895393.044600, 1349995046.000000)",
+        "calculated_result": 0.001404000000011852,
+        "expected_result": 0.001404000000011852,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_val_mv": {
+            "value": 1895393.0446,
+            "cleaned_value": 1895393.0446,
+            "name": "当日总市值"
+          },
+          "total_ashares": {
+            "value": 1349995046.0,
+            "cleaned_value": 1349995046.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "multiplication",
+        "description": "计算自由流通换手额",
+        "formula": "multiply(multiply(0.173202, 850599248.000000), 0.001404)",
+        "calculated_result": 206844.86440974596,
+        "expected_result": 206844.86440974596,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "turn_freeshares": {
+            "value": 0.1732018954242009,
+            "cleaned_value": 0.1732018954242009,
+            "name": "自由流通股本换手率"
+          },
+          "free_float_shares": {
+            "value": 850599248.0,
+            "cleaned_value": 850599248.0,
+            "name": "自由流通股本"
+          },
+          "implied_price": 0.001404000000011852,
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断自由流通换手额是否大于阈值",
+        "formula": "compare_greater_than(206844.864410, 3300000000.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "turnover_value": 206844.86440974596,
+          "threshold": 3300000000.0
+        }
+      }
+    ],
+    "qa_type": "free_float_turnover_value",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000006.SZ",
+    "table_id": "000006.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446316
+    ],
+    "indicator": [
+      "turn_freeshares",
+      "free_float_shares",
+      "s_val_mv",
+      "total_ashares"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000720",
+    "question": "万科企业股份有限公司的盈利现金含量在2025年10月28日是否大于0.97？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "multiplication",
+        "description": "计算经营现金流总额",
+        "formula": "multiply(-0.254700, 9724196533.000000)",
+        "calculated_result": -2476752856.9551,
+        "expected_result": -2476752856.9551,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "s_fa_ocfps": {
+            "value": -0.2547,
+            "cleaned_value": -0.2547,
+            "name": "每股经营活动产生的现金流量净额"
+          },
+          "total_ashares": {
+            "value": 9724196533.0,
+            "cleaned_value": 9724196533.0,
+            "name": "A股总股本"
+          },
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "division",
+        "description": "计算盈利现金含量",
+        "formula": "divide(-2476752856.955100, -11946573688.120001)",
+        "calculated_result": 0.20731909596958756,
+        "expected_result": 0.20731909596958756,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "oper_cfo_total": -2476752856.9551,
+          "net_profit_excl_min_int_inc": {
+            "value": -11946573688.12,
+            "cleaned_value": -11946573688.12,
+            "name": "净利润(元)"
+          },
+          "date": "2025-10-28"
+        }
+      },
+      {
+        "task_id": "calc_3",
+        "task_type": "comparison",
+        "description": "判断盈利现金含量是否大于0.97",
+        "formula": "compare_greater_than(0.207319, 0.97)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "qoe": 0.20731909596958756,
+          "threshold": 0.97
+        }
+      }
+    ],
+    "qa_type": "quality_of_earnings",
+    "date": "2025-10-28",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000002.SZ",
+    "table_id": "000002.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3456636
+    ],
+    "indicator": [
+      "s_fa_ocfps",
+      "total_ashares",
+      "net_profit_excl_min_int_inc"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000730",
+    "question": "海南京粮控股股份有限公司的经营性净负债在2025年10月24日是否大于851039453.0？",
+    "answer": "否",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "subtraction",
+        "description": "计算经营性净负债 = 总负债 - 流动资产",
+        "formula": "subtract(4003727804.570000, 5643963728.800000)",
+        "calculated_result": -1640235924.23,
+        "expected_result": -1640235924.23,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "tot_liab": {
+            "value": 4003727804.57,
+            "cleaned_value": 4003727804.57,
+            "name": "负债合计"
+          },
+          "tot_cur_assets": {
+            "value": 5643963728.8,
+            "cleaned_value": 5643963728.8,
+            "name": "流动资产合计"
+          },
+          "date": "2025-10-24"
+        }
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断经营性净负债是否大于851039453.0",
+        "formula": "compare_greater_than(-1640235924.230000, 851039453.0)",
+        "calculated_result": false,
+        "expected_result": false,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "nol": -1640235924.23,
+          "threshold": 851039453.0
+        }
+      }
+    ],
+    "qa_type": "net_operating_liabilities",
+    "date": "2025-10-24",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000505.SZ",
+    "table_id": "000505.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3446405
+    ],
+    "indicator": [
+      "tot_liab",
+      "tot_cur_assets"
+    ]
+  },
+  {
+    "qa_id": "qa_2_000626",
+    "question": "深圳市全新好股份有限公司的在2025年10月22日的下影线比例是否大于0.257？",
+    "answer": "是",
+    "domain": "single_date_multi_indicator",
+    "calculation_results": [
+      {
+        "task_id": "calc_1",
+        "task_type": "ratio",
+        "description": "计算下影线比例",
+        "formula": "divide(subtract(min(daily_open, daily_close), daily_low), subtract(daily_high, daily_low))",
+        "calculated_result": 0.5,
+        "expected_result": 0.5,
+        "tolerance": 0.01,
+        "is_correct": true,
+        "data_used": {
+          "daily_high": 7.44,
+          "daily_open": 7.4,
+          "daily_close": 7.37,
+          "daily_low": 7.3,
+          "date": "2025-10-22"
+        },
+        "calculation_steps": [
+          "步骤1: 提取 2025年10月22日 的daily_high = 7.44",
+          "步骤2: 提取 2025年10月22日 的daily_open = 7.4",
+          "步骤3: 提取 2025年10月22日 的daily_close = 7.37",
+          "步骤4: 提取 2025年10月22日 的daily_low = 7.3",
+          "计算步骤: (min(daily_open, daily_close) - daily_low) / (daily_high - daily_low)",
+          "计算结果: 0.5000"
+        ]
+      },
+      {
+        "task_id": "calc_2",
+        "task_type": "comparison",
+        "description": "判断下影线比例是否大于0.257",
+        "formula": "compare_greater_than(0.5000, 0.257)",
+        "calculated_result": true,
+        "expected_result": true,
+        "tolerance": 0,
+        "is_correct": true,
+        "data_used": {
+          "result": 0.5,
+          "threshold": 0.257
+        }
+      }
+    ],
+    "qa_type": "lower_shadow_ratio",
+    "date": "2025-10-22",
+    "formula": "下影线比例",
+    "qa_category": "single_date_multi_indicator",
+    "report_id": "000007.SZ",
+    "table_id": "000007.SZ",
+    "answer_correct": true,
+    "data_ids": [
+      3435997
+    ],
+    "indicator": [
+      "daily_high",
+      "daily_open",
+      "daily_close",
+      "daily_low"
+    ]
+  }
+]

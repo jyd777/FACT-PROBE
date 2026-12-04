@@ -1,0 +1,3302 @@
+[
+  {
+    "qa_id": "qa_1_000004",
+    "question": "根据301258.SZ的财务数据，2025年10月31日的当日流通市值显示313865.06，这个数据是否属实？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3474773
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_dq_mv"
+    ],
+    "stcode": "301258.SZ",
+    "mysql_data": {
+      "id": 3474773,
+      "stcode": "301258.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_dq_mv",
+      "indicator_name": "当日流通市值",
+      "value": 313865.06,
+      "company_name": "301258.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 313865.06,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000055",
+    "question": "根据301327.SZ的财务数据，2025年10月30日的扣除非经常性损益后的净利润/总市值显示为0.0070753066075641，这个数据是否准确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3469671
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "pe_cut"
+    ],
+    "stcode": "301327.SZ",
+    "mysql_data": {
+      "id": 3469671,
+      "stcode": "301327.SZ",
+      "dt": "2025-10-30",
+      "indicator": "pe_cut",
+      "indicator_name": "扣除非经常性损益后的净利润/总市值",
+      "value": 0.0070753066075641,
+      "company_name": "301327.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.0070753066075641,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000012",
+    "question": "688567.SH的2025年10月31日的风格因子盈利数值为-0.516682193556057，这个数值是否属实？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3477140
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "earnings_yield"
+    ],
+    "stcode": "688567.SH",
+    "mysql_data": {
+      "id": 3477140,
+      "stcode": "688567.SH",
+      "dt": "2025-10-31",
+      "indicator": "earnings_yield",
+      "indicator_name": "风格因子盈利",
+      "value": -0.516682193556057,
+      "company_name": "688567.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": -0.516682193556057,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000212",
+    "question": "601133.SH的2025年10月31日的市现率(PCF,现金净流量TTM)数值是否为29.49？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3475808
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_val_pcf_ncfttm"
+    ],
+    "stcode": "601133.SH",
+    "mysql_data": {
+      "id": 3475808,
+      "stcode": "601133.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_val_pcf_ncfttm",
+      "indicator_name": "市现率(PCF,现金净流量TTM)",
+      "value": 38.6899,
+      "company_name": "601133.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 29.49,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000522",
+    "question": "深圳康泰生物制品股份有限公司的2025年10月30日的股东权益报酬率是否大于0.5102？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3469009
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_fa_roe"
+    ],
+    "stcode": "300601.SZ",
+    "mysql_data": {
+      "id": 3469009,
+      "stcode": "300601.SZ",
+      "dt": "2025-10-30",
+      "indicator": "s_fa_roe",
+      "indicator_name": "股东权益报酬率",
+      "value": 0.5102,
+      "company_name": "深圳康泰生物制品股份有限公司",
+      "stock_name": "康泰生物"
+    },
+    "processed_data": {
+      "processed_value": 0.5102,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000309",
+    "question": "根据国睿科技股份有限公司的财务数据，2025年10月31日的有形资产为63.1亿（四舍五入），这个数值是否准确无误？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3475416
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_tangibleasset"
+    ],
+    "stcode": "600562.SH",
+    "mysql_data": {
+      "id": 3475416,
+      "stcode": "600562.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_tangibleasset",
+      "indicator_name": "有形资产",
+      "value": 6310310689.92,
+      "company_name": "国睿科技股份有限公司",
+      "stock_name": "国睿科技"
+    },
+    "processed_data": {
+      "processed_value": 63.1,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000141",
+    "question": "根据中国建筑股份有限公司的财务数据，2025年10月31日的单季BP是否高于2.94？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3475899
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_valuation_bp"
+    ],
+    "stcode": "601668.SH",
+    "mysql_data": {
+      "id": 3475899,
+      "stcode": "601668.SH",
+      "dt": "2025-10-31",
+      "indicator": "fin_valuation_bp",
+      "indicator_name": "单季BP",
+      "value": 2.1491510853212983,
+      "company_name": "中国建筑股份有限公司",
+      "stock_name": "中国建筑"
+    },
+    "processed_data": {
+      "processed_value": 2.94,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000190",
+    "question": "中原证券股份有限公司的2025年10月30日的风格因子财务质量(杠杆)数值为-0.14，这个数值是否属实？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3470695
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "leverage"
+    ],
+    "stcode": "601375.SH",
+    "mysql_data": {
+      "id": 3470695,
+      "stcode": "601375.SH",
+      "dt": "2025-10-30",
+      "indicator": "leverage",
+      "indicator_name": "风格因子财务质量(杠杆)",
+      "value": -0.1217215048744373,
+      "company_name": "中原证券股份有限公司",
+      "stock_name": "中原证券"
+    },
+    "processed_data": {
+      "processed_value": -0.14,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000286",
+    "question": "688012.SH的2025年10月30日的当日总市值是否为0.19亿（四舍五入）？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3471546
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_val_mv"
+    ],
+    "stcode": "688012.SH",
+    "mysql_data": {
+      "id": 3471546,
+      "stcode": "688012.SH",
+      "dt": "2025-10-30",
+      "indicator": "s_val_mv",
+      "indicator_name": "当日总市值",
+      "value": 18786863.791228,
+      "company_name": "688012.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.19,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000076",
+    "question": "神州高铁技术股份有限公司的2025年10月30日的总资产/(流动资产合计-流动负债合计)数据是否为-13.922827812851043？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3466968
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "debt2ncassets"
+    ],
+    "stcode": "000008.SZ",
+    "mysql_data": {
+      "id": 3466968,
+      "stcode": "000008.SZ",
+      "dt": "2025-10-30",
+      "indicator": "debt2ncassets",
+      "indicator_name": "总资产/(流动资产合计-流动负债合计)",
+      "value": -13.922827812851043,
+      "company_name": "神州高铁技术股份有限公司",
+      "stock_name": "神州高铁"
+    },
+    "processed_data": {
+      "processed_value": -13.922827812851043,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000015",
+    "question": "神马实业股份有限公司的2025年10月30日的流动负债合计数值是否为7433707047.44？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3470460
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "tot_cur_liab"
+    ],
+    "stcode": "600810.SH",
+    "mysql_data": {
+      "id": 3470460,
+      "stcode": "600810.SH",
+      "dt": "2025-10-30",
+      "indicator": "tot_cur_liab",
+      "indicator_name": "流动负债合计",
+      "value": 7433707047.44,
+      "company_name": "神马实业股份有限公司",
+      "stock_name": "神马股份"
+    },
+    "processed_data": {
+      "processed_value": 7433707047.44,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000005",
+    "question": "深圳雷曼光电科技股份有限公司的2025年10月31日的净资产(同比增长率)是否大于-4.827？",
+    "answer": "否",
+    "modification_type": null,
+    "data_ids": [
+      3473761
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_yoy_equity"
+    ],
+    "stcode": "300162.SZ",
+    "mysql_data": {
+      "id": 3473761,
+      "stcode": "300162.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_yoy_equity",
+      "indicator_name": "净资产(同比增长率)",
+      "value": -4.827,
+      "company_name": "深圳雷曼光电科技股份有限公司",
+      "stock_name": "雷曼光电"
+    },
+    "processed_data": {
+      "processed_value": -4.827,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000175",
+    "question": "根据301331.SZ的财务数据，2025年10月30日的A股总股本是否低于59216080.6万？",
+    "answer": "是",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3469675
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "total_ashares"
+    ],
+    "stcode": "301331.SZ",
+    "mysql_data": {
+      "id": 3469675,
+      "stcode": "301331.SZ",
+      "dt": "2025-10-30",
+      "indicator": "total_ashares",
+      "indicator_name": "A股总股本",
+      "value": 102891887.0,
+      "company_name": "301331.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 59216080.6,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000140",
+    "question": "南方出版传媒股份有限公司的2025年10月30日的当日流通市值对数显示7.64，这个数值是否准确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3470786
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "ln_s_dq_mv"
+    ],
+    "stcode": "601900.SH",
+    "mysql_data": {
+      "id": 3470786,
+      "stcode": "601900.SH",
+      "dt": "2025-10-30",
+      "indicator": "ln_s_dq_mv",
+      "indicator_name": "当日流通市值对数",
+      "value": 14.017056568735272,
+      "company_name": "南方出版传媒股份有限公司",
+      "stock_name": "南方传媒"
+    },
+    "processed_data": {
+      "processed_value": 7.64,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000289",
+    "question": "688313.SH的2025年10月31日的自由流通股本数值为2.73亿（四舍五入），这个数值是否属实？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3476971
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "free_float_shares"
+    ],
+    "stcode": "688313.SH",
+    "mysql_data": {
+      "id": 3476971,
+      "stcode": "688313.SH",
+      "dt": "2025-10-31",
+      "indicator": "free_float_shares",
+      "indicator_name": "自由流通股本",
+      "value": 272693645.0,
+      "company_name": "688313.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 2.73,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000224",
+    "question": "601019.SH的2025年10月30日的负债合计为6267766845.75亿，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3470608
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "tot_liab"
+    ],
+    "stcode": "601019.SH",
+    "mysql_data": {
+      "id": 3470608,
+      "stcode": "601019.SH",
+      "dt": "2025-10-30",
+      "indicator": "tot_liab",
+      "indicator_name": "负债合计",
+      "value": 7035997463.39,
+      "company_name": "601019.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 6267766845.75,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000146",
+    "question": "深圳市中金岭南有色金属股份有限公司的2025年10月31日的标准化预期外盈利显示0.35，这个数值是否准确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3472165
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_growth_q_sue"
+    ],
+    "stcode": "000060.SZ",
+    "mysql_data": {
+      "id": 3472165,
+      "stcode": "000060.SZ",
+      "dt": "2025-10-31",
+      "indicator": "fin_growth_q_sue",
+      "indicator_name": "标准化预期外盈利",
+      "value": 0.2671755725190839,
+      "company_name": "深圳市中金岭南有色金属股份有限公司",
+      "stock_name": "中金岭南"
+    },
+    "processed_data": {
+      "processed_value": 0.35,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000434",
+    "question": "688209.SH的2025年10月31日的单季度.处理后的营业收入同比增长率(%)是否高于15.28？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3476882
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_qfa_yoysales"
+    ],
+    "stcode": "688209.SH",
+    "mysql_data": {
+      "id": 3476882,
+      "stcode": "688209.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_qfa_yoysales",
+      "indicator_name": "单季度.处理后的营业收入同比增长率(%)",
+      "value": 15.28,
+      "company_name": "688209.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 15.28,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000070",
+    "question": "山西焦煤能源集团股份有限公司的2025年10月31日的有形资产显示-10572255165.86，这个数值是否准确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3472531
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_tangibleasset"
+    ],
+    "stcode": "000983.SZ",
+    "mysql_data": {
+      "id": 3472531,
+      "stcode": "000983.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_tangibleasset",
+      "indicator_name": "有形资产",
+      "value": -10572255165.86,
+      "company_name": "山西焦煤能源集团股份有限公司",
+      "stock_name": "山西焦煤"
+    },
+    "processed_data": {
+      "processed_value": -10572255165.86,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000411",
+    "question": "国金证券股份有限公司的2025年10月30日的单季超预期幅度是否小于0.9506172839506172？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3469916
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_growth_q_sue_chg"
+    ],
+    "stcode": "600109.SH",
+    "mysql_data": {
+      "id": 3469916,
+      "stcode": "600109.SH",
+      "dt": "2025-10-30",
+      "indicator": "fin_growth_q_sue_chg",
+      "indicator_name": "单季超预期幅度",
+      "value": 0.9506172839506172,
+      "company_name": "国金证券股份有限公司",
+      "stock_name": "国金证券"
+    },
+    "processed_data": {
+      "processed_value": 0.9506172839506172,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000029",
+    "question": "300903.SZ的2025年10月30日的流动资产合计数值为3159489079.85，这个数值是否属实？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3469298
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "tot_cur_assets"
+    ],
+    "stcode": "300903.SZ",
+    "mysql_data": {
+      "id": 3469298,
+      "stcode": "300903.SZ",
+      "dt": "2025-10-30",
+      "indicator": "tot_cur_assets",
+      "indicator_name": "流动资产合计",
+      "value": 3159489079.85,
+      "company_name": "300903.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 3159489079.85,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000078",
+    "question": "根据中信银行股份有限公司的财务数据，2025年10月30日的DELTAROE是否高于0.0415999999999998？",
+    "answer": "否",
+    "modification_type": null,
+    "data_ids": [
+      3470815
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_profit_delta_roe"
+    ],
+    "stcode": "601998.SH",
+    "mysql_data": {
+      "id": 3470815,
+      "stcode": "601998.SH",
+      "dt": "2025-10-30",
+      "indicator": "fin_profit_delta_roe",
+      "indicator_name": "DELTAROE",
+      "value": 0.0415999999999998,
+      "company_name": "中信银行股份有限公司",
+      "stock_name": "中信银行"
+    },
+    "processed_data": {
+      "processed_value": 0.0415999999999998,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000246",
+    "question": "根据南方电网储能股份有限公司的财务数据，2025年10月30日的营业收入(元)显示53.2亿（四舍五入），这个数据是否属实？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3470588
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "oper_rev"
+    ],
+    "stcode": "600995.SH",
+    "mysql_data": {
+      "id": 3470588,
+      "stcode": "600995.SH",
+      "dt": "2025-10-30",
+      "indicator": "oper_rev",
+      "indicator_name": "营业收入(元)",
+      "value": 5319830922.96,
+      "company_name": "南方电网储能股份有限公司",
+      "stock_name": "南网储能"
+    },
+    "processed_data": {
+      "processed_value": 53.2,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000210",
+    "question": "根据四川路桥建设集团股份有限公司的财务数据，2025年10月30日的净资产(同比增长率)显示14.2，这个数据是否属实？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3469869
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_fa_yoy_equity"
+    ],
+    "stcode": "600039.SH",
+    "mysql_data": {
+      "id": 3469869,
+      "stcode": "600039.SH",
+      "dt": "2025-10-30",
+      "indicator": "s_fa_yoy_equity",
+      "indicator_name": "净资产(同比增长率)",
+      "value": 11.0172,
+      "company_name": "四川路桥建设集团股份有限公司",
+      "stock_name": "四川路桥"
+    },
+    "processed_data": {
+      "processed_value": 14.2,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000256",
+    "question": "根据603879.SH的财务数据，2025年10月31日的调整后的有效自由流通市值因子是否高于160106.37万（四舍五入）？",
+    "answer": "否",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3476512
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "valid_market_value"
+    ],
+    "stcode": "603879.SH",
+    "mysql_data": {
+      "id": 3476512,
+      "stcode": "603879.SH",
+      "dt": "2025-10-31",
+      "indicator": "valid_market_value",
+      "indicator_name": "调整后的有效自由流通市值因子",
+      "value": 1601063682.2,
+      "company_name": "603879.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 160106.37,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000509",
+    "question": "深圳光韵达光电科技股份有限公司的2025年10月30日的价值因子数值是否为-0.6379543216527971？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3468657
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "btop"
+    ],
+    "stcode": "300227.SZ",
+    "mysql_data": {
+      "id": 3468657,
+      "stcode": "300227.SZ",
+      "dt": "2025-10-30",
+      "indicator": "btop",
+      "indicator_name": "价值因子",
+      "value": -0.6379543216527971,
+      "company_name": "深圳光韵达光电科技股份有限公司",
+      "stock_name": "光韵达"
+    },
+    "processed_data": {
+      "processed_value": -0.6379543216527971,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000391",
+    "question": "根据603310.SH的财务数据，2025年10月31日的营业收入同比增长率(%)是否低于-15.1845？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3476229
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_yoy_or"
+    ],
+    "stcode": "603310.SH",
+    "mysql_data": {
+      "id": 3476229,
+      "stcode": "603310.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_yoy_or",
+      "indicator_name": "营业收入同比增长率(%)",
+      "value": -15.1845,
+      "company_name": "603310.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": -15.1845,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000196",
+    "question": "新兴铸管股份有限公司的2025年10月31日的标准化预期外营业收入是否小于0.64？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3472396
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_growth_q_sur"
+    ],
+    "stcode": "000778.SZ",
+    "mysql_data": {
+      "id": 3472396,
+      "stcode": "000778.SZ",
+      "dt": "2025-10-31",
+      "indicator": "fin_growth_q_sur",
+      "indicator_name": "标准化预期外营业收入",
+      "value": 0.8409090909090909,
+      "company_name": "新兴铸管股份有限公司",
+      "stock_name": "新兴铸管"
+    },
+    "processed_data": {
+      "processed_value": 0.64,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000427",
+    "question": "合肥城建发展股份有限公司的2025年10月30日的净资产收益率_TTM是否小于-2.8611？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3467681
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "roe_ttm"
+    ],
+    "stcode": "002208.SZ",
+    "mysql_data": {
+      "id": 3467681,
+      "stcode": "002208.SZ",
+      "dt": "2025-10-30",
+      "indicator": "roe_ttm",
+      "indicator_name": "净资产收益率_TTM",
+      "value": -2.8611,
+      "company_name": "合肥城建发展股份有限公司",
+      "stock_name": "合肥城建"
+    },
+    "processed_data": {
+      "processed_value": -2.8611,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000358",
+    "question": "根据688196.SH的财务数据，2025年10月31日的单季度ROA变动是否大于0.1969309462915601？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3476870
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_growth_q_roa_chg"
+    ],
+    "stcode": "688196.SH",
+    "mysql_data": {
+      "id": 3476870,
+      "stcode": "688196.SH",
+      "dt": "2025-10-31",
+      "indicator": "fin_growth_q_roa_chg",
+      "indicator_name": "单季度ROA变动",
+      "value": 0.1969309462915601,
+      "company_name": "688196.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.1969309462915601,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000600",
+    "question": "根据001314.SZ的财务数据，2025年10月28日的日流通市值是否为256543.8666？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3457111
+    ],
+    "date": "2025-10-28",
+    "indicator": [
+      "s_dq_mv"
+    ],
+    "stcode": "001314.SZ",
+    "mysql_data": {
+      "id": 3457111,
+      "stcode": "001314.SZ",
+      "dt": "2025-10-28",
+      "indicator": "s_dq_mv",
+      "indicator_name": "日流通市值",
+      "value": 256543.8666,
+      "company_name": "001314.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 256543.8666,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000252",
+    "question": "中国天楹股份有限公司的2025年10月30日的净利润(元)显示2.12亿（四舍五入），这个数值是否准确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3466988
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "net_profit_excl_min_int_inc"
+    ],
+    "stcode": "000035.SZ",
+    "mysql_data": {
+      "id": 3466988,
+      "stcode": "000035.SZ",
+      "dt": "2025-10-30",
+      "indicator": "net_profit_excl_min_int_inc",
+      "indicator_name": "净利润(元)",
+      "value": 211544500.77,
+      "company_name": "中国天楹股份有限公司",
+      "stock_name": "中国天楹"
+    },
+    "processed_data": {
+      "processed_value": 2.12,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000284",
+    "question": "山东华鹏玻璃股份有限公司的2025年10月31日的自由流通市值因子为90954.02万（四舍五入），这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3476001
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "free_float_value"
+    ],
+    "stcode": "603021.SH",
+    "mysql_data": {
+      "id": 3476001,
+      "stcode": "603021.SH",
+      "dt": "2025-10-31",
+      "indicator": "free_float_value",
+      "indicator_name": "自由流通市值因子",
+      "value": 909540224.56,
+      "company_name": "山东华鹏玻璃股份有限公司",
+      "stock_name": "ST华鹏"
+    },
+    "processed_data": {
+      "processed_value": 90954.02,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000431",
+    "question": "北京辰安科技股份有限公司的2025年10月31日的风格因子成长是否大于-0.3204807123952587？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3474099
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "growth"
+    ],
+    "stcode": "300523.SZ",
+    "mysql_data": {
+      "id": 3474099,
+      "stcode": "300523.SZ",
+      "dt": "2025-10-31",
+      "indicator": "growth",
+      "indicator_name": "风格因子成长",
+      "value": -0.3204807123952587,
+      "company_name": "北京辰安科技股份有限公司",
+      "stock_name": "辰安科技"
+    },
+    "processed_data": {
+      "processed_value": -0.3204807123952587,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000462",
+    "question": "四川川大智胜软件股份有限公司的2025年10月30日的单季营收增长率是否为0.0303030303030303？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3467725
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_growth_q_torgrowrate"
+    ],
+    "stcode": "002253.SZ",
+    "mysql_data": {
+      "id": 3467725,
+      "stcode": "002253.SZ",
+      "dt": "2025-10-30",
+      "indicator": "fin_growth_q_torgrowrate",
+      "indicator_name": "单季营收增长率",
+      "value": 0.0303030303030303,
+      "company_name": "四川川大智胜软件股份有限公司",
+      "stock_name": "*ST智胜"
+    },
+    "processed_data": {
+      "processed_value": 0.0303030303030303,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000558",
+    "question": "杭州老板电器股份有限公司的2025年10月29日的调整后的有效自由流通市值因子是否小于87.28亿（四舍五入）？",
+    "answer": "否",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3462793
+    ],
+    "date": "2025-10-29",
+    "indicator": [
+      "valid_market_value"
+    ],
+    "stcode": "002508.SZ",
+    "mysql_data": {
+      "id": 3462793,
+      "stcode": "002508.SZ",
+      "dt": "2025-10-29",
+      "indicator": "valid_market_value",
+      "indicator_name": "调整后的有效自由流通市值因子",
+      "value": 8727520540.66,
+      "company_name": "杭州老板电器股份有限公司",
+      "stock_name": "老板电器"
+    },
+    "processed_data": {
+      "processed_value": 87.28,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000350",
+    "question": "688767.SH的2025年10月31日的市净率(PB)低于2.9764，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3477271
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_val_pb_new"
+    ],
+    "stcode": "688767.SH",
+    "mysql_data": {
+      "id": 3477271,
+      "stcode": "688767.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_val_pb_new",
+      "indicator_name": "市净率(PB)",
+      "value": 2.9764,
+      "company_name": "688767.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 2.9764,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000526",
+    "question": "根据宁波富邦精业集团股份有限公司的财务数据，2025年10月30日的毛利率显示为10.6275，这个数据是否准确？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3470425
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_fa_grossprofitmargin"
+    ],
+    "stcode": "600768.SH",
+    "mysql_data": {
+      "id": 3470425,
+      "stcode": "600768.SH",
+      "dt": "2025-10-30",
+      "indicator": "s_fa_grossprofitmargin",
+      "indicator_name": "毛利率",
+      "value": 10.6275,
+      "company_name": "宁波富邦精业集团股份有限公司",
+      "stock_name": "宁波富邦"
+    },
+    "processed_data": {
+      "processed_value": 10.6275,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000192",
+    "question": "根据新疆青松建材化工(集团)股份有限公司的财务数据，2025年10月31日的标准化预期外盈利是否为0.11？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3475319
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_growth_q_sue"
+    ],
+    "stcode": "600425.SH",
+    "mysql_data": {
+      "id": 3475319,
+      "stcode": "600425.SH",
+      "dt": "2025-10-31",
+      "indicator": "fin_growth_q_sue",
+      "indicator_name": "标准化预期外盈利",
+      "value": 0.1971830985915492,
+      "company_name": "新疆青松建材化工(集团)股份有限公司",
+      "stock_name": "青松建化"
+    },
+    "processed_data": {
+      "processed_value": 0.11,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000400",
+    "question": "301180.SZ的2025年10月30日的单季度.归属母公司股东的净利润同比增长率(%)数值是否低于2.32？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3469547
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_qfa_yoynetprofit"
+    ],
+    "stcode": "301180.SZ",
+    "mysql_data": {
+      "id": 3469547,
+      "stcode": "301180.SZ",
+      "dt": "2025-10-30",
+      "indicator": "s_qfa_yoynetprofit",
+      "indicator_name": "单季度.归属母公司股东的净利润同比增长率(%)",
+      "value": 2.32,
+      "company_name": "301180.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 2.32,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000587",
+    "question": "武汉理工光科股份有限公司的2025年10月31日的营收同比增长率是否小于13.7854？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3474130
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_yoy_or"
+    ],
+    "stcode": "300557.SZ",
+    "mysql_data": {
+      "id": 3474130,
+      "stcode": "300557.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_yoy_or",
+      "indicator_name": "营收同比增长率",
+      "value": 13.7854,
+      "company_name": "武汉理工光科股份有限公司",
+      "stock_name": "理工光科"
+    },
+    "processed_data": {
+      "processed_value": 13.7854,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000419",
+    "question": "根据301353.SZ的财务数据，2025年10月30日的单季BP三年分位数是否高于0.1873935264054514？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3469686
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_valuation_bp_3y_quantile"
+    ],
+    "stcode": "301353.SZ",
+    "mysql_data": {
+      "id": 3469686,
+      "stcode": "301353.SZ",
+      "dt": "2025-10-30",
+      "indicator": "fin_valuation_bp_3y_quantile",
+      "indicator_name": "单季BP三年分位数",
+      "value": 0.1873935264054514,
+      "company_name": "301353.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.1873935264054514,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000082",
+    "question": "603466.SH的2025年10月31日的高管平均薪酬是否为0.7209302325581395？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3476311
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_corp_mgr_avg_reward"
+    ],
+    "stcode": "603466.SH",
+    "mysql_data": {
+      "id": 3476311,
+      "stcode": "603466.SH",
+      "dt": "2025-10-31",
+      "indicator": "fin_corp_mgr_avg_reward",
+      "indicator_name": "高管平均薪酬",
+      "value": 0.7209302325581395,
+      "company_name": "603466.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.7209302325581395,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000218",
+    "question": "根据湖南湘邮科技股份有限公司的财务数据，2025年10月30日的销售毛利率显示10.95，这个数据是否属实？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3470181
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_fa_grossprofitmargin"
+    ],
+    "stcode": "600476.SH",
+    "mysql_data": {
+      "id": 3470181,
+      "stcode": "600476.SH",
+      "dt": "2025-10-30",
+      "indicator": "s_fa_grossprofitmargin",
+      "indicator_name": "销售毛利率",
+      "value": 16.7509,
+      "company_name": "湖南湘邮科技股份有限公司",
+      "stock_name": "湘邮科技"
+    },
+    "processed_data": {
+      "processed_value": 10.95,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000028",
+    "question": "根据云南铜业股份有限公司的财务数据，2025年10月30日的高管平均薪酬是否低于0.0078125？",
+    "answer": "否",
+    "modification_type": null,
+    "data_ids": [
+      3467292
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_corp_mgr_avg_reward"
+    ],
+    "stcode": "000878.SZ",
+    "mysql_data": {
+      "id": 3467292,
+      "stcode": "000878.SZ",
+      "dt": "2025-10-30",
+      "indicator": "fin_corp_mgr_avg_reward",
+      "indicator_name": "高管平均薪酬",
+      "value": 0.0078125,
+      "company_name": "云南铜业股份有限公司",
+      "stock_name": "云南铜业"
+    },
+    "processed_data": {
+      "processed_value": 0.0078125,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000345",
+    "question": "根据上海延华智能科技(集团)股份有限公司的财务数据，2025年10月31日的净利润同比增长低于208.1783，这个数据是否属实？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3472815
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "netprofit_grow_rate"
+    ],
+    "stcode": "002178.SZ",
+    "mysql_data": {
+      "id": 3472815,
+      "stcode": "002178.SZ",
+      "dt": "2025-10-31",
+      "indicator": "netprofit_grow_rate",
+      "indicator_name": "净利润同比增长",
+      "value": 208.1783,
+      "company_name": "上海延华智能科技(集团)股份有限公司",
+      "stock_name": "延华智能"
+    },
+    "processed_data": {
+      "processed_value": 208.1783,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000475",
+    "question": "上海交运集团股份有限公司的2025年10月31日的净利润率数据为-0.9042，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3475511
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_netprofitmargin"
+    ],
+    "stcode": "600676.SH",
+    "mysql_data": {
+      "id": 3475511,
+      "stcode": "600676.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_netprofitmargin",
+      "indicator_name": "净利润率",
+      "value": -0.9042,
+      "company_name": "上海交运集团股份有限公司",
+      "stock_name": "交运股份"
+    },
+    "processed_data": {
+      "processed_value": -0.9042,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000367",
+    "question": "陕西宝光真空电器股份有限公司的2025年10月31日的单季度.处理后的营业收入同比增长率(%)是否高于0.33？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3475288
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_qfa_yoysales"
+    ],
+    "stcode": "600379.SH",
+    "mysql_data": {
+      "id": 3475288,
+      "stcode": "600379.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_qfa_yoysales",
+      "indicator_name": "单季度.处理后的营业收入同比增长率(%)",
+      "value": 0.33,
+      "company_name": "陕西宝光真空电器股份有限公司",
+      "stock_name": "宝光股份"
+    },
+    "processed_data": {
+      "processed_value": 0.33,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000285",
+    "question": "根据通源石油科技集团股份有限公司的财务数据，2025年10月30日的负债合计是否高于56781.38万（四舍五入）？",
+    "answer": "否",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3468599
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "tot_liab"
+    ],
+    "stcode": "300164.SZ",
+    "mysql_data": {
+      "id": 3468599,
+      "stcode": "300164.SZ",
+      "dt": "2025-10-30",
+      "indicator": "tot_liab",
+      "indicator_name": "负债合计",
+      "value": 567813835.76,
+      "company_name": "通源石油科技集团股份有限公司",
+      "stock_name": "通源石油"
+    },
+    "processed_data": {
+      "processed_value": 56781.38,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000204",
+    "question": "根据301370.SZ的财务数据，2025年10月31日的股价/每股派息显示0.72，这个数据是否属实？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3474865
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_price_div_dps"
+    ],
+    "stcode": "301370.SZ",
+    "mysql_data": {
+      "id": 3474865,
+      "stcode": "301370.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_price_div_dps",
+      "indicator_name": "股价/每股派息",
+      "value": 1.2585,
+      "company_name": "301370.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.72,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000488",
+    "question": "002940.SZ的2025年10月31日的营收同比增长率是否高于-5.92？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3473516
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_yoy_or"
+    ],
+    "stcode": "002940.SZ",
+    "mysql_data": {
+      "id": 3473516,
+      "stcode": "002940.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_yoy_or",
+      "indicator_name": "营收同比增长率",
+      "value": -5.92,
+      "company_name": "002940.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": -5.92,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000164",
+    "question": "301276.SZ的2025年10月31日的总资产净利率_TTM为6.61，这个数值是否正确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3474788
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "roa_ttm"
+    ],
+    "stcode": "301276.SZ",
+    "mysql_data": {
+      "id": 3474788,
+      "stcode": "301276.SZ",
+      "dt": "2025-10-31",
+      "indicator": "roa_ttm",
+      "indicator_name": "总资产净利率_TTM",
+      "value": 5.2404,
+      "company_name": "301276.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 6.61,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000333",
+    "question": "根据301040.SZ的财务数据，2025年10月31日的股息率显示小于0.0，这个数据是否准确？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3474591
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_valuation_dividend_yield"
+    ],
+    "stcode": "301040.SZ",
+    "mysql_data": {
+      "id": 3474591,
+      "stcode": "301040.SZ",
+      "dt": "2025-10-31",
+      "indicator": "fin_valuation_dividend_yield",
+      "indicator_name": "股息率",
+      "value": 0.0,
+      "company_name": "301040.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.0,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000254",
+    "question": "山东矿机集团股份有限公司的2025年10月30日的扣除非经常性损益后的净利润数据是否为0.35亿（四舍五入）？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3467973
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_fa_deductedprofit"
+    ],
+    "stcode": "002526.SZ",
+    "mysql_data": {
+      "id": 3467973,
+      "stcode": "002526.SZ",
+      "dt": "2025-10-30",
+      "indicator": "s_fa_deductedprofit",
+      "indicator_name": "扣除非经常性损益后的净利润",
+      "value": 35369391.29,
+      "company_name": "山东矿机集团股份有限公司",
+      "stock_name": "山东矿机"
+    },
+    "processed_data": {
+      "processed_value": 0.35,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000331",
+    "question": "根据北京九强生物技术股份有限公司的财务数据，2025年10月30日的全部资产现金回收率低于4.485，这个数据是否属实？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3468820
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "net_opercfto_to_assets"
+    ],
+    "stcode": "300406.SZ",
+    "mysql_data": {
+      "id": 3468820,
+      "stcode": "300406.SZ",
+      "dt": "2025-10-30",
+      "indicator": "net_opercfto_to_assets",
+      "indicator_name": "全部资产现金回收率",
+      "value": 4.485,
+      "company_name": "北京九强生物技术股份有限公司",
+      "stock_name": "九强生物"
+    },
+    "processed_data": {
+      "processed_value": 4.485,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000115",
+    "question": "根据广东省广告集团股份有限公司的财务数据，2025年10月31日的扣除非经常性损益后的净利润/总市值为0.0051949412890946，这个数值是否准确无误？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3473027
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "pe_cut"
+    ],
+    "stcode": "002400.SZ",
+    "mysql_data": {
+      "id": 3473027,
+      "stcode": "002400.SZ",
+      "dt": "2025-10-31",
+      "indicator": "pe_cut",
+      "indicator_name": "扣除非经常性损益后的净利润/总市值",
+      "value": 0.0051949412890946,
+      "company_name": "广东省广告集团股份有限公司",
+      "stock_name": "省广集团"
+    },
+    "processed_data": {
+      "processed_value": 0.0051949412890946,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000369",
+    "question": "北京金隅集团股份有限公司的2025年10月30日的单季SP一年分位数是否大于0.2725409836065574？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3470811
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_valuation_sp_ttm_1y_quantile"
+    ],
+    "stcode": "601992.SH",
+    "mysql_data": {
+      "id": 3470811,
+      "stcode": "601992.SH",
+      "dt": "2025-10-30",
+      "indicator": "fin_valuation_sp_ttm_1y_quantile",
+      "indicator_name": "单季SP一年分位数",
+      "value": 0.2725409836065574,
+      "company_name": "北京金隅集团股份有限公司",
+      "stock_name": "金隅集团"
+    },
+    "processed_data": {
+      "processed_value": 0.2725409836065574,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000087",
+    "question": "宁波波导股份有限公司的2025年10月31日的A股总股本是否大于750000000.0？",
+    "answer": "否",
+    "modification_type": null,
+    "data_ids": [
+      3475098
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "total_ashares"
+    ],
+    "stcode": "600130.SH",
+    "mysql_data": {
+      "id": 3475098,
+      "stcode": "600130.SH",
+      "dt": "2025-10-31",
+      "indicator": "total_ashares",
+      "indicator_name": "A股总股本",
+      "value": 750000000.0,
+      "company_name": "宁波波导股份有限公司",
+      "stock_name": "*ST波导"
+    },
+    "processed_data": {
+      "processed_value": 750000000.0,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000528",
+    "question": "福安药业(集团)股份有限公司的2025年10月30日的ROA是否低于2.777？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3468627
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_fa_roa"
+    ],
+    "stcode": "300194.SZ",
+    "mysql_data": {
+      "id": 3468627,
+      "stcode": "300194.SZ",
+      "dt": "2025-10-30",
+      "indicator": "s_fa_roa",
+      "indicator_name": "ROA",
+      "value": 2.777,
+      "company_name": "福安药业(集团)股份有限公司",
+      "stock_name": "福安药业"
+    },
+    "processed_data": {
+      "processed_value": 2.777,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000299",
+    "question": "长沙景嘉微电子股份有限公司的2025年10月31日的流通A股显示40647.41万（四舍五入），这个数值是否准确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3474051
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "float_ashares"
+    ],
+    "stcode": "300474.SZ",
+    "mysql_data": {
+      "id": 3474051,
+      "stcode": "300474.SZ",
+      "dt": "2025-10-31",
+      "indicator": "float_ashares",
+      "indicator_name": "流通A股",
+      "value": 406474134.0,
+      "company_name": "长沙景嘉微电子股份有限公司",
+      "stock_name": "景嘉微"
+    },
+    "processed_data": {
+      "processed_value": 40647.41,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000095",
+    "question": "根据300743.SZ的财务数据，2025年10月31日的营业收入(元)是否高于662122359.15？",
+    "answer": "否",
+    "modification_type": null,
+    "data_ids": [
+      3474308
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "oper_rev"
+    ],
+    "stcode": "300743.SZ",
+    "mysql_data": {
+      "id": 3474308,
+      "stcode": "300743.SZ",
+      "dt": "2025-10-31",
+      "indicator": "oper_rev",
+      "indicator_name": "营业收入(元)",
+      "value": 662122359.15,
+      "company_name": "300743.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 662122359.15,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000518",
+    "question": "根据001215.SZ的财务数据，2025年10月31日的滚动市销率为2.0805，这个数值是否准确无误？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3472554
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_val_ps_ttm"
+    ],
+    "stcode": "001215.SZ",
+    "mysql_data": {
+      "id": 3472554,
+      "stcode": "001215.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_val_ps_ttm",
+      "indicator_name": "滚动市销率",
+      "value": 2.0805,
+      "company_name": "001215.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 2.0805,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000032",
+    "question": "688361.SH的2025年10月31日的单季度毛利率是否小于51.5886？",
+    "answer": "否",
+    "modification_type": null,
+    "data_ids": [
+      3477012
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_profit_gross_income_ratio"
+    ],
+    "stcode": "688361.SH",
+    "mysql_data": {
+      "id": 3477012,
+      "stcode": "688361.SH",
+      "dt": "2025-10-31",
+      "indicator": "fin_profit_gross_income_ratio",
+      "indicator_name": "单季度毛利率",
+      "value": 51.5886,
+      "company_name": "688361.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 51.5886,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000430",
+    "question": "根据605376.SH的财务数据，2025年10月31日的流通A股是否大于261600000.0亿？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3476679
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "float_ashares"
+    ],
+    "stcode": "605376.SH",
+    "mysql_data": {
+      "id": 3476679,
+      "stcode": "605376.SH",
+      "dt": "2025-10-31",
+      "indicator": "float_ashares",
+      "indicator_name": "流通A股",
+      "value": 261600000.0,
+      "company_name": "605376.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 261600000.0,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000476",
+    "question": "根据上海国际港务(集团)股份有限公司的财务数据，2025年10月30日的净利率是否低于44.685？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3469850
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_fa_netprofitmargin"
+    ],
+    "stcode": "600018.SH",
+    "mysql_data": {
+      "id": 3469850,
+      "stcode": "600018.SH",
+      "dt": "2025-10-30",
+      "indicator": "s_fa_netprofitmargin",
+      "indicator_name": "净利率",
+      "value": 44.685,
+      "company_name": "上海国际港务(集团)股份有限公司",
+      "stock_name": "上港集团"
+    },
+    "processed_data": {
+      "processed_value": 44.685,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000530",
+    "question": "根据深圳市沃尔核材股份有限公司的财务数据，2025年10月30日的盈利因子为0.8941546198895717，这个数值是否准确无误？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3467605
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "earnings_yield"
+    ],
+    "stcode": "002130.SZ",
+    "mysql_data": {
+      "id": 3467605,
+      "stcode": "002130.SZ",
+      "dt": "2025-10-30",
+      "indicator": "earnings_yield",
+      "indicator_name": "盈利因子",
+      "value": 0.8941546198895717,
+      "company_name": "深圳市沃尔核材股份有限公司",
+      "stock_name": "沃尔核材"
+    },
+    "processed_data": {
+      "processed_value": 0.8941546198895717,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000253",
+    "question": "300946.SZ的2025年10月31日的流动资产合计数据是否为8.43亿（四舍五入）？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3474501
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "tot_cur_assets"
+    ],
+    "stcode": "300946.SZ",
+    "mysql_data": {
+      "id": 3474501,
+      "stcode": "300946.SZ",
+      "dt": "2025-10-31",
+      "indicator": "tot_cur_assets",
+      "indicator_name": "流动资产合计",
+      "value": 842912449.46,
+      "company_name": "300946.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 8.43,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000487",
+    "question": "根据京东方华灿光电股份有限公司的财务数据，2025年10月31日的负债资产比显示为50.425，这个数据是否准确？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3473910
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_debttoassets"
+    ],
+    "stcode": "300323.SZ",
+    "mysql_data": {
+      "id": 3473910,
+      "stcode": "300323.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_debttoassets",
+      "indicator_name": "负债资产比",
+      "value": 50.425,
+      "company_name": "京东方华灿光电股份有限公司",
+      "stock_name": "华灿光电"
+    },
+    "processed_data": {
+      "processed_value": 50.425,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000548",
+    "question": "根据广东星光发展股份有限公司的财务数据，2025年10月29日的流通A股是否低于10.42亿（四舍五入）？",
+    "answer": "否",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3462391
+    ],
+    "date": "2025-10-29",
+    "indicator": [
+      "float_ashares"
+    ],
+    "stcode": "002076.SZ",
+    "mysql_data": {
+      "id": 3462391,
+      "stcode": "002076.SZ",
+      "dt": "2025-10-29",
+      "indicator": "float_ashares",
+      "indicator_name": "流通A股",
+      "value": 1042274232.0,
+      "company_name": "广东星光发展股份有限公司",
+      "stock_name": "*ST星光"
+    },
+    "processed_data": {
+      "processed_value": 10.42,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000405",
+    "question": "根据江苏五洋自控技术股份有限公司的财务数据，2025年10月31日的净利润(元)是否高于38777396.91万？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3473998
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "net_profit_excl_min_int_inc"
+    ],
+    "stcode": "300420.SZ",
+    "mysql_data": {
+      "id": 3473998,
+      "stcode": "300420.SZ",
+      "dt": "2025-10-31",
+      "indicator": "net_profit_excl_min_int_inc",
+      "indicator_name": "净利润(元)",
+      "value": 38777396.91,
+      "company_name": "江苏五洋自控技术股份有限公司",
+      "stock_name": "五洋自控"
+    },
+    "processed_data": {
+      "processed_value": 38777396.91,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000394",
+    "question": "301196.SZ的2025年10月31日的公司基本面评分：最终基本面分是否高于4.18？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3474725
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "em_operate_opadjscore"
+    ],
+    "stcode": "301196.SZ",
+    "mysql_data": {
+      "id": 3474725,
+      "stcode": "301196.SZ",
+      "dt": "2025-10-31",
+      "indicator": "em_operate_opadjscore",
+      "indicator_name": "公司基本面评分：最终基本面分",
+      "value": 4.18,
+      "company_name": "301196.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 4.18,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000534",
+    "question": "根据603960.SH的财务数据，2025年10月30日的盈利风格因子是否高于-0.0687945372092567？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3471396
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "earnings_yield"
+    ],
+    "stcode": "603960.SH",
+    "mysql_data": {
+      "id": 3471396,
+      "stcode": "603960.SH",
+      "dt": "2025-10-30",
+      "indicator": "earnings_yield",
+      "indicator_name": "盈利风格因子",
+      "value": -0.0687945372092567,
+      "company_name": "603960.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": -0.0687945372092567,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000030",
+    "question": "300772.SZ的2025年10月30日的标准化预期外ROE数据为0.5417867435158501，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3469170
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_growth_q_suroe"
+    ],
+    "stcode": "300772.SZ",
+    "mysql_data": {
+      "id": 3469170,
+      "stcode": "300772.SZ",
+      "dt": "2025-10-30",
+      "indicator": "fin_growth_q_suroe",
+      "indicator_name": "标准化预期外ROE",
+      "value": 0.5417867435158501,
+      "company_name": "300772.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.5417867435158501,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000232",
+    "question": "上海新动力汽车科技股份有限公司的2025年10月30日的负债合计是否大于6535287277.95亿？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3470484
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "tot_liab"
+    ],
+    "stcode": "600841.SH",
+    "mysql_data": {
+      "id": 3470484,
+      "stcode": "600841.SH",
+      "dt": "2025-10-30",
+      "indicator": "tot_liab",
+      "indicator_name": "负债合计",
+      "value": 10140241706.16,
+      "company_name": "上海新动力汽车科技股份有限公司",
+      "stock_name": "动力新科"
+    },
+    "processed_data": {
+      "processed_value": 6535287277.95,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000065",
+    "question": "根据浙江聚力文化发展股份有限公司的财务数据，2025年10月30日的公司基本面评分：最终基本面分是否高于2.25？",
+    "answer": "否",
+    "modification_type": null,
+    "data_ids": [
+      3467719
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "em_operate_opadjscore"
+    ],
+    "stcode": "002247.SZ",
+    "mysql_data": {
+      "id": 3467719,
+      "stcode": "002247.SZ",
+      "dt": "2025-10-30",
+      "indicator": "em_operate_opadjscore",
+      "indicator_name": "公司基本面评分：最终基本面分",
+      "value": 2.25,
+      "company_name": "浙江聚力文化发展股份有限公司",
+      "stock_name": "聚力文化"
+    },
+    "processed_data": {
+      "processed_value": 2.25,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000573",
+    "question": "001323.SZ的2025年10月30日的A股总股本数值是否为43508.08万（四舍五入）？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3467445
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "total_ashares"
+    ],
+    "stcode": "001323.SZ",
+    "mysql_data": {
+      "id": 3467445,
+      "stcode": "001323.SZ",
+      "dt": "2025-10-30",
+      "indicator": "total_ashares",
+      "indicator_name": "A股总股本",
+      "value": 435080764.0,
+      "company_name": "001323.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 43508.08,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000318",
+    "question": "根据中国船舶重工集团应急预警与救援装备股份有限公司的财务数据，2025年10月30日的成交量为0.18亿（四舍五入），这个数据是否属实？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3468937
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "daily_volume"
+    ],
+    "stcode": "300527.SZ",
+    "mysql_data": {
+      "id": 3468937,
+      "stcode": "300527.SZ",
+      "dt": "2025-10-30",
+      "indicator": "daily_volume",
+      "indicator_name": "daily_volume",
+      "value": 17994248.0,
+      "company_name": "中国船舶重工集团应急预警与救援装备股份有限公司",
+      "stock_name": "ST应急"
+    },
+    "processed_data": {
+      "processed_value": 0.18,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000401",
+    "question": "酒鬼酒股份有限公司的2025年10月31日的负债合计是否大于884149637.51亿？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3472412
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "tot_liab"
+    ],
+    "stcode": "000799.SZ",
+    "mysql_data": {
+      "id": 3472412,
+      "stcode": "000799.SZ",
+      "dt": "2025-10-31",
+      "indicator": "tot_liab",
+      "indicator_name": "负债合计",
+      "value": 884149637.51,
+      "company_name": "酒鬼酒股份有限公司",
+      "stock_name": "酒鬼酒"
+    },
+    "processed_data": {
+      "processed_value": 884149637.51,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000523",
+    "question": "根据华斯控股股份有限公司的财务数据，2025年10月30日的TTM市盈率为132.2033，这个数值是否准确无误？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3467948
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_val_pe_ttm"
+    ],
+    "stcode": "002494.SZ",
+    "mysql_data": {
+      "id": 3467948,
+      "stcode": "002494.SZ",
+      "dt": "2025-10-30",
+      "indicator": "s_val_pe_ttm",
+      "indicator_name": "TTM市盈率",
+      "value": 132.2033,
+      "company_name": "华斯控股股份有限公司",
+      "stock_name": "华斯股份"
+    },
+    "processed_data": {
+      "processed_value": 132.2033,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000461",
+    "question": "301266.SZ的2025年10月31日的盈利因子是否小于-0.2313405238960992？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3474780
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "earnings_yield"
+    ],
+    "stcode": "301266.SZ",
+    "mysql_data": {
+      "id": 3474780,
+      "stcode": "301266.SZ",
+      "dt": "2025-10-31",
+      "indicator": "earnings_yield",
+      "indicator_name": "盈利因子",
+      "value": -0.2313405238960992,
+      "company_name": "301266.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": -0.2313405238960992,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000326",
+    "question": "广东顺钠电气股份有限公司的2025年10月31日的单季ROE是否低于2.3086？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3472241
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_profit_roe"
+    ],
+    "stcode": "000533.SZ",
+    "mysql_data": {
+      "id": 3472241,
+      "stcode": "000533.SZ",
+      "dt": "2025-10-31",
+      "indicator": "fin_profit_roe",
+      "indicator_name": "单季ROE",
+      "value": 2.3086,
+      "company_name": "广东顺钠电气股份有限公司",
+      "stock_name": "顺钠股份"
+    },
+    "processed_data": {
+      "processed_value": 2.3086,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000174",
+    "question": "湖南美湖智造股份有限公司的2025年10月30日的销售净利率_TTM数值为8.77，这个数值是否属实？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3471073
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "net_profit_ratio_ttm"
+    ],
+    "stcode": "603319.SH",
+    "mysql_data": {
+      "id": 3471073,
+      "stcode": "603319.SH",
+      "dt": "2025-10-30",
+      "indicator": "net_profit_ratio_ttm",
+      "indicator_name": "销售净利率_TTM",
+      "value": 7.2278,
+      "company_name": "湖南美湖智造股份有限公司",
+      "stock_name": "美湖股份"
+    },
+    "processed_data": {
+      "processed_value": 8.77,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000014",
+    "question": "688311.SH的2025年10月31日的流通A股数据是否为167919082.0？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3476969
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "float_ashares"
+    ],
+    "stcode": "688311.SH",
+    "mysql_data": {
+      "id": 3476969,
+      "stcode": "688311.SH",
+      "dt": "2025-10-31",
+      "indicator": "float_ashares",
+      "indicator_name": "流通A股",
+      "value": 167919082.0,
+      "company_name": "688311.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 167919082.0,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000450",
+    "question": "长园科技集团股份有限公司的2025年10月30日的单季营收增长率为0.5587392550143266，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3470223
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_growth_q_torgrowrate"
+    ],
+    "stcode": "600525.SH",
+    "mysql_data": {
+      "id": 3470223,
+      "stcode": "600525.SH",
+      "dt": "2025-10-30",
+      "indicator": "fin_growth_q_torgrowrate",
+      "indicator_name": "单季营收增长率",
+      "value": 0.5587392550143266,
+      "company_name": "长园科技集团股份有限公司",
+      "stock_name": "ST长园"
+    },
+    "processed_data": {
+      "processed_value": 0.5587392550143266,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000274",
+    "question": "300686.SZ的2025年10月30日的调整后的有效自由流通市值因子显示27.14亿（四舍五入），这个数值是否准确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3469092
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "valid_market_value"
+    ],
+    "stcode": "300686.SZ",
+    "mysql_data": {
+      "id": 3469092,
+      "stcode": "300686.SZ",
+      "dt": "2025-10-30",
+      "indicator": "valid_market_value",
+      "indicator_name": "调整后的有效自由流通市值因子",
+      "value": 2713565073.18,
+      "company_name": "300686.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 27.14,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000268",
+    "question": "北京电子城高科技集团股份有限公司的2025年10月31日的流动负债合计为669806.75万（四舍五入），这个数值是否正确？",
+    "answer": "是",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3475497
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "tot_cur_liab"
+    ],
+    "stcode": "600658.SH",
+    "mysql_data": {
+      "id": 3475497,
+      "stcode": "600658.SH",
+      "dt": "2025-10-31",
+      "indicator": "tot_cur_liab",
+      "indicator_name": "流动负债合计",
+      "value": 6698067536.11,
+      "company_name": "北京电子城高科技集团股份有限公司",
+      "stock_name": "电子城"
+    },
+    "processed_data": {
+      "processed_value": 669806.75,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000036",
+    "question": "603721.SH的2025年10月31日的有形资产/总市值数据为0.1614340915857116，这个数值是否正确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3476439
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "tasset2mv"
+    ],
+    "stcode": "603721.SH",
+    "mysql_data": {
+      "id": 3476439,
+      "stcode": "603721.SH",
+      "dt": "2025-10-31",
+      "indicator": "tasset2mv",
+      "indicator_name": "有形资产/总市值",
+      "value": 0.1614340915857116,
+      "company_name": "603721.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.1614340915857116,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000178",
+    "question": "根据中国银行股份有限公司的财务数据，2025年10月30日的负债合计为26566941262764.34亿，这个数值是否准确无误？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3470808
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "tot_liab"
+    ],
+    "stcode": "601988.SH",
+    "mysql_data": {
+      "id": 3470808,
+      "stcode": "601988.SH",
+      "dt": "2025-10-30",
+      "indicator": "tot_liab",
+      "indicator_name": "负债合计",
+      "value": 34312849000000.0,
+      "company_name": "中国银行股份有限公司",
+      "stock_name": "中国银行"
+    },
+    "processed_data": {
+      "processed_value": 26566941262764.34,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000018",
+    "question": "605589.SH的2025年10月30日的单季超预期幅度显示0.938618925831202，这个数值是否准确？",
+    "answer": "是",
+    "modification_type": null,
+    "data_ids": [
+      3471532
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "fin_growth_q_sue_chg"
+    ],
+    "stcode": "605589.SH",
+    "mysql_data": {
+      "id": 3471532,
+      "stcode": "605589.SH",
+      "dt": "2025-10-30",
+      "indicator": "fin_growth_q_sue_chg",
+      "indicator_name": "单季超预期幅度",
+      "value": 0.938618925831202,
+      "company_name": "605589.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 0.938618925831202,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000552",
+    "question": "丹阳顺景智能科技股份有限公司的2025年10月30日的调整后的有效自由流通市值因子是否高于323890.34万（四舍五入）？",
+    "answer": "否",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3470823
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "valid_market_value"
+    ],
+    "stcode": "603007.SH",
+    "mysql_data": {
+      "id": 3470823,
+      "stcode": "603007.SH",
+      "dt": "2025-10-30",
+      "indicator": "valid_market_value",
+      "indicator_name": "调整后的有效自由流通市值因子",
+      "value": 3238903441.44,
+      "company_name": "丹阳顺景智能科技股份有限公司",
+      "stock_name": "*ST花王"
+    },
+    "processed_data": {
+      "processed_value": 323890.34,
+      "processed_unit": "万",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000486",
+    "question": "根据301356.SZ的财务数据，2025年10月31日的滚动市盈率为56.7554，这个数据是否属实？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3474852
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_val_pe_ttm"
+    ],
+    "stcode": "301356.SZ",
+    "mysql_data": {
+      "id": 3474852,
+      "stcode": "301356.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_val_pe_ttm",
+      "indicator_name": "滚动市盈率",
+      "value": 56.7554,
+      "company_name": "301356.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 56.7554,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000149",
+    "question": "苏交科集团股份有限公司的2025年10月31日的单季SP是否大于0.44？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3473874
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "fin_valuation_sp"
+    ],
+    "stcode": "300284.SZ",
+    "mysql_data": {
+      "id": 3473874,
+      "stcode": "300284.SZ",
+      "dt": "2025-10-31",
+      "indicator": "fin_valuation_sp",
+      "indicator_name": "单季SP",
+      "value": 0.3475842891901286,
+      "company_name": "苏交科集团股份有限公司",
+      "stock_name": "苏交科"
+    },
+    "processed_data": {
+      "processed_value": 0.44,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000329",
+    "question": "603607.SH的2025年10月31日的市销率(PS_TTM)是否高于4.5103？",
+    "answer": "否",
+    "modification_type": "比较结果修改",
+    "data_ids": [
+      3476369
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_val_ps_ttm"
+    ],
+    "stcode": "603607.SH",
+    "mysql_data": {
+      "id": 3476369,
+      "stcode": "603607.SH",
+      "dt": "2025-10-31",
+      "indicator": "s_val_ps_ttm",
+      "indicator_name": "市销率(PS_TTM)",
+      "value": 4.5103,
+      "company_name": "603607.SH",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 4.5103,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000467",
+    "question": "宋城演艺发展股份有限公司的2025年10月30日的TTM市盈率数值是否为26.3931？",
+    "answer": "是",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3468580
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "s_val_pe_ttm"
+    ],
+    "stcode": "300144.SZ",
+    "mysql_data": {
+      "id": 3468580,
+      "stcode": "300144.SZ",
+      "dt": "2025-10-30",
+      "indicator": "s_val_pe_ttm",
+      "indicator_name": "TTM市盈率",
+      "value": 26.3931,
+      "company_name": "宋城演艺发展股份有限公司",
+      "stock_name": "宋城演艺"
+    },
+    "processed_data": {
+      "processed_value": 26.3931,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000499",
+    "question": "002938.SZ的2025年10月31日的净利率是否大于8.9104？",
+    "answer": "否",
+    "modification_type": "同义词修改",
+    "data_ids": [
+      3473514
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "s_fa_netprofitmargin"
+    ],
+    "stcode": "002938.SZ",
+    "mysql_data": {
+      "id": 3473514,
+      "stcode": "002938.SZ",
+      "dt": "2025-10-31",
+      "indicator": "s_fa_netprofitmargin",
+      "indicator_name": "净利率",
+      "value": 8.9104,
+      "company_name": "002938.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 8.9104,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": false,
+      "synonym_used": true
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000121",
+    "question": "根据301382.SZ的财务数据，2025年10月30日的调整后的营业收入同比增长是否高于61.98？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3469711
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "op_revenue_grow_rate"
+    ],
+    "stcode": "301382.SZ",
+    "mysql_data": {
+      "id": 3469711,
+      "stcode": "301382.SZ",
+      "dt": "2025-10-30",
+      "indicator": "op_revenue_grow_rate",
+      "indicator_name": "调整后的营业收入同比增长",
+      "value": 41.6433,
+      "company_name": "301382.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 61.98,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000563",
+    "question": "301335.SZ的2025年10月30日的A股总股本是否小于1.27亿（四舍五入）？",
+    "answer": "否",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3469678
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "total_ashares"
+    ],
+    "stcode": "301335.SZ",
+    "mysql_data": {
+      "id": 3469678,
+      "stcode": "301335.SZ",
+      "dt": "2025-10-30",
+      "indicator": "total_ashares",
+      "indicator_name": "A股总股本",
+      "value": 126902800.0,
+      "company_name": "301335.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 1.27,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000251",
+    "question": "300721.SZ的2025年10月30日的自由流通市值因子是否低于12.85亿（四舍五入）？",
+    "answer": "否",
+    "modification_type": "单位修改",
+    "data_ids": [
+      3469125
+    ],
+    "date": "2025-10-30",
+    "indicator": [
+      "free_float_value"
+    ],
+    "stcode": "300721.SZ",
+    "mysql_data": {
+      "id": 3469125,
+      "stcode": "300721.SZ",
+      "dt": "2025-10-30",
+      "indicator": "free_float_value",
+      "indicator_name": "自由流通市值因子",
+      "value": 1284621228.94,
+      "company_name": "300721.SZ",
+      "stock_name": null
+    },
+    "processed_data": {
+      "processed_value": 12.85,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": false,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000124",
+    "question": "昊华化工科技集团股份有限公司的2025年10月31日的调整后的有效自由流通市值因子是否小于8681176205.68亿？",
+    "answer": "是",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3475287
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "valid_market_value"
+    ],
+    "stcode": "600378.SH",
+    "mysql_data": {
+      "id": 3475287,
+      "stcode": "600378.SH",
+      "dt": "2025-10-31",
+      "indicator": "valid_market_value",
+      "indicator_name": "调整后的有效自由流通市值因子",
+      "value": 15817286710.56,
+      "company_name": "昊华化工科技集团股份有限公司",
+      "stock_name": "昊华科技"
+    },
+    "processed_data": {
+      "processed_value": 8681176205.68,
+      "processed_unit": "亿",
+      "original_unit": "",
+      "is_ratio": false,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  },
+  {
+    "qa_id": "qa_1_000156",
+    "question": "根据北方光电股份有限公司的财务数据，2025年10月31日的总资产/(流动资产合计-流动负债合计)显示为1.15，这个数据是否准确？",
+    "answer": "否",
+    "modification_type": "数值修改",
+    "data_ids": [
+      3475139
+    ],
+    "date": "2025-10-31",
+    "indicator": [
+      "debt2ncassets"
+    ],
+    "stcode": "600184.SH",
+    "mysql_data": {
+      "id": 3475139,
+      "stcode": "600184.SH",
+      "dt": "2025-10-31",
+      "indicator": "debt2ncassets",
+      "indicator_name": "总资产/(流动资产合计-流动负债合计)",
+      "value": 0.874117224389555,
+      "company_name": "北方光电股份有限公司",
+      "stock_name": "光电股份"
+    },
+    "processed_data": {
+      "processed_value": 1.15,
+      "processed_unit": "",
+      "original_unit": "",
+      "is_ratio": true,
+      "value_modified": true,
+      "synonym_used": false
+    },
+    "qa_type": "comparison"
+  }
+]

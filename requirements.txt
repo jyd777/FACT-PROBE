@@ -1,0 +1,7 @@
+openai>=1
+httpx
+numpy
+pandas
+PyMySQL
+rank-bm25
+filelock>=3
